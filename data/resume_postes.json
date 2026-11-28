@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-27T15:50:03+00:00",
+  "genere_le": "2026-11-28T14:45:53+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -67,23 +67,27 @@
         {
           "date": "2026-11-27",
           "total": 41
+        },
+        {
+          "date": "2026-11-28",
+          "total": 41
         }
       ],
       "derniere": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "total": 41,
         "contrats": {
-          "CDD": 5,
-          "CDI": 36
+          "CDD": 4,
+          "CDI": 37
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 19
+            "n": 18
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
-            "n": 5
+            "n": 6
           },
           {
             "nom": "Grand Est",
@@ -191,13 +195,17 @@
         {
           "date": "2026-11-27",
           "total": 12
+        },
+        {
+          "date": "2026-11-28",
+          "total": 11
         }
       ],
       "derniere": {
-        "date": "2026-11-27",
-        "total": 12,
+        "date": "2026-11-28",
+        "total": 11,
         "contrats": {
-          "CDI": 11,
+          "CDI": 10,
           "CDD": 1
         },
         "regions": [
@@ -207,7 +215,7 @@
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
-            "n": 4
+            "n": 3
           },
           {
             "nom": "Provence-Alpes-Côte d'Azur",
@@ -222,13 +230,13 @@
             "n": 1
           }
         ],
-        "debutant_accepte": 8,
-        "cadre": 17,
+        "debutant_accepte": 9,
+        "cadre": 18,
         "salaire_affiche": {
           "offres": 6,
           "mediane_mensuelle": 3958
         },
-        "sans_nom_employeur": 2,
+        "sans_nom_employeur": 1,
         "entreprises": [
           {
             "nom": "RESEAU TALENTS",
