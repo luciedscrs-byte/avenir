@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-11-28 · **40 offres**
-- **Extractions disponibles** : 53, du 2026-10-07 au 2026-11-28
+- **Date d'extraction** : 2026-11-29 · **39 offres**
+- **Extractions disponibles** : 54, du 2026-10-07 au 2026-11-29
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -10,7 +10,7 @@
 
 | Région | Offres |
 |---|---|
-| Île-de-France | 13 |
+| Île-de-France | 12 |
 | Occitanie | 5 |
 | Auvergne-Rhône-Alpes | 5 |
 | Hauts-de-France | 5 |
@@ -28,48 +28,48 @@
 | 92 | 3 |
 | 34 | 2 |
 | 93 | 2 |
-| 94 | 2 |
 | 31 | 2 |
 | 59 | 2 |
 | 2A | 1 |
 | 62 | 1 |
+| 44 | 1 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **4** sur 40 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **3** sur 39 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
 | CDI | 27 |
-| CDD | 13 |
+| CDD | 12 |
 
 ## Salaires affichés (brut)
 
-Seules 55 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 56 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
 | CDI | 27 | 14 | 2550 € | 1900 – 6250 € | 30600 € |
-| CDD | 13 | 8 | 2292 € | 1867 – 3500 € | 27504 € |
+| CDD | 12 | 8 | 2292 € | 1867 – 3500 € | 27504 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 40 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 39 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
 | Canva | 6 | 9 |
 | Adobe (Photoshop, Illustrator, InDesign…) | 6 | 6 |
-| Pack Office | 5 | 7 |
 | Emailing / newsletter | 5 | 7 |
 | PowerPoint | 5 | 6 |
+| Pack Office | 4 | 6 |
 | Anglais | 4 | 5 |
 | LinkedIn | 4 | 4 |
 | CRM | 4 | 4 |
 | IA (ChatGPT, IA générative…) | 4 | 4 |
-| Excel | 3 | 6 |
 | Instagram | 3 | 3 |
 | SEO | 3 | 3 |
+| Excel | 2 | 5 |
 | Google Ads | 2 | 2 |
 | HubSpot | 2 | 2 |
 | WordPress | 2 | 2 |
@@ -84,7 +84,7 @@ Suivis mais cités dans aucune annonce : Figma, YouTube, SEA, Salesforce, Mailch
 
 ## Compétences renseignées par France Travail
 
-Seules 45 % des offres ont ce champ rempli.
+Seules 46 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -118,8 +118,8 @@ Seules 45 % des offres ont ce champ rempli.
 
 ## Ce qui étonne dans ces chiffres
 
-- 12 offres sur 40 (30 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, BEAUTIFULSMILE, publie 1 offres sur 40.
+- 12 offres sur 39 (31 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, BEAUTIFULSMILE, publie 1 offres sur 39.
 - Le salaire médian affiché en CDI (2550 € brut par mois, 14 offres seulement) est 5 % au-dessus du repère d'insertion (2433 €).
-- Seules 45 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 17 intitulés sur 40 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 46 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 16 intitulés sur 39 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.

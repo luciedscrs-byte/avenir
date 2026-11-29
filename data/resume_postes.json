@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-28T14:45:53+00:00",
+  "genere_le": "2026-11-29T14:45:37+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -71,10 +71,14 @@
         {
           "date": "2026-11-28",
           "total": 41
+        },
+        {
+          "date": "2026-11-29",
+          "total": 41
         }
       ],
       "derniere": {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "total": 41,
         "contrats": {
           "CDD": 4,
@@ -199,10 +203,14 @@
         {
           "date": "2026-11-28",
           "total": 11
+        },
+        {
+          "date": "2026-11-29",
+          "total": 11
         }
       ],
       "derniere": {
-        "date": "2026-11-28",
+        "date": "2026-11-29",
         "total": 11,
         "contrats": {
           "CDI": 10,
