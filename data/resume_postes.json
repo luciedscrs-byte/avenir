@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-11-30T17:47:44+00:00",
+  "genere_le": "2026-12-02T00:43:44+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -79,14 +79,18 @@
         {
           "date": "2026-11-30",
           "total": 42
+        },
+        {
+          "date": "2026-12-02",
+          "total": 43
         }
       ],
       "derniere": {
-        "date": "2026-11-30",
-        "total": 42,
+        "date": "2026-12-02",
+        "total": 43,
         "contrats": {
           "CDD": 4,
-          "CDI": 38
+          "CDI": 39
         },
         "regions": [
           {
@@ -102,21 +106,21 @@
             "n": 4
           },
           {
-            "nom": "Hauts-de-France",
-            "n": 4
+            "nom": "Nouvelle-Aquitaine",
+            "n": 3
           },
           {
-            "nom": "Nouvelle-Aquitaine",
-            "n": 2
+            "nom": "Hauts-de-France",
+            "n": 3
           }
         ],
-        "debutant_accepte": 21,
-        "cadre": 31,
+        "debutant_accepte": 28,
+        "cadre": 30,
         "salaire_affiche": {
-          "offres": 20,
+          "offres": 22,
           "mediane_mensuelle": 3792
         },
-        "sans_nom_employeur": 11,
+        "sans_nom_employeur": 13,
         "entreprises": [
           {
             "nom": "ISAGRI",
@@ -215,19 +219,23 @@
         {
           "date": "2026-11-30",
           "total": 11
+        },
+        {
+          "date": "2026-12-02",
+          "total": 9
         }
       ],
       "derniere": {
-        "date": "2026-11-30",
-        "total": 11,
+        "date": "2026-12-02",
+        "total": 9,
         "contrats": {
-          "CDI": 10,
+          "CDI": 8,
           "CDD": 1
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 5
+            "n": 4
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
@@ -240,19 +248,15 @@
           {
             "nom": "Outre-mer",
             "n": 1
-          },
-          {
-            "nom": "Occitanie",
-            "n": 1
           }
         ],
-        "debutant_accepte": 9,
-        "cadre": 18,
+        "debutant_accepte": 0,
+        "cadre": 22,
         "salaire_affiche": {
-          "offres": 6,
-          "mediane_mensuelle": 3958
+          "offres": 5,
+          "mediane_mensuelle": 3542
         },
-        "sans_nom_employeur": 1,
+        "sans_nom_employeur": 0,
         "entreprises": [
           {
             "nom": "RESEAU TALENTS",

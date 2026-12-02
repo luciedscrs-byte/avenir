@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-11-30T17:47:12+00:00",
+  "genere_le": "2026-12-02T00:43:13+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -278,6 +278,11 @@
     {
       "date": "2026-11-30",
       "total": 40,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-02",
+      "total": 44,
       "alternance": 0
     }
   ],
@@ -1993,12 +1998,42 @@
         "Réseaux sociaux": 13,
         "Automatisation / marketing automation": 1
       }
+    },
+    {
+      "date": "2026-12-02",
+      "avec_texte": 44,
+      "outils": {
+        "Anglais": 10,
+        "Canva": 8,
+        "PowerPoint": 7,
+        "Pack Office": 6,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Emailing / newsletter": 8,
+        "IA (ChatGPT, IA générative…)": 5,
+        "LinkedIn": 4,
+        "CRM": 4,
+        "SEO": 3,
+        "Excel": 4,
+        "Word": 2,
+        "Instagram": 2,
+        "Google Ads": 2,
+        "HubSpot": 2,
+        "WordPress": 2,
+        "TikTok": 1,
+        "Google Analytics / GA4": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 14,
+        "Automatisation / marketing automation": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-11-30",
-    "extractions": 55,
+    "au": "2026-12-02",
+    "extractions": 56,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2323,22 +2358,28 @@
         "total": 40,
         "nouvelles": 2,
         "disparues": 1
+      },
+      {
+        "date": "2026-12-02",
+        "total": 44,
+        "nouvelles": 7,
+        "disparues": 3
       }
     ],
-    "vues": 171,
+    "vues": 178,
     "toute_la_periode": 2,
-    "duree_mediane_jours": 6.0,
-    "n_duree": 96
+    "duree_mediane_jours": 6,
+    "n_duree": 99
   },
   "derniere": {
-    "date": "2026-11-30",
-    "total": 40,
+    "date": "2026-12-02",
+    "total": 44,
     "alternance": 0,
-    "part_salaire_affiche": 58,
+    "part_salaire_affiche": 50,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 28
+        "n": 32
       },
       {
         "nom": "CDD",
@@ -2348,17 +2389,17 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 40
+        "n": 44
       }
     ],
     "departements": [
       {
-        "nom": "75",
+        "nom": "69",
         "n": 6
       },
       {
-        "nom": "69",
-        "n": 5
+        "nom": "75",
+        "n": 6
       },
       {
         "nom": "92",
@@ -2366,6 +2407,10 @@
       },
       {
         "nom": "34",
+        "n": 2
+      },
+      {
+        "nom": "44",
         "n": 2
       },
       {
@@ -2377,20 +2422,16 @@
         "n": 2
       },
       {
-        "nom": "59",
+        "nom": "06",
         "n": 2
       },
       {
-        "nom": "80",
-        "n": 1
+        "nom": "83",
+        "n": 2
       },
       {
-        "nom": "2A",
-        "n": 1
-      },
-      {
-        "nom": "62",
-        "n": 1
+        "nom": "59",
+        "n": 2
       }
     ],
     "regions": [
@@ -2408,15 +2449,15 @@
       },
       {
         "nom": "Occitanie",
-        "n": 5
+        "n": 6
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 3
+        "n": 6
       },
       {
         "nom": "Pays de la Loire",
-        "n": 2
+        "n": 3
       },
       {
         "nom": "Corse",
@@ -2431,7 +2472,7 @@
         "n": 1
       },
       {
-        "nom": "Normandie",
+        "nom": "Bretagne",
         "n": 1
       }
     ],
@@ -2443,7 +2484,7 @@
     },
     "teletravail": {
       "offres": 3,
-      "sur": 40
+      "sur": 44
     },
     "entreprises": [
       {
@@ -2541,7 +2582,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 28,
+          "total": 32,
           "affichent": 15,
           "mediane": 2600,
           "min": 1900,
@@ -2553,7 +2594,7 @@
         {
           "nom": "CDD",
           "total": 12,
-          "affichent": 8,
+          "affichent": 7,
           "mediane": 2292,
           "min": 1867,
           "max": 3500,
@@ -2564,11 +2605,26 @@
       ]
     },
     "outils": {
-      "avec_texte": 40,
+      "avec_texte": 44,
       "liste": [
         {
+          "nom": "Anglais",
+          "offres": 10,
+          "entreprises": 7
+        },
+        {
           "nom": "Canva",
-          "offres": 9,
+          "offres": 8,
+          "entreprises": 6
+        },
+        {
+          "nom": "PowerPoint",
+          "offres": 7,
+          "entreprises": 6
+        },
+        {
+          "nom": "Pack Office",
+          "offres": 6,
           "entreprises": 6
         },
         {
@@ -2578,23 +2634,13 @@
         },
         {
           "nom": "Emailing / newsletter",
-          "offres": 7,
+          "offres": 8,
           "entreprises": 5
         },
         {
-          "nom": "PowerPoint",
-          "offres": 6,
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 5,
           "entreprises": 5
-        },
-        {
-          "nom": "Anglais",
-          "offres": 6,
-          "entreprises": 5
-        },
-        {
-          "nom": "Pack Office",
-          "offres": 6,
-          "entreprises": 4
         },
         {
           "nom": "LinkedIn",
@@ -2607,23 +2653,23 @@
           "entreprises": 4
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 4,
-          "entreprises": 4
-        },
-        {
-          "nom": "Instagram",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
           "nom": "SEO",
           "offres": 3,
           "entreprises": 3
         },
         {
           "nom": "Excel",
-          "offres": 5,
+          "offres": 4,
+          "entreprises": 2
+        },
+        {
+          "nom": "Word",
+          "offres": 2,
+          "entreprises": 2
+        },
+        {
+          "nom": "Instagram",
+          "offres": 2,
           "entreprises": 2
         },
         {
@@ -2640,16 +2686,6 @@
           "nom": "WordPress",
           "offres": 2,
           "entreprises": 2
-        },
-        {
-          "nom": "Word",
-          "offres": 1,
-          "entreprises": 1
-        },
-        {
-          "nom": "Facebook",
-          "offres": 1,
-          "entreprises": 1
         },
         {
           "nom": "TikTok",
@@ -2674,6 +2710,7 @@
       ],
       "absents": [
         "Figma",
+        "Facebook",
         "YouTube",
         "SEA",
         "Salesforce",
@@ -2688,23 +2725,23 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 12,
-    "part_competences": 48,
-    "debutant_accepte": 42,
+    "sans_nom_employeur": 13,
+    "part_competences": 43,
+    "debutant_accepte": 45,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 13,
-        "entreprises": 10
+        "offres": 14,
+        "entreprises": 12
       },
       {
         "nom": "Automatisation / marketing automation",
-        "offres": 1,
-        "entreprises": 1
+        "offres": 2,
+        "entreprises": 2
       }
     ],
     "variantes": {
-      "titres": 40,
+      "titres": 44,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -2722,12 +2759,12 @@
       "assistant_marketing": 17,
       "avec_digital": 2,
       "avec_alternance": 0,
-      "sans_marketing": 16,
+      "sans_marketing": 18,
       "exemples_sans_marketing": [
-        "ASSISTANT ADV F/H",
         "agent de planning (H/F)",
         "Adjoint de Direction (H/F)",
-        "Campaign Manager confirmé H/F"
+        "Campaign Manager confirmé H/F",
+        "Gestionnaire de planning (H/F)"
       ]
     }
   }

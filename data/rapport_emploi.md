@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-11-30 · **40 offres**
-- **Extractions disponibles** : 55, du 2026-10-07 au 2026-11-30
+- **Date d'extraction** : 2026-12-02 · **44 offres**
+- **Extractions disponibles** : 56, du 2026-10-07 au 2026-12-02
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -13,78 +13,77 @@
 | Île-de-France | 12 |
 | Hauts-de-France | 6 |
 | Auvergne-Rhône-Alpes | 6 |
-| Occitanie | 5 |
-| Provence-Alpes-Côte d'Azur | 3 |
-| Pays de la Loire | 2 |
+| Occitanie | 6 |
+| Provence-Alpes-Côte d'Azur | 6 |
+| Pays de la Loire | 3 |
 | Corse | 1 |
 | Grand Est | 1 |
 | Nouvelle-Aquitaine | 1 |
-| Normandie | 1 |
+| Bretagne | 1 |
 
 | Département | Offres |
 |---|---|
+| 69 | 6 |
 | 75 | 6 |
-| 69 | 5 |
 | 92 | 3 |
 | 34 | 2 |
+| 44 | 2 |
 | 93 | 2 |
 | 31 | 2 |
+| 06 | 2 |
+| 83 | 2 |
 | 59 | 2 |
-| 80 | 1 |
-| 2A | 1 |
-| 62 | 1 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **3** sur 40 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **3** sur 44 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
-| CDI | 28 |
+| CDI | 32 |
 | CDD | 12 |
 
 ## Salaires affichés (brut)
 
-Seules 58 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 50 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
-| CDI | 28 | 15 | 2600 € | 1900 – 6250 € | 31200 € |
-| CDD | 12 | 8 | 2292 € | 1867 – 3500 € | 27504 € |
+| CDI | 32 | 15 | 2600 € | 1900 – 6250 € | 31200 € |
+| CDD | 12 | 7 | 2292 € | 1867 – 3500 € | 27504 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 40 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 44 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
-| Canva | 6 | 9 |
+| Anglais | 7 | 10 |
+| Canva | 6 | 8 |
+| PowerPoint | 6 | 7 |
+| Pack Office | 6 | 6 |
 | Adobe (Photoshop, Illustrator, InDesign…) | 6 | 6 |
-| Emailing / newsletter | 5 | 7 |
-| PowerPoint | 5 | 6 |
-| Anglais | 5 | 6 |
-| Pack Office | 4 | 6 |
+| Emailing / newsletter | 5 | 8 |
+| IA (ChatGPT, IA générative…) | 5 | 5 |
 | LinkedIn | 4 | 4 |
 | CRM | 4 | 4 |
-| IA (ChatGPT, IA générative…) | 4 | 4 |
-| Instagram | 3 | 3 |
 | SEO | 3 | 3 |
-| Excel | 2 | 5 |
+| Excel | 2 | 4 |
+| Word | 2 | 2 |
+| Instagram | 2 | 2 |
 | Google Ads | 2 | 2 |
 | HubSpot | 2 | 2 |
 | WordPress | 2 | 2 |
-| Word | 1 | 1 |
-| Facebook | 1 | 1 |
 | TikTok | 1 | 1 |
 | Google Analytics / GA4 | 1 | 1 |
 | Meta Ads / Facebook Ads | 1 | 1 |
 | Power BI / Looker Studio | 1 | 1 |
 
-Suivis mais cités dans aucune annonce : Figma, YouTube, SEA, Salesforce, Mailchimp, Brevo, Sendinblue, Klaviyo, Shopify, Prestashop, SQL, Python, Semrush / Ahrefs, Google Tag Manager, Notion / Trello / Asana, Zapier.
+Suivis mais cités dans aucune annonce : Figma, Facebook, YouTube, SEA, Salesforce, Mailchimp, Brevo, Sendinblue, Klaviyo, Shopify, Prestashop, SQL, Python, Semrush / Ahrefs, Google Tag Manager, Notion / Trello / Asana, Zapier.
 
 ## Compétences renseignées par France Travail
 
-Seules 48 % des offres ont ce champ rempli.
+Seules 43 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -114,12 +113,12 @@ Seules 48 % des offres ont ce champ rempli.
 | MANPOWER | 1 |
 | FEDE DEPART ASS LOC ADMR | 1 |
 
-12 offres n'ont aucun nom d'employeur et ne sont pas classées.
+13 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 12 offres sur 40 (30 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, BLANCHE TACHE, publie 1 offres sur 40.
+- 13 offres sur 44 (30 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, BLANCHE TACHE, publie 1 offres sur 44.
 - Le salaire médian affiché en CDI (2600 € brut par mois, 15 offres seulement) est 7 % au-dessus du repère d'insertion (2433 €).
-- Seules 48 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 16 intitulés sur 40 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 43 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 18 intitulés sur 44 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
