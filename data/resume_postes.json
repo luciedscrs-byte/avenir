@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-02T00:43:44+00:00",
+  "genere_le": "2026-12-03T05:55:03+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -83,14 +83,18 @@
         {
           "date": "2026-12-02",
           "total": 43
+        },
+        {
+          "date": "2026-12-03",
+          "total": 45
         }
       ],
       "derniere": {
-        "date": "2026-12-02",
-        "total": 43,
+        "date": "2026-12-03",
+        "total": 45,
         "contrats": {
-          "CDD": 4,
-          "CDI": 39
+          "CDI": 41,
+          "CDD": 4
         },
         "regions": [
           {
@@ -106,25 +110,29 @@
             "n": 4
           },
           {
-            "nom": "Nouvelle-Aquitaine",
+            "nom": "Bretagne",
             "n": 3
           },
           {
-            "nom": "Hauts-de-France",
+            "nom": "Provence-Alpes-Côte d'Azur",
             "n": 3
           }
         ],
-        "debutant_accepte": 28,
-        "cadre": 30,
+        "debutant_accepte": 24,
+        "cadre": 31,
         "salaire_affiche": {
-          "offres": 22,
-          "mediane_mensuelle": 3792
+          "offres": 23,
+          "mediane_mensuelle": 3979
         },
         "sans_nom_employeur": 13,
         "entreprises": [
           {
             "nom": "ISAGRI",
             "n": 2
+          },
+          {
+            "nom": "OVOTEAM",
+            "n": 1
           },
           {
             "nom": "TOHO EUROPE LIMITED",
@@ -136,10 +144,6 @@
           },
           {
             "nom": "MISTRAL CONSTRUCTEUR",
-            "n": 1
-          },
-          {
-            "nom": "SERPINET CONSEIL RH",
             "n": 1
           }
         ]
@@ -223,19 +227,23 @@
         {
           "date": "2026-12-02",
           "total": 9
+        },
+        {
+          "date": "2026-12-03",
+          "total": 10
         }
       ],
       "derniere": {
-        "date": "2026-12-02",
-        "total": 9,
+        "date": "2026-12-03",
+        "total": 10,
         "contrats": {
-          "CDI": 8,
+          "CDI": 9,
           "CDD": 1
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 4
+            "n": 5
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
@@ -250,13 +258,13 @@
             "n": 1
           }
         ],
-        "debutant_accepte": 0,
-        "cadre": 22,
+        "debutant_accepte": 10,
+        "cadre": 20,
         "salaire_affiche": {
           "offres": 5,
           "mediane_mensuelle": 3542
         },
-        "sans_nom_employeur": 0,
+        "sans_nom_employeur": 1,
         "entreprises": [
           {
             "nom": "RESEAU TALENTS",
