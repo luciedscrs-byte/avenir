@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-03T05:55:03+00:00",
+  "genere_le": "2026-12-04T06:35:52+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -87,19 +87,23 @@
         {
           "date": "2026-12-03",
           "total": 45
+        },
+        {
+          "date": "2026-12-04",
+          "total": 47
         }
       ],
       "derniere": {
-        "date": "2026-12-03",
-        "total": 45,
+        "date": "2026-12-04",
+        "total": 47,
         "contrats": {
-          "CDI": 41,
+          "CDI": 43,
           "CDD": 4
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 19
+            "n": 20
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
@@ -107,7 +111,7 @@
           },
           {
             "nom": "Grand Est",
-            "n": 4
+            "n": 5
           },
           {
             "nom": "Bretagne",
@@ -118,14 +122,18 @@
             "n": 3
           }
         ],
-        "debutant_accepte": 24,
-        "cadre": 31,
+        "debutant_accepte": 23,
+        "cadre": 34,
         "salaire_affiche": {
-          "offres": 23,
-          "mediane_mensuelle": 3979
+          "offres": 24,
+          "mediane_mensuelle": 4177
         },
         "sans_nom_employeur": 13,
         "entreprises": [
+          {
+            "nom": "Talents Commerciaux",
+            "n": 2
+          },
           {
             "nom": "ISAGRI",
             "n": 2
@@ -140,10 +148,6 @@
           },
           {
             "nom": "NUMALLIANCE",
-            "n": 1
-          },
-          {
-            "nom": "MISTRAL CONSTRUCTEUR",
             "n": 1
           }
         ]
@@ -231,13 +235,17 @@
         {
           "date": "2026-12-03",
           "total": 10
+        },
+        {
+          "date": "2026-12-04",
+          "total": 9
         }
       ],
       "derniere": {
-        "date": "2026-12-03",
-        "total": 10,
+        "date": "2026-12-04",
+        "total": 9,
         "contrats": {
-          "CDI": 9,
+          "CDI": 8,
           "CDD": 1
         },
         "regions": [
@@ -250,19 +258,15 @@
             "n": 3
           },
           {
-            "nom": "Provence-Alpes-Côte d'Azur",
-            "n": 1
-          },
-          {
             "nom": "Outre-mer",
             "n": 1
           }
         ],
-        "debutant_accepte": 10,
-        "cadre": 20,
+        "debutant_accepte": 11,
+        "cadre": 22,
         "salaire_affiche": {
-          "offres": 5,
-          "mediane_mensuelle": 3542
+          "offres": 4,
+          "mediane_mensuelle": 4062
         },
         "sans_nom_employeur": 1,
         "entreprises": [
@@ -279,11 +283,11 @@
             "n": 1
           },
           {
-            "nom": "FRANCE LOCATIONS IMMOBILIERES - FLI",
+            "nom": "COMPETENCES + INTERIM",
             "n": 1
           },
           {
-            "nom": "COMPETENCES + INTERIM",
+            "nom": "Michael Page",
             "n": 1
           }
         ]
