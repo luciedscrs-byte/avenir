@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-04T06:35:52+00:00",
+  "genere_le": "2026-12-05T14:55:01+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -91,13 +91,17 @@
         {
           "date": "2026-12-04",
           "total": 47
+        },
+        {
+          "date": "2026-12-05",
+          "total": 44
         }
       ],
       "derniere": {
-        "date": "2026-12-04",
-        "total": 47,
+        "date": "2026-12-05",
+        "total": 44,
         "contrats": {
-          "CDI": 43,
+          "CDI": 40,
           "CDD": 4
         },
         "regions": [
@@ -106,11 +110,11 @@
             "n": 20
           },
           {
-            "nom": "Auvergne-Rhône-Alpes",
-            "n": 6
+            "nom": "Grand Est",
+            "n": 5
           },
           {
-            "nom": "Grand Est",
+            "nom": "Auvergne-Rhône-Alpes",
             "n": 5
           },
           {
@@ -123,10 +127,10 @@
           }
         ],
         "debutant_accepte": 23,
-        "cadre": 34,
+        "cadre": 32,
         "salaire_affiche": {
-          "offres": 24,
-          "mediane_mensuelle": 4177
+          "offres": 22,
+          "mediane_mensuelle": 3792
         },
         "sans_nom_employeur": 13,
         "entreprises": [
@@ -239,10 +243,14 @@
         {
           "date": "2026-12-04",
           "total": 9
+        },
+        {
+          "date": "2026-12-05",
+          "total": 9
         }
       ],
       "derniere": {
-        "date": "2026-12-04",
+        "date": "2026-12-05",
         "total": 9,
         "contrats": {
           "CDI": 8,
@@ -251,11 +259,15 @@
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 5
+            "n": 4
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
             "n": 3
+          },
+          {
+            "nom": "Grand Est",
+            "n": 1
           },
           {
             "nom": "Outre-mer",
@@ -263,12 +275,12 @@
           }
         ],
         "debutant_accepte": 11,
-        "cadre": 22,
+        "cadre": 33,
         "salaire_affiche": {
-          "offres": 4,
-          "mediane_mensuelle": 4062
+          "offres": 5,
+          "mediane_mensuelle": 3542
         },
-        "sans_nom_employeur": 1,
+        "sans_nom_employeur": 2,
         "entreprises": [
           {
             "nom": "RESEAU TALENTS",

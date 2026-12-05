@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-04T06:35:18+00:00",
+  "genere_le": "2026-12-05T14:54:21+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -298,6 +298,11 @@
     {
       "date": "2026-12-04",
       "total": 123,
+      "alternance": 37
+    },
+    {
+      "date": "2026-12-05",
+      "total": 122,
       "alternance": 37
     }
   ],
@@ -2383,12 +2388,46 @@
         "Analyse de données (data)": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-05",
+      "avec_texte": 122,
+      "outils": {
+        "Anglais": 20,
+        "Pack Office": 11,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 11,
+        "Canva": 14,
+        "PowerPoint": 11,
+        "Excel": 12,
+        "Emailing / newsletter": 16,
+        "LinkedIn": 9,
+        "CRM": 9,
+        "IA (ChatGPT, IA générative…)": 6,
+        "SEO": 11,
+        "Instagram": 7,
+        "Word": 5,
+        "Facebook": 6,
+        "TikTok": 4,
+        "Google Ads": 4,
+        "SEA": 3,
+        "Semrush / Ahrefs": 3,
+        "YouTube": 2,
+        "HubSpot": 2,
+        "WordPress": 2,
+        "Meta Ads / Facebook Ads": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 40,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-04",
-    "extractions": 58,
+    "au": "2026-12-05",
+    "extractions": 59,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2731,22 +2770,28 @@
         "total": 123,
         "nouvelles": 9,
         "disparues": 3
+      },
+      {
+        "date": "2026-12-05",
+        "total": 122,
+        "nouvelles": 7,
+        "disparues": 8
       }
     ],
-    "vues": 414,
-    "toute_la_periode": 28,
-    "duree_mediane_jours": 7,
-    "n_duree": 183
+    "vues": 421,
+    "toute_la_periode": 25,
+    "duree_mediane_jours": 7.5,
+    "n_duree": 188
   },
   "derniere": {
-    "date": "2026-12-04",
-    "total": 123,
+    "date": "2026-12-05",
+    "total": 122,
     "alternance": 37,
-    "part_salaire_affiche": 25,
+    "part_salaire_affiche": 26,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 60
+        "n": 59
       },
       {
         "nom": "CDD",
@@ -2760,7 +2805,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 86
+        "n": 85
       },
       {
         "nom": "Contrat apprentissage",
@@ -2778,23 +2823,19 @@
       },
       {
         "nom": "75",
-        "n": 19
+        "n": 21
       },
       {
         "nom": "92",
         "n": 10
       },
       {
-        "nom": "93",
-        "n": 7
-      },
-      {
         "nom": "69",
         "n": 6
       },
       {
-        "nom": "974",
-        "n": 4
+        "nom": "93",
+        "n": 5
       },
       {
         "nom": "33",
@@ -2805,18 +2846,22 @@
         "n": 3
       },
       {
-        "nom": "94",
+        "nom": "31",
         "n": 3
       },
       {
-        "nom": "31",
+        "nom": "79",
+        "n": 3
+      },
+      {
+        "nom": "83",
         "n": 3
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 46
+        "n": 45
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
@@ -2839,20 +2884,20 @@
         "n": 7
       },
       {
-        "nom": "Outre-mer",
-        "n": 6
+        "nom": "Pays de la Loire",
+        "n": 5
       },
       {
-        "nom": "Pays de la Loire",
+        "nom": "Grand Est",
+        "n": 4
+      },
+      {
+        "nom": "Outre-mer",
         "n": 4
       },
       {
         "nom": "Normandie",
         "n": 4
-      },
-      {
-        "nom": "Grand Est",
-        "n": 3
       }
     ],
     "canaux": null,
@@ -2864,8 +2909,8 @@
       ]
     },
     "teletravail": {
-      "offres": 6,
-      "sur": 123
+      "offres": 5,
+      "sur": 122
     },
     "entreprises": [
       {
@@ -2874,7 +2919,7 @@
       },
       {
         "nom": "ISCOD",
-        "n": 13
+        "n": 14
       },
       {
         "nom": "MCDONALD'S",
@@ -2897,15 +2942,15 @@
         "n": 2
       },
       {
-        "nom": "Tetranergy Business School Réunion",
-        "n": 2
-      },
-      {
-        "nom": "LHH RECRUITMENT SOLUTIONS",
+        "nom": "MEDIAPLUS FRANCE",
         "n": 1
       },
       {
-        "nom": "IZIWORK",
+        "nom": "ARCHITECTURE STUDIO",
+        "n": 1
+      },
+      {
+        "nom": "AFPA ENTREPRISES",
         "n": 1
       }
     ],
@@ -2914,7 +2959,7 @@
         "EFC",
         "ISCOD"
       ],
-      "part": 29
+      "part": 30
     },
     "competences": [
       {
@@ -2922,12 +2967,12 @@
         "n": 23
       },
       {
-        "nom": "Concevoir des supports de communication et d'image",
-        "n": 4
+        "nom": "Utiliser les outils numériques",
+        "n": 6
       },
       {
-        "nom": "Utiliser les outils numériques",
-        "n": 4
+        "nom": "Concevoir des supports de communication et d'image",
+        "n": 5
       },
       {
         "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
@@ -2946,15 +2991,15 @@
         "n": 3
       },
       {
-        "nom": "Analyser les performances de l'équipe et proposer des améliorations",
-        "n": 3
-      },
-      {
         "nom": "Participer aux phases créatives d'un projet marketing",
         "n": 2
       },
       {
         "nom": "Mener une campagne d'e-mailing",
+        "n": 2
+      },
+      {
+        "nom": "Optimiser le référencement naturel (SEO) des sites web",
         "n": 2
       }
     ],
@@ -2963,12 +3008,12 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 60,
+          "total": 59,
           "affichent": 16,
-          "mediane": 2600,
+          "mediane": 2550,
           "min": 1350,
           "max": 6250,
-          "mediane_annuelle": 31200,
+          "mediane_annuelle": 30600,
           "min_annuel": 16200,
           "max_annuel": 75000
         },
@@ -2984,6 +3029,17 @@
           "max_annuel": 15900
         },
         {
+          "nom": "CDD",
+          "total": 13,
+          "affichent": 8,
+          "mediane": 2396,
+          "min": 1868,
+          "max": 3500,
+          "mediane_annuelle": 28752,
+          "min_annuel": 22416,
+          "max_annuel": 42000
+        },
+        {
           "nom": "Intérim",
           "total": 13,
           "affichent": 6,
@@ -2993,27 +3049,26 @@
           "mediane_annuelle": 36696,
           "min_annuel": 22500,
           "max_annuel": 41004
-        },
-        {
-          "nom": "CDD",
-          "total": 13,
-          "affichent": 7,
-          "mediane": 2292,
-          "min": 1867,
-          "max": 3500,
-          "mediane_annuelle": 27504,
-          "min_annuel": 22404,
-          "max_annuel": 42000
         }
       ]
     },
     "outils": {
-      "avec_texte": 123,
+      "avec_texte": 122,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 18,
-          "entreprises": 15
+          "offres": 20,
+          "entreprises": 17
+        },
+        {
+          "nom": "Pack Office",
+          "offres": 11,
+          "entreprises": 11
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 11,
+          "entreprises": 11
         },
         {
           "nom": "Canva",
@@ -3026,34 +3081,19 @@
           "entreprises": 10
         },
         {
-          "nom": "Pack Office",
-          "offres": 10,
-          "entreprises": 10
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 10,
-          "entreprises": 10
-        },
-        {
           "nom": "Excel",
-          "offres": 13,
+          "offres": 12,
           "entreprises": 9
         },
         {
           "nom": "Emailing / newsletter",
-          "offres": 17,
-          "entreprises": 8
+          "offres": 16,
+          "entreprises": 7
         },
         {
           "nom": "LinkedIn",
           "offres": 9,
           "entreprises": 7
-        },
-        {
-          "nom": "SEO",
-          "offres": 11,
-          "entreprises": 6
         },
         {
           "nom": "CRM",
@@ -3064,6 +3104,11 @@
           "nom": "IA (ChatGPT, IA générative…)",
           "offres": 6,
           "entreprises": 6
+        },
+        {
+          "nom": "SEO",
+          "offres": 11,
+          "entreprises": 5
         },
         {
           "nom": "Instagram",
@@ -3081,18 +3126,13 @@
           "entreprises": 4
         },
         {
-          "nom": "Google Ads",
-          "offres": 5,
-          "entreprises": 4
-        },
-        {
           "nom": "TikTok",
           "offres": 4,
           "entreprises": 4
         },
         {
-          "nom": "WordPress",
-          "offres": 3,
+          "nom": "Google Ads",
+          "offres": 4,
           "entreprises": 3
         },
         {
@@ -3116,9 +3156,9 @@
           "entreprises": 2
         },
         {
-          "nom": "Google Analytics / GA4",
-          "offres": 1,
-          "entreprises": 1
+          "nom": "WordPress",
+          "offres": 2,
+          "entreprises": 2
         },
         {
           "nom": "Meta Ads / Facebook Ads",
@@ -3133,6 +3173,7 @@
       ],
       "absents": [
         "Figma",
+        "Google Analytics / GA4",
         "Salesforce",
         "Mailchimp, Brevo, Sendinblue, Klaviyo",
         "Shopify",
@@ -3145,13 +3186,13 @@
       ]
     },
     "sans_nom_employeur": 29,
-    "part_competences": 19,
-    "debutant_accepte": 61,
+    "part_competences": 20,
+    "debutant_accepte": 63,
     "mots": [
       {
         "nom": "Réseaux sociaux",
         "offres": 40,
-        "entreprises": 20
+        "entreprises": 19
       },
       {
         "nom": "Automatisation / marketing automation",
@@ -3159,22 +3200,17 @@
         "entreprises": 2
       },
       {
-        "nom": "Analyse de données (data)",
-        "offres": 1,
-        "entreprises": 1
-      },
-      {
         "nom": "Transition écologique / RSE",
-        "offres": 1,
-        "entreprises": 1
+        "offres": 2,
+        "entreprises": 2
       }
     ],
     "variantes": {
-      "titres": 123,
+      "titres": 122,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 59
+          "n": 61
         },
         {
           "nom": "Assistant(e) marketing et communication",
@@ -3185,15 +3221,15 @@
           "n": 8
         }
       ],
-      "assistant_marketing": 70,
-      "avec_digital": 4,
-      "avec_alternance": 29,
+      "assistant_marketing": 69,
+      "avec_digital": 3,
+      "avec_alternance": 31,
       "sans_marketing": 35,
       "exemples_sans_marketing": [
-        "Assistant ADV H/F",
         "Assistant Packaging F/H",
         "agent de planning (H/F)",
-        "Adjoint au Directeur H/F"
+        "Adjoint au Directeur H/F",
+        "Superviseur télévente H/F"
       ]
     }
   }
