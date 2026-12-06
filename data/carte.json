@@ -1,10 +1,10 @@
 {
- "genere_le": "2026-12-05T14:55:01+00:00",
+ "genere_le": "2026-12-06T14:53:39+00:00",
  "regle": "entreprises : département du siège ; offres : département du lieu de travail, vrais CDI / CDD, chaque offre comptée une fois",
  "postes": {
   "assistant-marketing": {
    "libelle": "Assistant marketing",
-   "n": 67,
+   "n": 69,
    "depuis": "2026-10-07"
   }
  },
@@ -247,8 +247,8 @@
     "total": 887
    },
    "offres": {
-    "assistant-marketing": 7,
-    "total": 7
+    "assistant-marketing": 8,
+    "total": 8
    }
   },
   "34": {
@@ -819,7 +819,8 @@
     "total": 434
    },
    "offres": {
-    "total": 0
+    "assistant-marketing": 1,
+    "total": 1
    }
   },
   "972": {

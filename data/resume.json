@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-05T14:54:21+00:00",
+  "genere_le": "2026-12-06T14:53:11+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -303,6 +303,11 @@
     {
       "date": "2026-12-05",
       "total": 122,
+      "alternance": 37
+    },
+    {
+      "date": "2026-12-06",
+      "total": 124,
       "alternance": 37
     }
   ],
@@ -2422,12 +2427,46 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 2
       }
+    },
+    {
+      "date": "2026-12-06",
+      "avec_texte": 124,
+      "outils": {
+        "Anglais": 21,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 12,
+        "Pack Office": 11,
+        "Canva": 14,
+        "PowerPoint": 11,
+        "Excel": 12,
+        "Emailing / newsletter": 15,
+        "LinkedIn": 9,
+        "CRM": 10,
+        "IA (ChatGPT, IA générative…)": 6,
+        "SEO": 11,
+        "Instagram": 7,
+        "Word": 5,
+        "Facebook": 6,
+        "TikTok": 4,
+        "Google Ads": 4,
+        "SEA": 3,
+        "Semrush / Ahrefs": 3,
+        "YouTube": 2,
+        "HubSpot": 2,
+        "WordPress": 2,
+        "Meta Ads / Facebook Ads": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 39,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-05",
-    "extractions": 59,
+    "au": "2026-12-06",
+    "extractions": 60,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2776,18 +2815,24 @@
         "total": 122,
         "nouvelles": 7,
         "disparues": 8
+      },
+      {
+        "date": "2026-12-06",
+        "total": 124,
+        "nouvelles": 3,
+        "disparues": 1
       }
     ],
-    "vues": 421,
+    "vues": 424,
     "toute_la_periode": 25,
-    "duree_mediane_jours": 7.5,
-    "n_duree": 188
+    "duree_mediane_jours": 8,
+    "n_duree": 189
   },
   "derniere": {
-    "date": "2026-12-05",
-    "total": 122,
+    "date": "2026-12-06",
+    "total": 124,
     "alternance": 37,
-    "part_salaire_affiche": 26,
+    "part_salaire_affiche": 27,
     "contrats": [
       {
         "nom": "CDI",
@@ -2795,7 +2840,7 @@
       },
       {
         "nom": "CDD",
-        "n": 50
+        "n": 52
       },
       {
         "nom": "Intérim",
@@ -2805,7 +2850,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 85
+        "n": 87
       },
       {
         "nom": "Contrat apprentissage",
@@ -2823,7 +2868,7 @@
       },
       {
         "nom": "75",
-        "n": 21
+        "n": 22
       },
       {
         "nom": "92",
@@ -2834,12 +2879,12 @@
         "n": 6
       },
       {
-        "nom": "93",
+        "nom": "33",
         "n": 5
       },
       {
-        "nom": "33",
-        "n": 4
+        "nom": "93",
+        "n": 5
       },
       {
         "nom": "34",
@@ -2850,18 +2895,18 @@
         "n": 3
       },
       {
-        "nom": "79",
+        "nom": "95",
         "n": 3
       },
       {
-        "nom": "83",
+        "nom": "79",
         "n": 3
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 45
+        "n": 46
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
@@ -2877,7 +2922,7 @@
       },
       {
         "nom": "Nouvelle-Aquitaine",
-        "n": 9
+        "n": 10
       },
       {
         "nom": "Hauts-de-France",
@@ -2910,7 +2955,7 @@
     },
     "teletravail": {
       "offres": 5,
-      "sur": 122
+      "sur": 124
     },
     "entreprises": [
       {
@@ -2920,6 +2965,10 @@
       {
         "nom": "ISCOD",
         "n": 14
+      },
+      {
+        "nom": "Michael Page",
+        "n": 3
       },
       {
         "nom": "MCDONALD'S",
@@ -2947,10 +2996,6 @@
       },
       {
         "nom": "ARCHITECTURE STUDIO",
-        "n": 1
-      },
-      {
-        "nom": "AFPA ENTREPRISES",
         "n": 1
       }
     ],
@@ -3030,12 +3075,12 @@
         },
         {
           "nom": "CDD",
-          "total": 13,
-          "affichent": 8,
-          "mediane": 2396,
+          "total": 15,
+          "affichent": 10,
+          "mediane": 2417,
           "min": 1868,
           "max": 3500,
-          "mediane_annuelle": 28752,
+          "mediane_annuelle": 29004,
           "min_annuel": 22416,
           "max_annuel": 42000
         },
@@ -3053,20 +3098,20 @@
       ]
     },
     "outils": {
-      "avec_texte": 122,
+      "avec_texte": 124,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 20,
+          "offres": 21,
           "entreprises": 17
         },
         {
-          "nom": "Pack Office",
-          "offres": 11,
-          "entreprises": 11
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 12,
+          "entreprises": 12
         },
         {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "nom": "Pack Office",
           "offres": 11,
           "entreprises": 11
         },
@@ -3087,7 +3132,7 @@
         },
         {
           "nom": "Emailing / newsletter",
-          "offres": 16,
+          "offres": 15,
           "entreprises": 7
         },
         {
@@ -3097,7 +3142,7 @@
         },
         {
           "nom": "CRM",
-          "offres": 9,
+          "offres": 10,
           "entreprises": 6
         },
         {
@@ -3186,12 +3231,12 @@
       ]
     },
     "sans_nom_employeur": 29,
-    "part_competences": 20,
-    "debutant_accepte": 63,
+    "part_competences": 19,
+    "debutant_accepte": 62,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 40,
+        "offres": 39,
         "entreprises": 19
       },
       {
@@ -3206,11 +3251,11 @@
       }
     ],
     "variantes": {
-      "titres": 122,
+      "titres": 124,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 61
+          "n": 63
         },
         {
           "nom": "Assistant(e) marketing et communication",
@@ -3221,7 +3266,7 @@
           "n": 8
         }
       ],
-      "assistant_marketing": 69,
+      "assistant_marketing": 71,
       "avec_digital": 3,
       "avec_alternance": 31,
       "sans_marketing": 35,

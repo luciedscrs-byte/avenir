@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-05T14:54:25+00:00",
+  "genere_le": "2026-12-06T14:53:14+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -298,6 +298,11 @@
     {
       "date": "2026-12-05",
       "total": 46,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-06",
+      "total": 48,
       "alternance": 0
     }
   ],
@@ -2133,12 +2138,42 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-06",
+      "avec_texte": 48,
+      "outils": {
+        "Anglais": 12,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 7,
+        "PowerPoint": 7,
+        "Pack Office": 6,
+        "Canva": 7,
+        "CRM": 5,
+        "IA (ChatGPT, IA générative…)": 5,
+        "Emailing / newsletter": 5,
+        "Excel": 4,
+        "LinkedIn": 3,
+        "SEO": 3,
+        "Word": 2,
+        "HubSpot": 2,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Google Ads": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 13,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-05",
-    "extractions": 59,
+    "au": "2026-12-06",
+    "extractions": 60,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2487,18 +2522,24 @@
         "total": 46,
         "nouvelles": 4,
         "disparues": 4
+      },
+      {
+        "date": "2026-12-06",
+        "total": 48,
+        "nouvelles": 2,
+        "disparues": 0
       }
     ],
-    "vues": 190,
+    "vues": 192,
     "toute_la_periode": 1,
     "duree_mediane_jours": 6.0,
     "n_duree": 108
   },
   "derniere": {
-    "date": "2026-12-05",
-    "total": 46,
+    "date": "2026-12-06",
+    "total": 48,
     "alternance": 0,
-    "part_salaire_affiche": 50,
+    "part_salaire_affiche": 52,
     "contrats": [
       {
         "nom": "CDI",
@@ -2506,13 +2547,13 @@
       },
       {
         "nom": "CDD",
-        "n": 12
+        "n": 14
       }
     ],
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 46
+        "n": 48
       }
     ],
     "departements": [
@@ -2525,11 +2566,11 @@
         "n": 5
       },
       {
-        "nom": "92",
-        "n": 3
+        "nom": "33",
+        "n": 4
       },
       {
-        "nom": "33",
+        "nom": "92",
         "n": 3
       },
       {
@@ -2560,7 +2601,7 @@
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 12
+        "n": 13
       },
       {
         "nom": "Occitanie",
@@ -2575,15 +2616,15 @@
         "n": 5
       },
       {
+        "nom": "Nouvelle-Aquitaine",
+        "n": 5
+      },
+      {
         "nom": "Hauts-de-France",
         "n": 4
       },
       {
         "nom": "Pays de la Loire",
-        "n": 4
-      },
-      {
-        "nom": "Nouvelle-Aquitaine",
         "n": 4
       },
       {
@@ -2607,9 +2648,13 @@
     },
     "teletravail": {
       "offres": 1,
-      "sur": 46
+      "sur": 48
     },
     "entreprises": [
+      {
+        "nom": "Michael Page",
+        "n": 2
+      },
       {
         "nom": "MEDIAPLUS FRANCE",
         "n": 1
@@ -2645,18 +2690,14 @@
       {
         "nom": "SENTEO",
         "n": 1
-      },
-      {
-        "nom": "LEBRUN SA",
-        "n": 1
       }
     ],
     "concentration_top2": {
       "noms": [
-        "MEDIAPLUS FRANCE",
-        "ARCHITECTURE STUDIO"
+        "Michael Page",
+        "MEDIAPLUS FRANCE"
       ],
-      "part": 4
+      "part": 6
     },
     "competences": [
       {
@@ -2716,24 +2757,29 @@
         },
         {
           "nom": "CDD",
-          "total": 12,
-          "affichent": 8,
-          "mediane": 2396,
+          "total": 14,
+          "affichent": 10,
+          "mediane": 2417,
           "min": 1868,
           "max": 3500,
-          "mediane_annuelle": 28752,
+          "mediane_annuelle": 29004,
           "min_annuel": 22416,
           "max_annuel": 42000
         }
       ]
     },
     "outils": {
-      "avec_texte": 46,
+      "avec_texte": 48,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 11,
-          "entreprises": 9
+          "offres": 12,
+          "entreprises": 10
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 7,
+          "entreprises": 7
         },
         {
           "nom": "PowerPoint",
@@ -2742,11 +2788,6 @@
         },
         {
           "nom": "Pack Office",
-          "offres": 6,
-          "entreprises": 6
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
           "offres": 6,
           "entreprises": 6
         },
@@ -2845,8 +2886,8 @@
       ]
     },
     "sans_nom_employeur": 13,
-    "part_competences": 41,
-    "debutant_accepte": 46,
+    "part_competences": 40,
+    "debutant_accepte": 44,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -2865,11 +2906,11 @@
       }
     ],
     "variantes": {
-      "titres": 46,
+      "titres": 48,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 15
+          "n": 17
         },
         {
           "nom": "Assistant(e) marketing et communication",
@@ -2880,7 +2921,7 @@
           "n": 1
         }
       ],
-      "assistant_marketing": 15,
+      "assistant_marketing": 17,
       "avec_digital": 1,
       "avec_alternance": 0,
       "sans_marketing": 21,

@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-12-05 · **46 offres**
-- **Extractions disponibles** : 59, du 2026-10-07 au 2026-12-05
+- **Date d'extraction** : 2026-12-06 · **48 offres**
+- **Extractions disponibles** : 60, du 2026-10-07 au 2026-12-06
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -10,13 +10,13 @@
 
 | Région | Offres |
 |---|---|
-| Île-de-France | 12 |
+| Île-de-France | 13 |
 | Occitanie | 7 |
 | Provence-Alpes-Côte d'Azur | 6 |
 | Auvergne-Rhône-Alpes | 5 |
+| Nouvelle-Aquitaine | 5 |
 | Hauts-de-France | 4 |
 | Pays de la Loire | 4 |
-| Nouvelle-Aquitaine | 4 |
 | Corse | 1 |
 | Grand Est | 1 |
 | Bretagne | 1 |
@@ -25,8 +25,8 @@
 |---|---|
 | 75 | 8 |
 | 69 | 5 |
+| 33 | 4 |
 | 92 | 3 |
-| 33 | 3 |
 | 34 | 2 |
 | 44 | 2 |
 | 31 | 2 |
@@ -34,34 +34,34 @@
 | 06 | 2 |
 | 83 | 2 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **1** sur 46 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **1** sur 48 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
 | CDI | 34 |
-| CDD | 12 |
+| CDD | 14 |
 
 ## Salaires affichés (brut)
 
-Seules 50 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 52 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
 | CDI | 34 | 15 | 2600 € | 1900 – 6250 € | 31200 € |
-| CDD | 12 | 8 | 2396 € | 1868 – 3500 € | 28752 € |
+| CDD | 14 | 10 | 2417 € | 1868 – 3500 € | 29004 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 46 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 48 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
-| Anglais | 9 | 11 |
+| Anglais | 10 | 12 |
+| Adobe (Photoshop, Illustrator, InDesign…) | 7 | 7 |
 | PowerPoint | 6 | 7 |
 | Pack Office | 6 | 6 |
-| Adobe (Photoshop, Illustrator, InDesign…) | 6 | 6 |
 | Canva | 5 | 7 |
 | CRM | 5 | 5 |
 | IA (ChatGPT, IA générative…) | 5 | 5 |
@@ -82,7 +82,7 @@ Suivis mais cités dans aucune annonce : Figma, Facebook, YouTube, SEA, Google A
 
 ## Compétences renseignées par France Travail
 
-Seules 41 % des offres ont ce champ rempli.
+Seules 40 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -101,6 +101,7 @@ Seules 41 % des offres ont ce champ rempli.
 
 | Entreprise | Offres |
 |---|---|
+| Michael Page | 2 |
 | MEDIAPLUS FRANCE | 1 |
 | ARCHITECTURE STUDIO | 1 |
 | BLANCHE TACHE | 1 |
@@ -110,14 +111,13 @@ Seules 41 % des offres ont ce champ rempli.
 | RANDSTAD | 1 |
 | H&BC | 1 |
 | SENTEO | 1 |
-| LEBRUN SA | 1 |
 
 13 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 13 offres sur 46 (28 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, MEDIAPLUS FRANCE, publie 1 offres sur 46.
+- 13 offres sur 48 (27 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, Michael Page, publie 2 offres sur 48.
 - Le salaire médian affiché en CDI (2600 € brut par mois, 15 offres seulement) est 7 % au-dessus du repère d'insertion (2433 €).
-- Seules 41 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 21 intitulés sur 46 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 40 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 21 intitulés sur 48 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
