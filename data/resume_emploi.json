@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-06T14:53:14+00:00",
+  "genere_le": "2026-12-07T17:53:21+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -303,6 +303,11 @@
     {
       "date": "2026-12-06",
       "total": 48,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-07",
+      "total": 50,
       "alternance": 0
     }
   ],
@@ -2168,12 +2173,42 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-07",
+      "avec_texte": 50,
+      "outils": {
+        "Anglais": 14,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 8,
+        "PowerPoint": 7,
+        "Pack Office": 6,
+        "CRM": 6,
+        "Canva": 7,
+        "Emailing / newsletter": 7,
+        "IA (ChatGPT, IA générative…)": 5,
+        "LinkedIn": 4,
+        "SEO": 4,
+        "Excel": 4,
+        "Word": 2,
+        "Google Ads": 2,
+        "HubSpot": 2,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 13,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-06",
-    "extractions": 60,
+    "au": "2026-12-07",
+    "extractions": 61,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2528,22 +2563,28 @@
         "total": 48,
         "nouvelles": 2,
         "disparues": 0
+      },
+      {
+        "date": "2026-12-07",
+        "total": 50,
+        "nouvelles": 3,
+        "disparues": 1
       }
     ],
-    "vues": 192,
+    "vues": 194,
     "toute_la_periode": 1,
     "duree_mediane_jours": 6.0,
     "n_duree": 108
   },
   "derniere": {
-    "date": "2026-12-06",
-    "total": 48,
+    "date": "2026-12-07",
+    "total": 50,
     "alternance": 0,
     "part_salaire_affiche": 52,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 34
+        "n": 36
       },
       {
         "nom": "CDD",
@@ -2553,17 +2594,17 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 48
+        "n": 50
       }
     ],
     "departements": [
       {
         "nom": "75",
-        "n": 8
+        "n": 9
       },
       {
         "nom": "69",
-        "n": 5
+        "n": 4
       },
       {
         "nom": "33",
@@ -2601,7 +2642,7 @@
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 13
+        "n": 14
       },
       {
         "nom": "Occitanie",
@@ -2628,15 +2669,15 @@
         "n": 4
       },
       {
+        "nom": "Bourgogne-Franche-Comté",
+        "n": 1
+      },
+      {
         "nom": "Corse",
         "n": 1
       },
       {
         "nom": "Grand Est",
-        "n": 1
-      },
-      {
-        "nom": "Bretagne",
         "n": 1
       }
     ],
@@ -2648,7 +2689,7 @@
     },
     "teletravail": {
       "offres": 1,
-      "sur": 48
+      "sur": 50
     },
     "entreprises": [
       {
@@ -2656,11 +2697,23 @@
         "n": 2
       },
       {
+        "nom": "KEOLIS BEAUNE MOBILITES",
+        "n": 1
+      },
+      {
+        "nom": "Softing ITN France",
+        "n": 1
+      },
+      {
         "nom": "MEDIAPLUS FRANCE",
         "n": 1
       },
       {
         "nom": "ARCHITECTURE STUDIO",
+        "n": 1
+      },
+      {
+        "nom": "JANUS CESSION KONSULT & KAPITALINVEST",
         "n": 1
       },
       {
@@ -2678,31 +2731,31 @@
       {
         "nom": "INST EDUCAT MOTRICE A CASARELLA",
         "n": 1
-      },
-      {
-        "nom": "RANDSTAD",
-        "n": 1
-      },
-      {
-        "nom": "H&BC",
-        "n": 1
-      },
-      {
-        "nom": "SENTEO",
-        "n": 1
       }
     ],
     "concentration_top2": {
       "noms": [
         "Michael Page",
-        "MEDIAPLUS FRANCE"
+        "KEOLIS BEAUNE MOBILITES"
       ],
       "part": 6
     },
     "competences": [
       {
         "nom": "Mettre en place des solutions d'amélioration de la performance",
-        "n": 19
+        "n": 20
+      },
+      {
+        "nom": "Marketing des réseaux sociaux",
+        "n": 4
+      },
+      {
+        "nom": "Elaborer une stratégie de marketing digital",
+        "n": 4
+      },
+      {
+        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
+        "n": 4
       },
       {
         "nom": "Concevoir des supports de communication et d'image",
@@ -2713,15 +2766,7 @@
         "n": 4
       },
       {
-        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
-        "n": 3
-      },
-      {
-        "nom": "Marketing des réseaux sociaux",
-        "n": 3
-      },
-      {
-        "nom": "Elaborer une stratégie de marketing digital",
+        "nom": "Optimiser le référencement naturel (SEO) des sites web",
         "n": 3
       },
       {
@@ -2730,10 +2775,6 @@
       },
       {
         "nom": "Mener une campagne d'e-mailing",
-        "n": 2
-      },
-      {
-        "nom": "Optimiser le référencement naturel (SEO) des sites web",
         "n": 2
       },
       {
@@ -2746,13 +2787,13 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 34,
-          "affichent": 15,
-          "mediane": 2600,
-          "min": 1900,
+          "total": 36,
+          "affichent": 16,
+          "mediane": 2550,
+          "min": 2000,
           "max": 6250,
-          "mediane_annuelle": 31200,
-          "min_annuel": 22800,
+          "mediane_annuelle": 30600,
+          "min_annuel": 24000,
           "max_annuel": 75000
         },
         {
@@ -2769,17 +2810,17 @@
       ]
     },
     "outils": {
-      "avec_texte": 48,
+      "avec_texte": 50,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 12,
-          "entreprises": 10
+          "offres": 14,
+          "entreprises": 12
         },
         {
           "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 7,
-          "entreprises": 7
+          "offres": 8,
+          "entreprises": 8
         },
         {
           "nom": "PowerPoint",
@@ -2792,13 +2833,18 @@
           "entreprises": 6
         },
         {
+          "nom": "CRM",
+          "offres": 6,
+          "entreprises": 6
+        },
+        {
           "nom": "Canva",
           "offres": 7,
           "entreprises": 5
         },
         {
-          "nom": "CRM",
-          "offres": 5,
+          "nom": "Emailing / newsletter",
+          "offres": 7,
           "entreprises": 5
         },
         {
@@ -2807,9 +2853,14 @@
           "entreprises": 5
         },
         {
-          "nom": "Emailing / newsletter",
-          "offres": 5,
-          "entreprises": 3
+          "nom": "LinkedIn",
+          "offres": 4,
+          "entreprises": 4
+        },
+        {
+          "nom": "SEO",
+          "offres": 4,
+          "entreprises": 4
         },
         {
           "nom": "Excel",
@@ -2817,17 +2868,12 @@
           "entreprises": 3
         },
         {
-          "nom": "LinkedIn",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
-          "nom": "SEO",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
           "nom": "Word",
+          "offres": 2,
+          "entreprises": 2
+        },
+        {
+          "nom": "Google Ads",
           "offres": 2,
           "entreprises": 2
         },
@@ -2843,11 +2889,6 @@
         },
         {
           "nom": "TikTok",
-          "offres": 1,
-          "entreprises": 1
-        },
-        {
-          "nom": "Google Ads",
           "offres": 1,
           "entreprises": 1
         },
@@ -2886,8 +2927,8 @@
       ]
     },
     "sans_nom_employeur": 13,
-    "part_competences": 40,
-    "debutant_accepte": 44,
+    "part_competences": 42,
+    "debutant_accepte": 42,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -2906,7 +2947,7 @@
       }
     ],
     "variantes": {
-      "titres": 48,
+      "titres": 50,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -2914,7 +2955,7 @@
         },
         {
           "nom": "Assistant(e) marketing et communication",
-          "n": 2
+          "n": 3
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
@@ -2924,12 +2965,12 @@
       "assistant_marketing": 17,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 21,
+      "sans_marketing": 22,
       "exemples_sans_marketing": [
         "agent de planning (H/F)",
         "Adjoint au Directeur H/F",
-        "Adjoint de Direction (H/F)",
-        "Account Manager  (H/F) - CDI"
+        "Animateur de ligne (H/F)",
+        "Adjoint de Direction (H/F)"
       ]
     }
   }

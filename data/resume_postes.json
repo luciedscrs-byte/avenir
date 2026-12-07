@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-06T14:53:38+00:00",
+  "genere_le": "2026-12-07T17:54:01+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -99,13 +99,17 @@
         {
           "date": "2026-12-06",
           "total": 45
+        },
+        {
+          "date": "2026-12-07",
+          "total": 47
         }
       ],
       "derniere": {
-        "date": "2026-12-06",
-        "total": 45,
+        "date": "2026-12-07",
+        "total": 47,
         "contrats": {
-          "CDI": 40,
+          "CDI": 42,
           "CDD": 5
         },
         "regions": [
@@ -122,19 +126,19 @@
             "n": 5
           },
           {
-            "nom": "Bretagne",
-            "n": 3
+            "nom": "Provence-Alpes-Côte d'Azur",
+            "n": 4
           },
           {
-            "nom": "Provence-Alpes-Côte d'Azur",
+            "nom": "Bretagne",
             "n": 3
           }
         ],
-        "debutant_accepte": 22,
-        "cadre": 31,
+        "debutant_accepte": 21,
+        "cadre": 32,
         "salaire_affiche": {
-          "offres": 23,
-          "mediane_mensuelle": 3835
+          "offres": 24,
+          "mediane_mensuelle": 3792
         },
         "sans_nom_employeur": 13,
         "entreprises": [
@@ -255,19 +259,23 @@
         {
           "date": "2026-12-06",
           "total": 8
+        },
+        {
+          "date": "2026-12-07",
+          "total": 9
         }
       ],
       "derniere": {
-        "date": "2026-12-06",
-        "total": 8,
+        "date": "2026-12-07",
+        "total": 9,
         "contrats": {
-          "CDI": 7,
+          "CDI": 8,
           "CDD": 1
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 4
+            "n": 5
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
@@ -282,8 +290,8 @@
             "n": 1
           }
         ],
-        "debutant_accepte": 12,
-        "cadre": 38,
+        "debutant_accepte": 11,
+        "cadre": 33,
         "salaire_affiche": {
           "offres": 4,
           "mediane_mensuelle": 4062
@@ -299,15 +307,15 @@
             "n": 1
           },
           {
+            "nom": "Licorne Society",
+            "n": 1
+          },
+          {
             "nom": "COMPETENCES + INTERIM",
             "n": 1
           },
           {
             "nom": "Michael Page",
-            "n": 1
-          },
-          {
-            "nom": "MAYOLY",
             "n": 1
           }
         ]
