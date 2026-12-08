@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-07T17:53:21+00:00",
+  "genere_le": "2026-12-08T17:27:06+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -308,6 +308,11 @@
     {
       "date": "2026-12-07",
       "total": 50,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-08",
+      "total": 47,
       "alternance": 0
     }
   ],
@@ -2203,12 +2208,42 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-08",
+      "avec_texte": 47,
+      "outils": {
+        "Anglais": 13,
+        "Pack Office": 6,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "CRM": 6,
+        "Canva": 7,
+        "Emailing / newsletter": 7,
+        "PowerPoint": 6,
+        "IA (ChatGPT, IA générative…)": 5,
+        "LinkedIn": 4,
+        "SEO": 4,
+        "Excel": 4,
+        "Google Ads": 2,
+        "HubSpot": 2,
+        "Word": 1,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Power BI / Looker Studio": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 12,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-07",
-    "extractions": 61,
+    "au": "2026-12-08",
+    "extractions": 62,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2569,32 +2604,38 @@
         "total": 50,
         "nouvelles": 3,
         "disparues": 1
+      },
+      {
+        "date": "2026-12-08",
+        "total": 47,
+        "nouvelles": 1,
+        "disparues": 4
       }
     ],
-    "vues": 194,
+    "vues": 195,
     "toute_la_periode": 1,
     "duree_mediane_jours": 6.0,
-    "n_duree": 108
+    "n_duree": 112
   },
   "derniere": {
-    "date": "2026-12-07",
-    "total": 50,
+    "date": "2026-12-08",
+    "total": 47,
     "alternance": 0,
-    "part_salaire_affiche": 52,
+    "part_salaire_affiche": 51,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 36
+        "n": 35
       },
       {
         "nom": "CDD",
-        "n": 14
+        "n": 12
       }
     ],
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 50
+        "n": 47
       }
     ],
     "departements": [
@@ -2604,14 +2645,14 @@
       },
       {
         "nom": "69",
-        "n": 4
-      },
-      {
-        "nom": "33",
-        "n": 4
+        "n": 5
       },
       {
         "nom": "92",
+        "n": 3
+      },
+      {
+        "nom": "33",
         "n": 3
       },
       {
@@ -2627,37 +2668,33 @@
         "n": 2
       },
       {
-        "nom": "11",
-        "n": 2
-      },
-      {
         "nom": "06",
         "n": 2
       },
       {
         "nom": "83",
         "n": 2
+      },
+      {
+        "nom": "21",
+        "n": 1
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 14
-      },
-      {
-        "nom": "Occitanie",
-        "n": 7
-      },
-      {
-        "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 6
+        "n": 13
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 5
+        "n": 6
       },
       {
-        "nom": "Nouvelle-Aquitaine",
+        "nom": "Occitanie",
+        "n": 6
+      },
+      {
+        "nom": "Provence-Alpes-Côte d'Azur",
         "n": 5
       },
       {
@@ -2666,6 +2703,10 @@
       },
       {
         "nom": "Pays de la Loire",
+        "n": 4
+      },
+      {
+        "nom": "Nouvelle-Aquitaine",
         "n": 4
       },
       {
@@ -2689,12 +2730,12 @@
     },
     "teletravail": {
       "offres": 1,
-      "sur": 50
+      "sur": 47
     },
     "entreprises": [
       {
-        "nom": "Michael Page",
-        "n": 2
+        "nom": "K-TEX",
+        "n": 1
       },
       {
         "nom": "KEOLIS BEAUNE MOBILITES",
@@ -2735,10 +2776,10 @@
     ],
     "concentration_top2": {
       "noms": [
-        "Michael Page",
+        "K-TEX",
         "KEOLIS BEAUNE MOBILITES"
       ],
-      "part": 6
+      "part": 4
     },
     "competences": [
       {
@@ -2787,48 +2828,43 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 36,
+          "total": 35,
           "affichent": 16,
           "mediane": 2550,
-          "min": 2000,
+          "min": 1900,
           "max": 6250,
           "mediane_annuelle": 30600,
-          "min_annuel": 24000,
+          "min_annuel": 22800,
           "max_annuel": 75000
         },
         {
           "nom": "CDD",
-          "total": 14,
-          "affichent": 10,
-          "mediane": 2417,
+          "total": 12,
+          "affichent": 8,
+          "mediane": 2396,
           "min": 1868,
           "max": 3500,
-          "mediane_annuelle": 29004,
+          "mediane_annuelle": 28752,
           "min_annuel": 22416,
           "max_annuel": 42000
         }
       ]
     },
     "outils": {
-      "avec_texte": 50,
+      "avec_texte": 47,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 14,
-          "entreprises": 12
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 8,
-          "entreprises": 8
-        },
-        {
-          "nom": "PowerPoint",
-          "offres": 7,
-          "entreprises": 6
+          "offres": 13,
+          "entreprises": 11
         },
         {
           "nom": "Pack Office",
+          "offres": 6,
+          "entreprises": 6
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
           "offres": 6,
           "entreprises": 6
         },
@@ -2845,6 +2881,11 @@
         {
           "nom": "Emailing / newsletter",
           "offres": 7,
+          "entreprises": 5
+        },
+        {
+          "nom": "PowerPoint",
+          "offres": 6,
           "entreprises": 5
         },
         {
@@ -2868,11 +2909,6 @@
           "entreprises": 3
         },
         {
-          "nom": "Word",
-          "offres": 2,
-          "entreprises": 2
-        },
-        {
           "nom": "Google Ads",
           "offres": 2,
           "entreprises": 2
@@ -2881,6 +2917,11 @@
           "nom": "HubSpot",
           "offres": 2,
           "entreprises": 2
+        },
+        {
+          "nom": "Word",
+          "offres": 1,
+          "entreprises": 1
         },
         {
           "nom": "Instagram",
@@ -2927,13 +2968,13 @@
       ]
     },
     "sans_nom_employeur": 13,
-    "part_competences": 42,
-    "debutant_accepte": 42,
+    "part_competences": 45,
+    "debutant_accepte": 45,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 13,
-        "entreprises": 10
+        "offres": 12,
+        "entreprises": 9
       },
       {
         "nom": "Automatisation / marketing automation",
@@ -2947,11 +2988,11 @@
       }
     ],
     "variantes": {
-      "titres": 50,
+      "titres": 47,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 17
+          "n": 15
         },
         {
           "nom": "Assistant(e) marketing et communication",
@@ -2962,10 +3003,10 @@
           "n": 1
         }
       ],
-      "assistant_marketing": 17,
+      "assistant_marketing": 15,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 22,
+      "sans_marketing": 21,
       "exemples_sans_marketing": [
         "agent de planning (H/F)",
         "Adjoint au Directeur H/F",
