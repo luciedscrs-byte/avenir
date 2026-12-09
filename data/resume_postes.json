@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-08T17:27:31+00:00",
+  "genere_le": "2026-12-09T19:42:02+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -107,44 +107,48 @@
         {
           "date": "2026-12-08",
           "total": 48
+        },
+        {
+          "date": "2026-12-09",
+          "total": 53
         }
       ],
       "derniere": {
-        "date": "2026-12-08",
-        "total": 48,
+        "date": "2026-12-09",
+        "total": 53,
         "contrats": {
-          "CDI": 43,
+          "CDI": 48,
           "CDD": 5
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 23
+            "n": 25
+          },
+          {
+            "nom": "Grand Est",
+            "n": 5
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
             "n": 5
           },
           {
-            "nom": "Provence-Alpes-Côte d'Azur",
-            "n": 4
-          },
-          {
-            "nom": "Grand Est",
-            "n": 4
-          },
-          {
             "nom": "Bretagne",
+            "n": 4
+          },
+          {
+            "nom": "Pays de la Loire",
             "n": 3
           }
         ],
-        "debutant_accepte": 19,
-        "cadre": 33,
+        "debutant_accepte": 21,
+        "cadre": 32,
         "salaire_affiche": {
-          "offres": 26,
+          "offres": 28,
           "mediane_mensuelle": 3880
         },
-        "sans_nom_employeur": 12,
+        "sans_nom_employeur": 15,
         "entreprises": [
           {
             "nom": "Talents Commerciaux",
@@ -155,15 +159,15 @@
             "n": 2
           },
           {
+            "nom": "LE NAUTILE SARL",
+            "n": 1
+          },
+          {
+            "nom": "NUMALLIANCE",
+            "n": 1
+          },
+          {
             "nom": "OVOTEAM",
-            "n": 1
-          },
-          {
-            "nom": "TOHO EUROPE LIMITED",
-            "n": 1
-          },
-          {
-            "nom": "MISTRAL CONSTRUCTEUR",
             "n": 1
           }
         ]
@@ -271,10 +275,14 @@
         {
           "date": "2026-12-08",
           "total": 8
+        },
+        {
+          "date": "2026-12-09",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-08",
+        "date": "2026-12-09",
         "total": 8,
         "contrats": {
           "CDI": 7,
