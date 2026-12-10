@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-09T19:42:02+00:00",
+  "genere_le": "2026-12-10T21:38:41+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -111,19 +111,23 @@
         {
           "date": "2026-12-09",
           "total": 53
+        },
+        {
+          "date": "2026-12-10",
+          "total": 52
         }
       ],
       "derniere": {
-        "date": "2026-12-09",
-        "total": 53,
+        "date": "2026-12-10",
+        "total": 52,
         "contrats": {
           "CDI": 48,
-          "CDD": 5
+          "CDD": 4
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 25
+            "n": 26
           },
           {
             "nom": "Grand Est",
@@ -135,27 +139,23 @@
           },
           {
             "nom": "Bretagne",
-            "n": 4
+            "n": 3
           },
           {
             "nom": "Pays de la Loire",
             "n": 3
           }
         ],
-        "debutant_accepte": 21,
-        "cadre": 32,
+        "debutant_accepte": 19,
+        "cadre": 33,
         "salaire_affiche": {
-          "offres": 28,
-          "mediane_mensuelle": 3880
+          "offres": 27,
+          "mediane_mensuelle": 3835
         },
-        "sans_nom_employeur": 15,
+        "sans_nom_employeur": 14,
         "entreprises": [
           {
             "nom": "Talents Commerciaux",
-            "n": 2
-          },
-          {
-            "nom": "ISAGRI",
             "n": 2
           },
           {
@@ -168,6 +168,10 @@
           },
           {
             "nom": "OVOTEAM",
+            "n": 1
+          },
+          {
+            "nom": "TOHO EUROPE LIMITED",
             "n": 1
           }
         ]
@@ -279,40 +283,40 @@
         {
           "date": "2026-12-09",
           "total": 8
+        },
+        {
+          "date": "2026-12-10",
+          "total": 6
         }
       ],
       "derniere": {
-        "date": "2026-12-09",
-        "total": 8,
+        "date": "2026-12-10",
+        "total": 6,
         "contrats": {
-          "CDI": 7,
+          "CDI": 5,
           "CDD": 1
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 4
+            "n": 3
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
             "n": 2
           },
           {
-            "nom": "Grand Est",
-            "n": 1
-          },
-          {
             "nom": "Outre-mer",
             "n": 1
           }
         ],
-        "debutant_accepte": 12,
-        "cadre": 25,
+        "debutant_accepte": 17,
+        "cadre": 33,
         "salaire_affiche": {
-          "offres": 3,
-          "mediane_mensuelle": 3542
+          "offres": 2,
+          "mediane_mensuelle": 3438
         },
-        "sans_nom_employeur": 2,
+        "sans_nom_employeur": 1,
         "entreprises": [
           {
             "nom": "ETS J ROSTAING",
@@ -327,11 +331,11 @@
             "n": 1
           },
           {
-            "nom": "Michael Page",
+            "nom": "MAYOLY",
             "n": 1
           },
           {
-            "nom": "MAYOLY",
+            "nom": "M.G.F. SPORTS",
             "n": 1
           }
         ]
