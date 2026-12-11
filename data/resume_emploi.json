@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-10T21:38:08+00:00",
+  "genere_le": "2026-12-11T22:39:52+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -323,6 +323,11 @@
     {
       "date": "2026-12-10",
       "total": 42,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-11",
+      "total": 44,
       "alternance": 0
     }
   ],
@@ -2304,12 +2309,40 @@
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-11",
+      "avec_texte": 44,
+      "outils": {
+        "Anglais": 11,
+        "CRM": 7,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Pack Office": 5,
+        "Emailing / newsletter": 6,
+        "Canva": 5,
+        "IA (ChatGPT, IA générative…)": 4,
+        "LinkedIn": 3,
+        "SEO": 3,
+        "Excel": 3,
+        "PowerPoint": 2,
+        "Word": 1,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Google Ads": 1,
+        "HubSpot": 1,
+        "WordPress": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 11,
+        "Automatisation / marketing automation": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-10",
-    "extractions": 64,
+    "au": "2026-12-11",
+    "extractions": 65,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2688,42 +2721,48 @@
         "total": 42,
         "nouvelles": 4,
         "disparues": 4
+      },
+      {
+        "date": "2026-12-11",
+        "total": 44,
+        "nouvelles": 4,
+        "disparues": 2
       }
     ],
-    "vues": 200,
+    "vues": 203,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 6.0,
-    "n_duree": 122
+    "duree_mediane_jours": 6,
+    "n_duree": 123
   },
   "derniere": {
-    "date": "2026-12-10",
-    "total": 42,
+    "date": "2026-12-11",
+    "total": 44,
     "alternance": 0,
     "part_salaire_affiche": 48,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 29
+        "n": 30
       },
       {
         "nom": "CDD",
-        "n": 13
+        "n": 14
       }
     ],
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 42
+        "n": 44
       }
     ],
     "departements": [
       {
         "nom": "75",
-        "n": 7
+        "n": 8
       },
       {
         "nom": "69",
-        "n": 5
+        "n": 4
       },
       {
         "nom": "92",
@@ -2738,6 +2777,10 @@
         "n": 2
       },
       {
+        "nom": "974",
+        "n": 2
+      },
+      {
         "nom": "33",
         "n": 2
       },
@@ -2746,34 +2789,38 @@
         "n": 2
       },
       {
+        "nom": "13",
+        "n": 1
+      },
+      {
         "nom": "971",
-        "n": 1
-      },
-      {
-        "nom": "81",
-        "n": 1
-      },
-      {
-        "nom": "21",
         "n": 1
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 11
+        "n": 13
       },
       {
         "nom": "Occitanie",
-        "n": 6
+        "n": 5
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 6
+        "n": 5
+      },
+      {
+        "nom": "Provence-Alpes-Côte d'Azur",
+        "n": 4
       },
       {
         "nom": "Pays de la Loire",
         "n": 4
+      },
+      {
+        "nom": "Outre-mer",
+        "n": 3
       },
       {
         "nom": "Hauts-de-France",
@@ -2782,14 +2829,6 @@
       {
         "nom": "Nouvelle-Aquitaine",
         "n": 3
-      },
-      {
-        "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 3
-      },
-      {
-        "nom": "Outre-mer",
-        "n": 2
       },
       {
         "nom": "Bourgogne-Franche-Comté",
@@ -2808,9 +2847,13 @@
     },
     "teletravail": {
       "offres": 2,
-      "sur": 42
+      "sur": 44
     },
     "entreprises": [
+      {
+        "nom": "PAK",
+        "n": 1
+      },
       {
         "nom": "A3P",
         "n": 1
@@ -2836,33 +2879,29 @@
         "n": 1
       },
       {
+        "nom": "ARCHITECTURE STUDIO",
+        "n": 1
+      },
+      {
         "nom": "JANUS CESSION KONSULT & KAPITALINVEST",
         "n": 1
       },
       {
         "nom": "BLANCHE TACHE",
         "n": 1
-      },
-      {
-        "nom": "VIGNAL SYSTEMS",
-        "n": 1
-      },
-      {
-        "nom": "BEAUTIFULSMILE",
-        "n": 1
       }
     ],
     "concentration_top2": {
       "noms": [
-        "A3P",
-        "CARTALOTO"
+        "PAK",
+        "A3P"
       ],
       "part": 5
     },
     "competences": [
       {
         "nom": "Mettre en place des solutions d'amélioration de la performance",
-        "n": 18
+        "n": 20
       },
       {
         "nom": "Elaborer une stratégie de marketing digital",
@@ -2906,43 +2945,48 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 29,
+          "total": 30,
           "affichent": 12,
-          "mediane": 2550,
+          "mediane": 2475,
           "min": 1900,
           "max": 6250,
-          "mediane_annuelle": 30600,
+          "mediane_annuelle": 29700,
           "min_annuel": 22800,
           "max_annuel": 75000
         },
         {
           "nom": "CDD",
-          "total": 13,
-          "affichent": 8,
-          "mediane": 2396,
+          "total": 14,
+          "affichent": 9,
+          "mediane": 2400,
           "min": 1868,
           "max": 3500,
-          "mediane_annuelle": 28752,
+          "mediane_annuelle": 28800,
           "min_annuel": 22416,
           "max_annuel": 42000
         }
       ]
     },
     "outils": {
-      "avec_texte": 42,
+      "avec_texte": 44,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 10,
-          "entreprises": 9
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 5,
-          "entreprises": 5
+          "offres": 11,
+          "entreprises": 10
         },
         {
           "nom": "CRM",
+          "offres": 7,
+          "entreprises": 7
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 6,
+          "entreprises": 6
+        },
+        {
+          "nom": "Pack Office",
           "offres": 5,
           "entreprises": 5
         },
@@ -2962,11 +3006,6 @@
           "entreprises": 4
         },
         {
-          "nom": "Pack Office",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
           "nom": "LinkedIn",
           "offres": 3,
           "entreprises": 3
@@ -2977,14 +3016,14 @@
           "entreprises": 3
         },
         {
-          "nom": "PowerPoint",
-          "offres": 2,
+          "nom": "Excel",
+          "offres": 3,
           "entreprises": 2
         },
         {
-          "nom": "Excel",
+          "nom": "PowerPoint",
           "offres": 2,
-          "entreprises": 1
+          "entreprises": 2
         },
         {
           "nom": "Word",
@@ -3037,9 +3076,9 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 13,
-    "part_competences": 48,
-    "debutant_accepte": 40,
+    "sans_nom_employeur": 14,
+    "part_competences": 50,
+    "debutant_accepte": 39,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -3058,11 +3097,11 @@
       }
     ],
     "variantes": {
-      "titres": 42,
+      "titres": 44,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 14
+          "n": 13
         },
         {
           "nom": "Assistant(e) marketing et communication",
@@ -3073,15 +3112,15 @@
           "n": 1
         }
       ],
-      "assistant_marketing": 14,
+      "assistant_marketing": 13,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 18,
+      "sans_marketing": 21,
       "exemples_sans_marketing": [
+        "Assistant ADV H/F",
         "Animateur de ligne (H/F)",
         "Adjoint de Direction (H/F)",
-        "Account Manager  (H/F) - CDI",
-        "Gestionnaire de planning (H/F)"
+        "Account Manager  (H/F) - CDI"
       ]
     }
   }
