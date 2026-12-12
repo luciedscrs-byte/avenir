@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620)
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière
-- **Date d'extraction** : 2026-12-11 · **117 offres** · dont 37 en alternance
-- **Extractions disponibles** : 66, du 2026-09-22 au 2026-12-11
+- **Date d'extraction** : 2026-12-12 · **117 offres** · dont 37 en alternance
+- **Extractions disponibles** : 67, du 2026-09-22 au 2026-12-12
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 

@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-11T22:40:18+00:00",
+  "genere_le": "2026-12-12T21:16:47+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -119,19 +119,23 @@
         {
           "date": "2026-12-11",
           "total": 53
+        },
+        {
+          "date": "2026-12-12",
+          "total": 54
         }
       ],
       "derniere": {
-        "date": "2026-12-11",
-        "total": 53,
+        "date": "2026-12-12",
+        "total": 54,
         "contrats": {
-          "CDI": 49,
+          "CDI": 50,
           "CDD": 4
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 26
+            "n": 25
           },
           {
             "nom": "Grand Est",
@@ -147,14 +151,14 @@
           },
           {
             "nom": "Pays de la Loire",
-            "n": 3
+            "n": 4
           }
         ],
-        "debutant_accepte": 21,
-        "cadre": 34,
+        "debutant_accepte": 20,
+        "cadre": 33,
         "salaire_affiche": {
-          "offres": 28,
-          "mediane_mensuelle": 3880
+          "offres": 29,
+          "mediane_mensuelle": 3925
         },
         "sans_nom_employeur": 15,
         "entreprises": [
@@ -295,10 +299,14 @@
         {
           "date": "2026-12-11",
           "total": 6
+        },
+        {
+          "date": "2026-12-12",
+          "total": 6
         }
       ],
       "derniere": {
-        "date": "2026-12-11",
+        "date": "2026-12-12",
         "total": 6,
         "contrats": {
           "CDI": 5,

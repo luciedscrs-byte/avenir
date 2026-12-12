@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-11T22:39:48+00:00",
+  "genere_le": "2026-12-12T21:16:10+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -332,6 +332,11 @@
     },
     {
       "date": "2026-12-11",
+      "total": 117,
+      "alternance": 37
+    },
+    {
+      "date": "2026-12-12",
       "total": 117,
       "alternance": 37
     }
@@ -2654,12 +2659,45 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 2
       }
+    },
+    {
+      "date": "2026-12-12",
+      "avec_texte": 117,
+      "outils": {
+        "Anglais": 20,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 10,
+        "Canva": 11,
+        "CRM": 11,
+        "Excel": 10,
+        "Pack Office": 9,
+        "Emailing / newsletter": 15,
+        "LinkedIn": 8,
+        "SEO": 10,
+        "PowerPoint": 5,
+        "IA (ChatGPT, IA générative…)": 5,
+        "Instagram": 6,
+        "TikTok": 4,
+        "Facebook": 5,
+        "Google Ads": 4,
+        "Word": 3,
+        "SEA": 3,
+        "Semrush / Ahrefs": 3,
+        "YouTube": 2,
+        "WordPress": 2,
+        "HubSpot": 1,
+        "Notion / Trello / Asana": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 35,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-11",
-    "extractions": 65,
+    "au": "2026-12-12",
+    "extractions": 66,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3044,6 +3082,12 @@
         "total": 117,
         "nouvelles": 5,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-12",
+        "total": 117,
+        "nouvelles": 0,
+        "disparues": 0
       }
     ],
     "vues": 444,
@@ -3052,7 +3096,7 @@
     "n_duree": 216
   },
   "derniere": {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "total": 117,
     "alternance": 37,
     "part_salaire_affiche": 25,
