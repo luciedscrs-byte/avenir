@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-12-12 · **44 offres**
-- **Extractions disponibles** : 66, du 2026-10-07 au 2026-12-12
+- **Date d'extraction** : 2026-12-13 · **45 offres**
+- **Extractions disponibles** : 67, du 2026-10-07 au 2026-12-13
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -11,9 +11,9 @@
 | Région | Offres |
 |---|---|
 | Île-de-France | 13 |
+| Provence-Alpes-Côte d'Azur | 5 |
 | Occitanie | 5 |
 | Auvergne-Rhône-Alpes | 5 |
-| Provence-Alpes-Côte d'Azur | 4 |
 | Pays de la Loire | 4 |
 | Outre-mer | 3 |
 | Hauts-de-France | 3 |
@@ -26,35 +26,35 @@
 | 75 | 8 |
 | 69 | 4 |
 | 92 | 3 |
+| 13 | 2 |
 | 34 | 2 |
 | 31 | 2 |
 | 974 | 2 |
 | 33 | 2 |
 | 06 | 2 |
-| 13 | 1 |
 | 971 | 1 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 44 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 45 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
-| CDI | 30 |
+| CDI | 31 |
 | CDD | 14 |
 
 ## Salaires affichés (brut)
 
-Seules 48 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 47 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
-| CDI | 30 | 12 | 2475 € | 1900 – 6250 € | 29700 € |
+| CDI | 31 | 12 | 2475 € | 1900 – 6250 € | 29700 € |
 | CDD | 14 | 9 | 2400 € | 1868 – 3500 € | 28800 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 44 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 45 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
@@ -80,7 +80,7 @@ Suivis mais cités dans aucune annonce : Figma, Facebook, YouTube, SEA, Google A
 
 ## Compétences renseignées par France Travail
 
-Seules 50 % des offres ont ce champ rempli.
+Seules 49 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -110,12 +110,12 @@ Seules 50 % des offres ont ce champ rempli.
 | JANUS CESSION KONSULT & KAPITALINVEST | 1 |
 | BLANCHE TACHE | 1 |
 
-14 offres n'ont aucun nom d'employeur et ne sont pas classées.
+15 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 14 offres sur 44 (32 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, PAK, publie 1 offres sur 44.
+- 15 offres sur 45 (33 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, PAK, publie 1 offres sur 45.
 - Le salaire médian affiché en CDI (2475 € brut par mois, 12 offres seulement) est 2 % au-dessus du repère d'insertion (2433 €).
-- Seules 50 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 21 intitulés sur 44 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 49 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 22 intitulés sur 45 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.

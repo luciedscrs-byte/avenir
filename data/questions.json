@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-12T21:16:47+00:00",
+  "genere_le": "2026-12-13T20:37:34+00:00",
   "regle": "vrais CDI et CDD, une offre comptée une fois",
   "poste_de_reference": "responsable-marketing",
   "postes": {
@@ -7,19 +7,19 @@
       "libelle": "Assistant marketing",
       "n": 74,
       "depuis": "2026-10-07",
-      "jours": 66
+      "jours": 67
     },
     "responsable-marketing": {
       "libelle": "Responsable marketing",
       "n": 107,
       "depuis": "2026-11-14",
-      "jours": 28
+      "jours": 29
     },
     "responsable-ecommerce": {
       "libelle": "Responsable e-commerce",
       "n": 22,
       "depuis": "2026-11-14",
-      "jours": 28
+      "jours": 29
     }
   },
   "outils": {
@@ -564,11 +564,11 @@
             "part": 41
           },
           {
-            "nom": "analyser",
+            "nom": "concevoir",
             "part": 32
           },
           {
-            "nom": "concevoir",
+            "nom": "analyser",
             "part": 32
           },
           {
@@ -1244,7 +1244,7 @@
       "n": 74,
       "actives": 13,
       "depuis": "2026-10-07",
-      "jours": 66,
+      "jours": 67,
       "cadre": 0,
       "debutant": 43,
       "n_experience": 44,
@@ -1265,7 +1265,7 @@
       "n": 107,
       "actives": 54,
       "depuis": "2026-11-14",
-      "jours": 28,
+      "jours": 29,
       "cadre": 32,
       "debutant": 27,
       "n_experience": 107,
@@ -1286,7 +1286,7 @@
       "n": 22,
       "actives": 6,
       "depuis": "2026-11-14",
-      "jours": 28,
+      "jours": 29,
       "cadre": 18,
       "debutant": 18,
       "n_experience": 22,
