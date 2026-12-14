@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-13T20:37:07+00:00",
+  "genere_le": "2026-12-14T23:54:16+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -338,6 +338,11 @@
     {
       "date": "2026-12-13",
       "total": 45,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-14",
+      "total": 43,
       "alternance": 0
     }
   ],
@@ -2403,12 +2408,40 @@
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-14",
+      "avec_texte": 43,
+      "outils": {
+        "Anglais": 10,
+        "CRM": 7,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Emailing / newsletter": 6,
+        "Canva": 5,
+        "Pack Office": 4,
+        "IA (ChatGPT, IA générative…)": 4,
+        "LinkedIn": 3,
+        "SEO": 3,
+        "Excel": 3,
+        "PowerPoint": 2,
+        "Word": 1,
+        "Instagram": 1,
+        "TikTok": 1,
+        "Google Ads": 1,
+        "HubSpot": 1,
+        "WordPress": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 11,
+        "Automatisation / marketing automation": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-13",
-    "extractions": 67,
+    "au": "2026-12-14",
+    "extractions": 68,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2805,22 +2838,28 @@
         "total": 45,
         "nouvelles": 1,
         "disparues": 0
+      },
+      {
+        "date": "2026-12-14",
+        "total": 43,
+        "nouvelles": 0,
+        "disparues": 2
       }
     ],
     "vues": 204,
     "toute_la_periode": 1,
     "duree_mediane_jours": 6,
-    "n_duree": 123
+    "n_duree": 125
   },
   "derniere": {
-    "date": "2026-12-13",
-    "total": 45,
+    "date": "2026-12-14",
+    "total": 43,
     "alternance": 0,
-    "part_salaire_affiche": 47,
+    "part_salaire_affiche": 49,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 31
+        "n": 29
       },
       {
         "nom": "CDD",
@@ -2830,7 +2869,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 45
+        "n": 43
       }
     ],
     "departements": [
@@ -2840,7 +2879,7 @@
       },
       {
         "nom": "69",
-        "n": 4
+        "n": 3
       },
       {
         "nom": "92",
@@ -2878,7 +2917,7 @@
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 13
+        "n": 12
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
@@ -2890,7 +2929,7 @@
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 5
+        "n": 4
       },
       {
         "nom": "Pays de la Loire",
@@ -2925,7 +2964,7 @@
     },
     "teletravail": {
       "offres": 2,
-      "sur": 45
+      "sur": 43
     },
     "entreprises": [
       {
@@ -2974,7 +3013,7 @@
         "PAK",
         "A3P"
       ],
-      "part": 4
+      "part": 5
     },
     "competences": [
       {
@@ -3023,7 +3062,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 31,
+          "total": 29,
           "affichent": 12,
           "mediane": 2475,
           "min": 1900,
@@ -3046,12 +3085,12 @@
       ]
     },
     "outils": {
-      "avec_texte": 45,
+      "avec_texte": 43,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 11,
-          "entreprises": 10
+          "offres": 10,
+          "entreprises": 9
         },
         {
           "nom": "CRM",
@@ -3064,11 +3103,6 @@
           "entreprises": 6
         },
         {
-          "nom": "Pack Office",
-          "offres": 5,
-          "entreprises": 5
-        },
-        {
           "nom": "Emailing / newsletter",
           "offres": 6,
           "entreprises": 4
@@ -3076,6 +3110,11 @@
         {
           "nom": "Canva",
           "offres": 5,
+          "entreprises": 4
+        },
+        {
+          "nom": "Pack Office",
+          "offres": 4,
           "entreprises": 4
         },
         {
@@ -3154,9 +3193,9 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 15,
-    "part_competences": 49,
-    "debutant_accepte": 38,
+    "sans_nom_employeur": 14,
+    "part_competences": 51,
+    "debutant_accepte": 37,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -3175,7 +3214,7 @@
       }
     ],
     "variantes": {
-      "titres": 45,
+      "titres": 43,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3193,12 +3232,12 @@
       "assistant_marketing": 13,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 22,
+      "sans_marketing": 20,
       "exemples_sans_marketing": [
-        "Assistant ADV H/F",
         "Assistant(e) ADV (H/F)",
         "Animateur de ligne (H/F)",
-        "Adjoint de Direction (H/F)"
+        "Adjoint de Direction (H/F)",
+        "Account Manager  (H/F) - CDI"
       ]
     }
   }
