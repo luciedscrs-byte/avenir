@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-16T01:44:32+00:00",
+  "genere_le": "2026-12-16T16:29:14+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -347,7 +347,7 @@
     },
     {
       "date": "2026-12-16",
-      "total": 42,
+      "total": 43,
       "alternance": 0
     }
   ],
@@ -2444,28 +2444,29 @@
     },
     {
       "date": "2026-12-16",
-      "avec_texte": 42,
+      "avec_texte": 43,
       "outils": {
         "Anglais": 10,
-        "CRM": 6,
-        "Adobe (Photoshop, Illustrator, InDesign…)": 5,
+        "CRM": 7,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Emailing / newsletter": 6,
         "Canva": 5,
-        "Emailing / newsletter": 5,
         "IA (ChatGPT, IA générative…)": 5,
+        "SEO": 4,
         "Pack Office": 3,
         "LinkedIn": 3,
-        "SEO": 3,
         "Excel": 3,
         "WordPress": 2,
         "PowerPoint": 1,
         "Word": 1,
         "Instagram": 1,
         "TikTok": 1,
+        "Google Analytics / GA4": 1,
         "Google Ads": 1,
         "HubSpot": 1
       },
       "mots": {
-        "Réseaux sociaux": 11,
+        "Réseaux sociaux": 12,
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
@@ -2880,25 +2881,25 @@
       },
       {
         "date": "2026-12-16",
-        "total": 42,
-        "nouvelles": 4,
+        "total": 43,
+        "nouvelles": 5,
         "disparues": 5
       }
     ],
-    "vues": 208,
+    "vues": 209,
     "toute_la_periode": 1,
     "duree_mediane_jours": 7.0,
     "n_duree": 130
   },
   "derniere": {
     "date": "2026-12-16",
-    "total": 42,
+    "total": 43,
     "alternance": 0,
-    "part_salaire_affiche": 48,
+    "part_salaire_affiche": 47,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 27
+        "n": 28
       },
       {
         "nom": "CDD",
@@ -2908,7 +2909,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 42
+        "n": 43
       }
     ],
     "departements": [
@@ -2987,11 +2988,11 @@
         "n": 3
       },
       {
-        "nom": "Bourgogne-Franche-Comté",
-        "n": 1
+        "nom": "Grand Est",
+        "n": 2
       },
       {
-        "nom": "Corse",
+        "nom": "Bourgogne-Franche-Comté",
         "n": 1
       }
     ],
@@ -3003,7 +3004,7 @@
     },
     "teletravail": {
       "offres": 2,
-      "sur": 42
+      "sur": 43
     },
     "entreprises": [
       {
@@ -3101,7 +3102,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 27,
+          "total": 28,
           "affichent": 10,
           "mediane": 2525,
           "min": 1900,
@@ -3124,7 +3125,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 42,
+      "avec_texte": 43,
       "liste": [
         {
           "nom": "Anglais",
@@ -3133,21 +3134,21 @@
         },
         {
           "nom": "CRM",
+          "offres": 7,
+          "entreprises": 7
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
           "offres": 6,
           "entreprises": 6
         },
         {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 5,
+          "nom": "Emailing / newsletter",
+          "offres": 6,
           "entreprises": 5
         },
         {
           "nom": "Canva",
-          "offres": 5,
-          "entreprises": 4
-        },
-        {
-          "nom": "Emailing / newsletter",
           "offres": 5,
           "entreprises": 4
         },
@@ -3157,17 +3158,17 @@
           "entreprises": 4
         },
         {
+          "nom": "SEO",
+          "offres": 4,
+          "entreprises": 4
+        },
+        {
           "nom": "Pack Office",
           "offres": 3,
           "entreprises": 3
         },
         {
           "nom": "LinkedIn",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
-          "nom": "SEO",
           "offres": 3,
           "entreprises": 3
         },
@@ -3202,6 +3203,11 @@
           "entreprises": 1
         },
         {
+          "nom": "Google Analytics / GA4",
+          "offres": 1,
+          "entreprises": 1
+        },
+        {
           "nom": "Google Ads",
           "offres": 1,
           "entreprises": 1
@@ -3217,7 +3223,6 @@
         "Facebook",
         "YouTube",
         "SEA",
-        "Google Analytics / GA4",
         "Meta Ads / Facebook Ads",
         "Salesforce",
         "Mailchimp, Brevo, Sendinblue, Klaviyo",
@@ -3233,13 +3238,13 @@
       ]
     },
     "sans_nom_employeur": 14,
-    "part_competences": 50,
-    "debutant_accepte": 38,
+    "part_competences": 49,
+    "debutant_accepte": 37,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 11,
-        "entreprises": 8
+        "offres": 12,
+        "entreprises": 9
       },
       {
         "nom": "Automatisation / marketing automation",
@@ -3253,7 +3258,7 @@
       }
     ],
     "variantes": {
-      "titres": 42,
+      "titres": 43,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",

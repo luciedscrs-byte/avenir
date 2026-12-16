@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T01:45:04+00:00",
+  "genere_le": "2026-12-16T16:29:43+00:00",
   "regle": "vrais CDI et CDD, une offre comptée une fois",
   "poste_de_reference": "responsable-marketing",
   "postes": {
@@ -571,11 +571,11 @@
             "part": 40
           },
           {
-            "nom": "concevoir",
+            "nom": "analyser",
             "part": 31
           },
           {
-            "nom": "analyser",
+            "nom": "concevoir",
             "part": 31
           },
           {
@@ -883,11 +883,11 @@
       ],
       "verbes": [
         {
-          "nom": "mettre",
+          "nom": "participer",
           "part": 41
         },
         {
-          "nom": "participer",
+          "nom": "mettre",
           "part": 41
         },
         {
