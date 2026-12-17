@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-16T16:29:43+00:00",
+  "genere_le": "2026-12-17T12:05:29+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -135,13 +135,17 @@
         {
           "date": "2026-12-16",
           "total": 53
+        },
+        {
+          "date": "2026-12-17",
+          "total": 52
         }
       ],
       "derniere": {
-        "date": "2026-12-16",
-        "total": 53,
+        "date": "2026-12-17",
+        "total": 52,
         "contrats": {
-          "CDI": 49,
+          "CDI": 48,
           "CDD": 4
         },
         "regions": [
@@ -154,11 +158,11 @@
             "n": 5
           },
           {
-            "nom": "Auvergne-Rhône-Alpes",
-            "n": 5
+            "nom": "Pays de la Loire",
+            "n": 4
           },
           {
-            "nom": "Pays de la Loire",
+            "nom": "Auvergne-Rhône-Alpes",
             "n": 4
           },
           {
@@ -166,11 +170,11 @@
             "n": 3
           }
         ],
-        "debutant_accepte": 17,
-        "cadre": 30,
+        "debutant_accepte": 15,
+        "cadre": 31,
         "salaire_affiche": {
-          "offres": 27,
-          "mediane_mensuelle": 3925
+          "offres": 26,
+          "mediane_mensuelle": 3942
         },
         "sans_nom_employeur": 12,
         "entreprises": [
@@ -327,36 +331,40 @@
         {
           "date": "2026-12-16",
           "total": 6
+        },
+        {
+          "date": "2026-12-17",
+          "total": 4
         }
       ],
       "derniere": {
-        "date": "2026-12-16",
-        "total": 6,
+        "date": "2026-12-17",
+        "total": 4,
         "contrats": {
-          "CDI": 5,
+          "CDI": 3,
           "CDD": 1
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 3
+            "n": 2
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
-            "n": 2
+            "n": 1
           },
           {
             "nom": "Outre-mer",
             "n": 1
           }
         ],
-        "debutant_accepte": 17,
-        "cadre": 33,
+        "debutant_accepte": 0,
+        "cadre": 25,
         "salaire_affiche": {
-          "offres": 2,
-          "mediane_mensuelle": 3438
+          "offres": 1,
+          "mediane_mensuelle": 3542
         },
-        "sans_nom_employeur": 1,
+        "sans_nom_employeur": 0,
         "entreprises": [
           {
             "nom": "ETS J ROSTAING",
@@ -372,10 +380,6 @@
           },
           {
             "nom": "MAYOLY",
-            "n": 1
-          },
-          {
-            "nom": "M.G.F. SPORTS",
             "n": 1
           }
         ]
