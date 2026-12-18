@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-17T12:05:06+00:00",
+  "genere_le": "2026-12-18T11:46:07+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -352,6 +352,11 @@
     },
     {
       "date": "2026-12-17",
+      "total": 43,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-18",
       "total": 43,
       "alternance": 0
     }
@@ -2504,12 +2509,40 @@
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-18",
+      "avec_texte": 43,
+      "outils": {
+        "Anglais": 10,
+        "CRM": 8,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Emailing / newsletter": 6,
+        "Pack Office": 4,
+        "SEO": 4,
+        "Canva": 4,
+        "IA (ChatGPT, IA générative…)": 4,
+        "LinkedIn": 3,
+        "Excel": 3,
+        "WordPress": 2,
+        "Word": 1,
+        "Instagram": 1,
+        "Facebook": 1,
+        "Google Analytics / GA4": 1,
+        "Google Ads": 1,
+        "HubSpot": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 12,
+        "Automatisation / marketing automation": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-17",
-    "extractions": 70,
+    "au": "2026-12-18",
+    "extractions": 71,
     "flux": [
       {
         "date": "2026-10-08",
@@ -2924,26 +2957,32 @@
         "total": 43,
         "nouvelles": 2,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-18",
+        "total": 43,
+        "nouvelles": 3,
+        "disparues": 3
       }
     ],
-    "vues": 211,
+    "vues": 214,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 7.0,
-    "n_duree": 132
+    "duree_mediane_jours": 7,
+    "n_duree": 135
   },
   "derniere": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "total": 43,
     "alternance": 0,
-    "part_salaire_affiche": 49,
+    "part_salaire_affiche": 44,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 28
+        "n": 29
       },
       {
         "nom": "CDD",
-        "n": 15
+        "n": 14
       }
     ],
     "natures": [
@@ -2955,11 +2994,11 @@
     "departements": [
       {
         "nom": "75",
-        "n": 6
+        "n": 5
       },
       {
-        "nom": "92",
-        "n": 3
+        "nom": "44",
+        "n": 2
       },
       {
         "nom": "13",
@@ -2974,6 +3013,10 @@
         "n": 2
       },
       {
+        "nom": "92",
+        "n": 2
+      },
+      {
         "nom": "34",
         "n": 2
       },
@@ -2982,22 +3025,22 @@
         "n": 2
       },
       {
+        "nom": "49",
+        "n": 2
+      },
+      {
         "nom": "35",
-        "n": 2
-      },
-      {
-        "nom": "33",
-        "n": 2
-      },
-      {
-        "nom": "974",
         "n": 2
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 10
+        "n": 8
+      },
+      {
+        "nom": "Pays de la Loire",
+        "n": 6
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
@@ -3008,8 +3051,8 @@
         "n": 5
       },
       {
-        "nom": "Pays de la Loire",
-        "n": 4
+        "nom": "Hauts-de-France",
+        "n": 3
       },
       {
         "nom": "Outre-mer",
@@ -3017,10 +3060,6 @@
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 3
-      },
-      {
-        "nom": "Hauts-de-France",
         "n": 3
       },
       {
@@ -3047,6 +3086,14 @@
       "sur": 43
     },
     "entreprises": [
+      {
+        "nom": "NACELLE 44",
+        "n": 1
+      },
+      {
+        "nom": "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H",
+        "n": 1
+      },
       {
         "nom": "ASSISTANCE FAMILIALE",
         "n": 1
@@ -3078,38 +3125,42 @@
       {
         "nom": "MEDIAPLUS FRANCE",
         "n": 1
-      },
-      {
-        "nom": "JANUS CESSION KONSULT & KAPITALINVEST",
-        "n": 1
-      },
-      {
-        "nom": "BLANCHE TACHE",
-        "n": 1
       }
     ],
     "concentration_top2": {
       "noms": [
-        "ASSISTANCE FAMILIALE",
-        "McDONALD'S"
+        "NACELLE 44",
+        "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H"
       ],
       "part": 5
     },
     "competences": [
       {
         "nom": "Mettre en place des solutions d'amélioration de la performance",
-        "n": 20
+        "n": 19
+      },
+      {
+        "nom": "Elaborer une stratégie de marketing digital",
+        "n": 3
       },
       {
         "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
         "n": 3
       },
       {
-        "nom": "Marketing des réseaux sociaux",
+        "nom": "Concevoir des supports de communication et d'image",
         "n": 2
       },
       {
-        "nom": "Elaborer une stratégie de marketing digital",
+        "nom": "Développer l'image et la notoriété de la structure",
+        "n": 2
+      },
+      {
+        "nom": "Mener une campagne d'e-mailing",
+        "n": 2
+      },
+      {
+        "nom": "Marketing des réseaux sociaux",
         "n": 2
       },
       {
@@ -3123,18 +3174,6 @@
       {
         "nom": "Gestion des budgets marketing",
         "n": 1
-      },
-      {
-        "nom": "Assurer la gestion administrative d'une activité",
-        "n": 1
-      },
-      {
-        "nom": "Illustrator, Photoshop, Indesign",
-        "n": 1
-      },
-      {
-        "nom": "#TDFE2026",
-        "n": 1
       }
     ],
     "salaires": {
@@ -3142,23 +3181,23 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 28,
-          "affichent": 11,
-          "mediane": 2450,
+          "total": 29,
+          "affichent": 10,
+          "mediane": 2392,
           "min": 1900,
           "max": 6250,
-          "mediane_annuelle": 29400,
+          "mediane_annuelle": 28704,
           "min_annuel": 22800,
           "max_annuel": 75000
         },
         {
           "nom": "CDD",
-          "total": 15,
-          "affichent": 10,
-          "mediane": 2146,
+          "total": 14,
+          "affichent": 9,
+          "mediane": 2000,
           "min": 1186,
           "max": 3083,
-          "mediane_annuelle": 25752,
+          "mediane_annuelle": 24000,
           "min_annuel": 14232,
           "max_annuel": 36996
         }
@@ -3169,13 +3208,18 @@
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 9,
+          "offres": 10,
           "entreprises": 8
         },
         {
           "nom": "CRM",
-          "offres": 7,
+          "offres": 8,
           "entreprises": 7
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 6,
+          "entreprises": 6
         },
         {
           "nom": "Emailing / newsletter",
@@ -3183,13 +3227,8 @@
           "entreprises": 5
         },
         {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 5,
-          "entreprises": 5
-        },
-        {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 5,
+          "nom": "Pack Office",
+          "offres": 4,
           "entreprises": 4
         },
         {
@@ -3203,8 +3242,8 @@
           "entreprises": 3
         },
         {
-          "nom": "Pack Office",
-          "offres": 3,
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 4,
           "entreprises": 3
         },
         {
@@ -3223,11 +3262,6 @@
           "entreprises": 2
         },
         {
-          "nom": "PowerPoint",
-          "offres": 1,
-          "entreprises": 1
-        },
-        {
           "nom": "Word",
           "offres": 1,
           "entreprises": 1
@@ -3238,7 +3272,7 @@
           "entreprises": 1
         },
         {
-          "nom": "TikTok",
+          "nom": "Facebook",
           "offres": 1,
           "entreprises": 1
         },
@@ -3259,8 +3293,9 @@
         }
       ],
       "absents": [
+        "PowerPoint",
         "Figma",
-        "Facebook",
+        "TikTok",
         "YouTube",
         "SEA",
         "Meta Ads / Facebook Ads",
@@ -3277,9 +3312,9 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 14,
-    "part_competences": 49,
-    "debutant_accepte": 40,
+    "sans_nom_employeur": 15,
+    "part_competences": 47,
+    "debutant_accepte": 37,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -3302,11 +3337,11 @@
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 15
+          "n": 14
         },
         {
           "nom": "Assistant(e) marketing et communication",
-          "n": 4
+          "n": 5
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
@@ -3316,12 +3351,12 @@
       "assistant_marketing": 15,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 18,
+      "sans_marketing": 19,
       "exemples_sans_marketing": [
+        "Assistant/e ADV (H/F)",
         "Animateur de ligne (H/F)",
         "Adjoint de Direction (H/F)",
-        "Account Manager  (H/F) - CDI",
-        "Gestionnaire de planning (H/F)"
+        "Account Manager  (H/F) - CDI"
       ]
     }
   }

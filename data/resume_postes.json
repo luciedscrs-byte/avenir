@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-17T12:05:29+00:00",
+  "genere_le": "2026-12-18T11:46:35+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -139,22 +139,30 @@
         {
           "date": "2026-12-17",
           "total": 52
+        },
+        {
+          "date": "2026-12-18",
+          "total": 51
         }
       ],
       "derniere": {
-        "date": "2026-12-17",
-        "total": 52,
+        "date": "2026-12-18",
+        "total": 51,
         "contrats": {
-          "CDI": 48,
-          "CDD": 4
+          "CDI": 46,
+          "CDD": 5
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 23
+            "n": 21
           },
           {
             "nom": "Grand Est",
+            "n": 5
+          },
+          {
+            "nom": "Auvergne-Rhône-Alpes",
             "n": 5
           },
           {
@@ -162,21 +170,17 @@
             "n": 4
           },
           {
-            "nom": "Auvergne-Rhône-Alpes",
+            "nom": "Provence-Alpes-Côte d'Azur",
             "n": 4
-          },
-          {
-            "nom": "Outre-mer",
-            "n": 3
           }
         ],
-        "debutant_accepte": 15,
-        "cadre": 31,
+        "debutant_accepte": 12,
+        "cadre": 33,
         "salaire_affiche": {
           "offres": 26,
           "mediane_mensuelle": 3942
         },
-        "sans_nom_employeur": 12,
+        "sans_nom_employeur": 11,
         "entreprises": [
           {
             "nom": "Talents Commerciaux",
@@ -335,37 +339,53 @@
         {
           "date": "2026-12-17",
           "total": 4
+        },
+        {
+          "date": "2026-12-18",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-17",
-        "total": 4,
+        "date": "2026-12-18",
+        "total": 8,
         "contrats": {
-          "CDI": 3,
-          "CDD": 1
+          "CDD": 2,
+          "CDI": 6
         },
         "regions": [
           {
             "nom": "Île-de-France",
+            "n": 3
+          },
+          {
+            "nom": "Outre-mer",
             "n": 2
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
-            "n": 1
+            "n": 2
           },
           {
-            "nom": "Outre-mer",
+            "nom": "Normandie",
             "n": 1
           }
         ],
-        "debutant_accepte": 0,
+        "debutant_accepte": 12,
         "cadre": 25,
         "salaire_affiche": {
-          "offres": 1,
-          "mediane_mensuelle": 3542
+          "offres": 3,
+          "mediane_mensuelle": 3333
         },
-        "sans_nom_employeur": 0,
+        "sans_nom_employeur": 1,
         "entreprises": [
+          {
+            "nom": "GH HOLDING",
+            "n": 1
+          },
+          {
+            "nom": "MANPOWER FRANCE",
+            "n": 1
+          },
           {
             "nom": "ETS J ROSTAING",
             "n": 1
@@ -376,10 +396,6 @@
           },
           {
             "nom": "COMPETENCES + INTERIM",
-            "n": 1
-          },
-          {
-            "nom": "MAYOLY",
             "n": 1
           }
         ]
