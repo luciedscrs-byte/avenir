@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-18T11:46:35+00:00",
+  "genere_le": "2026-12-19T11:14:25+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -143,10 +143,14 @@
         {
           "date": "2026-12-18",
           "total": 51
+        },
+        {
+          "date": "2026-12-19",
+          "total": 51
         }
       ],
       "derniere": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "total": 51,
         "contrats": {
           "CDI": 46,
@@ -155,7 +159,7 @@
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 21
+            "n": 22
           },
           {
             "nom": "Grand Est",
@@ -175,12 +179,12 @@
           }
         ],
         "debutant_accepte": 12,
-        "cadre": 33,
+        "cadre": 29,
         "salaire_affiche": {
-          "offres": 26,
-          "mediane_mensuelle": 3942
+          "offres": 25,
+          "mediane_mensuelle": 3925
         },
-        "sans_nom_employeur": 11,
+        "sans_nom_employeur": 13,
         "entreprises": [
           {
             "nom": "Talents Commerciaux",
@@ -343,10 +347,14 @@
         {
           "date": "2026-12-18",
           "total": 8
+        },
+        {
+          "date": "2026-12-19",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "total": 8,
         "contrats": {
           "CDD": 2,
