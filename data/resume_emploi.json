@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-19T11:13:58+00:00",
+  "genere_le": "2026-12-20T11:23:48+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -363,6 +363,11 @@
     {
       "date": "2026-12-19",
       "total": 45,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-20",
+      "total": 44,
       "alternance": 0
     }
   ],
@@ -2571,12 +2576,40 @@
         "GEO (optimisation pour les moteurs d'IA)": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-20",
+      "avec_texte": 44,
+      "outils": {
+        "Anglais": 10,
+        "CRM": 7,
+        "Emailing / newsletter": 7,
+        "Pack Office": 5,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 5,
+        "SEO": 4,
+        "Excel": 4,
+        "Canva": 4,
+        "IA (ChatGPT, IA générative…)": 4,
+        "LinkedIn": 3,
+        "Google Analytics / GA4": 2,
+        "WordPress": 2,
+        "Word": 2,
+        "PowerPoint": 1,
+        "Instagram": 1,
+        "Facebook": 1,
+        "Google Ads": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 10,
+        "Automatisation / marketing automation": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-19",
-    "extractions": 72,
+    "au": "2026-12-20",
+    "extractions": 73,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3003,18 +3036,24 @@
         "total": 45,
         "nouvelles": 5,
         "disparues": 3
+      },
+      {
+        "date": "2026-12-20",
+        "total": 44,
+        "nouvelles": 1,
+        "disparues": 2
       }
     ],
-    "vues": 219,
+    "vues": 220,
     "toute_la_periode": 1,
     "duree_mediane_jours": 7.0,
-    "n_duree": 138
+    "n_duree": 140
   },
   "derniere": {
-    "date": "2026-12-19",
-    "total": 45,
+    "date": "2026-12-20",
+    "total": 44,
     "alternance": 0,
-    "part_salaire_affiche": 42,
+    "part_salaire_affiche": 41,
     "contrats": [
       {
         "nom": "CDI",
@@ -3022,13 +3061,13 @@
       },
       {
         "nom": "CDD",
-        "n": 13
+        "n": 12
       }
     ],
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 45
+        "n": 44
       }
     ],
     "departements": [
@@ -3038,14 +3077,14 @@
       },
       {
         "nom": "13",
-        "n": 4
+        "n": 3
       },
       {
         "nom": "69",
         "n": 2
       },
       {
-        "nom": "44",
+        "nom": "59",
         "n": 2
       },
       {
@@ -3075,28 +3114,28 @@
     ],
     "regions": [
       {
-        "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 8
-      },
-      {
         "nom": "Île-de-France",
         "n": 8
       },
       {
+        "nom": "Provence-Alpes-Côte d'Azur",
+        "n": 7
+      },
+      {
         "nom": "Pays de la Loire",
-        "n": 6
+        "n": 5
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
         "n": 4
       },
       {
-        "nom": "Occitanie",
+        "nom": "Hauts-de-France",
         "n": 4
       },
       {
-        "nom": "Hauts-de-France",
-        "n": 3
+        "nom": "Occitanie",
+        "n": 4
       },
       {
         "nom": "Outre-mer",
@@ -3122,8 +3161,8 @@
       "noms": []
     },
     "teletravail": {
-      "offres": 2,
-      "sur": 45
+      "offres": 3,
+      "sur": 44
     },
     "entreprises": [
       {
@@ -3172,7 +3211,7 @@
         "NACELLE 44",
         "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H"
       ],
-      "part": 4
+      "part": 5
     },
     "competences": [
       {
@@ -3222,17 +3261,17 @@
         {
           "nom": "CDI",
           "total": 32,
-          "affichent": 11,
-          "mediane": 2450,
+          "affichent": 10,
+          "mediane": 2433,
           "min": 1918,
           "max": 6250,
-          "mediane_annuelle": 29400,
+          "mediane_annuelle": 29196,
           "min_annuel": 23016,
           "max_annuel": 75000
         },
         {
           "nom": "CDD",
-          "total": 13,
+          "total": 12,
           "affichent": 8,
           "mediane": 2146,
           "min": 1186,
@@ -3244,26 +3283,21 @@
       ]
     },
     "outils": {
-      "avec_texte": 45,
+      "avec_texte": 44,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 11,
-          "entreprises": 10
+          "offres": 10,
+          "entreprises": 9
         },
         {
           "nom": "CRM",
-          "offres": 8,
-          "entreprises": 8
+          "offres": 7,
+          "entreprises": 7
         },
         {
           "nom": "Emailing / newsletter",
           "offres": 7,
-          "entreprises": 6
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 6,
           "entreprises": 6
         },
         {
@@ -3272,19 +3306,19 @@
           "entreprises": 5
         },
         {
-          "nom": "SEO",
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
           "offres": 5,
           "entreprises": 5
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 5,
+          "nom": "SEO",
+          "offres": 4,
           "entreprises": 4
         },
         {
-          "nom": "LinkedIn",
+          "nom": "Excel",
           "offres": 4,
-          "entreprises": 4
+          "entreprises": 3
         },
         {
           "nom": "Canva",
@@ -3292,9 +3326,14 @@
           "entreprises": 3
         },
         {
-          "nom": "Excel",
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 4,
+          "entreprises": 3
+        },
+        {
+          "nom": "LinkedIn",
           "offres": 3,
-          "entreprises": 2
+          "entreprises": 3
         },
         {
           "nom": "Google Analytics / GA4",
@@ -3352,22 +3391,17 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 17,
-    "part_competences": 40,
-    "debutant_accepte": 38,
+    "sans_nom_employeur": 16,
+    "part_competences": 41,
+    "debutant_accepte": 39,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 12,
-        "entreprises": 8
+        "offres": 10,
+        "entreprises": 7
       },
       {
         "nom": "Automatisation / marketing automation",
-        "offres": 2,
-        "entreprises": 2
-      },
-      {
-        "nom": "GEO (optimisation pour les moteurs d'IA)",
         "offres": 1,
         "entreprises": 1
       },
@@ -3378,7 +3412,7 @@
       }
     ],
     "variantes": {
-      "titres": 45,
+      "titres": 44,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3394,7 +3428,7 @@
         }
       ],
       "assistant_marketing": 14,
-      "avec_digital": 2,
+      "avec_digital": 1,
       "avec_alternance": 0,
       "sans_marketing": 21,
       "exemples_sans_marketing": [

@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620)
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière
-- **Date d'extraction** : 2026-12-19 · **115 offres** · dont 36 en alternance
-- **Extractions disponibles** : 73, du 2026-09-22 au 2026-12-19
+- **Date d'extraction** : 2026-12-20 · **114 offres** · dont 36 en alternance
+- **Extractions disponibles** : 74, du 2026-09-22 au 2026-12-20
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -11,11 +11,11 @@
 | Région | Offres |
 |---|---|
 | Île-de-France | 37 |
-| Provence-Alpes-Côte d'Azur | 12 |
+| Provence-Alpes-Côte d'Azur | 11 |
 | Occitanie | 11 |
 | Auvergne-Rhône-Alpes | 10 |
-| Pays de la Loire | 8 |
-| Hauts-de-France | 7 |
+| Hauts-de-France | 8 |
+| Pays de la Loire | 7 |
 | Nouvelle-Aquitaine | 7 |
 | Outre-mer | 5 |
 | Grand Est | 4 |
@@ -26,52 +26,52 @@
 | Région seule | 23 |
 | 75 | 20 |
 | 92 | 9 |
-| 13 | 5 |
 | 31 | 5 |
+| 13 | 4 |
 | 974 | 4 |
 | 83 | 3 |
 | 79 | 3 |
 | 69 | 2 |
-| 44 | 2 |
+| 59 | 2 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **5** sur 115 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **6** sur 114 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
 | CDI | 55 |
-| CDD | 50 |
+| CDD | 49 |
 | Intérim | 6 |
 | Profession commerciale | 4 |
 
 ## Salaires affichés (brut)
 
-Seules 20 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 19 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
-| CDI | 55 | 11 | 2450 € | 1918 – 6250 € | 29400 € |
+| CDI | 55 | 10 | 2433 € | 1918 – 6250 € | 29196 € |
 | Alternance | 36 | 1 | 1325 € | 1325 – 1325 € | 15900 € |
-| CDD | 14 | 8 | 2146 € | 1186 – 3083 € | 25752 € |
+| CDD | 13 | 8 | 2146 € | 1186 – 3083 € | 25752 € |
 | Intérim | 6 | 3 | 2542 € | 1875 – 3292 € | 30504 € |
 | Profession commerciale | 4 | 0 | – | – | – |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 115 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 114 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
-| Anglais | 16 | 19 |
-| CRM | 12 | 16 |
+| Anglais | 15 | 18 |
 | Emailing / newsletter | 11 | 21 |
-| SEO | 9 | 13 |
-| Adobe (Photoshop, Illustrator, InDesign…) | 8 | 10 |
+| CRM | 11 | 15 |
+| SEO | 8 | 12 |
 | Pack Office | 8 | 9 |
-| LinkedIn | 8 | 9 |
-| IA (ChatGPT, IA générative…) | 7 | 10 |
-| Excel | 6 | 8 |
+| Adobe (Photoshop, Illustrator, InDesign…) | 8 | 9 |
+| Excel | 7 | 9 |
+| LinkedIn | 7 | 8 |
+| IA (ChatGPT, IA générative…) | 6 | 9 |
 | Canva | 4 | 8 |
 | Instagram | 4 | 6 |
 | Facebook | 4 | 6 |
@@ -120,14 +120,14 @@ Seules 21 % des offres ont ce champ rempli.
 | CAISSE PRIMAIRE D ASSURANCE MALADIE DU H | 1 |
 | ASSISTANCE FAMILIALE | 1 |
 
-32 offres n'ont aucun nom d'employeur et ne sont pas classées.
+31 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 23 annonces sur 115 (20 %) font la promotion d'une formation à distance, pas d'un emploi (publiées par EFC) ; France Travail les classe pourtant comme des offres.
-- 32 offres sur 115 (28 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- 23 annonces sur 114 (20 %) font la promotion d'une formation à distance, pas d'un emploi (publiées par EFC) ; France Travail les classe pourtant comme des offres.
+- 31 offres sur 114 (27 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
 - Deux employeurs (EFC et ISCOD) publient 32 % des offres : leur poids fausse le « volume » du marché.
-- 36 offres sur 115 (31 %) sont de l'alternance.
-- Le salaire médian affiché en CDI (2450 € brut par mois, 11 offres seulement) est 1 % au-dessus du repère d'insertion (2433 €).
+- 36 offres sur 114 (32 %) sont de l'alternance.
+- Le salaire médian affiché en CDI (2433 € brut par mois, 10 offres seulement) est 0 % en dessous du repère d'insertion (2433 €).
 - Seules 21 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 33 intitulés sur 115 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- 33 intitulés sur 114 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.

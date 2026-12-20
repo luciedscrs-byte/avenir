@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-19T11:14:25+00:00",
+  "genere_le": "2026-12-20T11:24:12+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -147,10 +147,14 @@
         {
           "date": "2026-12-19",
           "total": 51
+        },
+        {
+          "date": "2026-12-20",
+          "total": 51
         }
       ],
       "derniere": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "total": 51,
         "contrats": {
           "CDI": 46,
@@ -178,8 +182,8 @@
             "n": 4
           }
         ],
-        "debutant_accepte": 12,
-        "cadre": 29,
+        "debutant_accepte": 14,
+        "cadre": 27,
         "salaire_affiche": {
           "offres": 25,
           "mediane_mensuelle": 3925
@@ -351,10 +355,14 @@
         {
           "date": "2026-12-19",
           "total": 8
+        },
+        {
+          "date": "2026-12-20",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "total": 8,
         "contrats": {
           "CDD": 2,
