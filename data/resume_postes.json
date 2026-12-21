@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-20T11:24:12+00:00",
+  "genere_le": "2026-12-21T13:50:12+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -151,10 +151,14 @@
         {
           "date": "2026-12-20",
           "total": 51
+        },
+        {
+          "date": "2026-12-21",
+          "total": 51
         }
       ],
       "derniere": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "total": 51,
         "contrats": {
           "CDI": 46,
@@ -163,11 +167,11 @@
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 22
+            "n": 21
           },
           {
             "nom": "Grand Est",
-            "n": 5
+            "n": 6
           },
           {
             "nom": "Auvergne-Rhône-Alpes",
@@ -185,18 +189,14 @@
         "debutant_accepte": 14,
         "cadre": 27,
         "salaire_affiche": {
-          "offres": 25,
-          "mediane_mensuelle": 3925
+          "offres": 24,
+          "mediane_mensuelle": 3942
         },
         "sans_nom_employeur": 13,
         "entreprises": [
           {
             "nom": "Talents Commerciaux",
             "n": 2
-          },
-          {
-            "nom": "BEAUTY QUEEN",
-            "n": 1
           },
           {
             "nom": "EXODATA",
@@ -208,6 +208,10 @@
           },
           {
             "nom": "NUMALLIANCE",
+            "n": 1
+          },
+          {
+            "nom": "OVOTEAM",
             "n": 1
           }
         ]
@@ -359,10 +363,14 @@
         {
           "date": "2026-12-20",
           "total": 8
+        },
+        {
+          "date": "2026-12-21",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-20",
+        "date": "2026-12-21",
         "total": 8,
         "contrats": {
           "CDD": 2,

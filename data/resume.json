@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-20T11:23:41+00:00",
+  "genere_le": "2026-12-21T13:49:32+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -374,6 +374,11 @@
       "date": "2026-12-20",
       "total": 114,
       "alternance": 36
+    },
+    {
+      "date": "2026-12-21",
+      "total": 112,
+      "alternance": 37
     }
   ],
   "serie_outils": [
@@ -2967,12 +2972,46 @@
         "Transition écologique / RSE": 2,
         "Analyse de données (data)": 1
       }
+    },
+    {
+      "date": "2026-12-21",
+      "avec_texte": 112,
+      "outils": {
+        "Anglais": 17,
+        "Emailing / newsletter": 21,
+        "CRM": 15,
+        "SEO": 12,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 9,
+        "Pack Office": 8,
+        "LinkedIn": 8,
+        "IA (ChatGPT, IA générative…)": 9,
+        "Excel": 8,
+        "Canva": 9,
+        "Instagram": 7,
+        "Facebook": 7,
+        "Google Ads": 6,
+        "Semrush / Ahrefs": 4,
+        "TikTok": 3,
+        "WordPress": 3,
+        "SEA": 4,
+        "Word": 3,
+        "PowerPoint": 2,
+        "YouTube": 2,
+        "Google Analytics / GA4": 2,
+        "Notion / Trello / Asana": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 36,
+        "Automatisation / marketing automation": 3,
+        "Transition écologique / RSE": 2,
+        "Analyse de données (data)": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-20",
-    "extractions": 73,
+    "au": "2026-12-21",
+    "extractions": 74,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3405,22 +3444,28 @@
         "total": 114,
         "nouvelles": 1,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-21",
+        "total": 112,
+        "nouvelles": 1,
+        "disparues": 3
       }
     ],
-    "vues": 478,
+    "vues": 479,
     "toute_la_periode": 25,
-    "duree_mediane_jours": 11,
-    "n_duree": 253
+    "duree_mediane_jours": 11.0,
+    "n_duree": 256
   },
   "derniere": {
-    "date": "2026-12-20",
-    "total": 114,
-    "alternance": 36,
-    "part_salaire_affiche": 19,
+    "date": "2026-12-21",
+    "total": 112,
+    "alternance": 37,
+    "part_salaire_affiche": 18,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 55
+        "n": 54
       },
       {
         "nom": "CDD",
@@ -3428,7 +3473,7 @@
       },
       {
         "nom": "Intérim",
-        "n": 6
+        "n": 5
       },
       {
         "nom": "Profession commerciale",
@@ -3438,11 +3483,11 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 74
+        "n": 71
       },
       {
         "nom": "Contrat apprentissage",
-        "n": 22
+        "n": 23
       },
       {
         "nom": "Cont. professionnalisation",
@@ -3467,12 +3512,12 @@
         "n": 9
       },
       {
-        "nom": "31",
+        "nom": "13",
         "n": 5
       },
       {
-        "nom": "13",
-        "n": 4
+        "nom": "31",
+        "n": 5
       },
       {
         "nom": "974",
@@ -3502,7 +3547,7 @@
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 11
+        "n": 12
       },
       {
         "nom": "Occitanie",
@@ -3510,14 +3555,14 @@
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 10
-      },
-      {
-        "nom": "Hauts-de-France",
-        "n": 8
+        "n": 9
       },
       {
         "nom": "Pays de la Loire",
+        "n": 7
+      },
+      {
+        "nom": "Hauts-de-France",
         "n": 7
       },
       {
@@ -3547,7 +3592,7 @@
     },
     "teletravail": {
       "offres": 6,
-      "sur": 114
+      "sur": 112
     },
     "entreprises": [
       {
@@ -3556,7 +3601,7 @@
       },
       {
         "nom": "ISCOD",
-        "n": 14
+        "n": 15
       },
       {
         "nom": "L'HERBE EN FRANCE",
@@ -3579,15 +3624,15 @@
         "n": 1
       },
       {
-        "nom": "IZIWORK",
-        "n": 1
-      },
-      {
         "nom": "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H",
         "n": 1
       },
       {
         "nom": "ASSISTANCE FAMILIALE",
+        "n": 1
+      },
+      {
+        "nom": "McDONALD'S",
         "n": 1
       }
     ],
@@ -3596,12 +3641,12 @@
         "EFC",
         "ISCOD"
       ],
-      "part": 32
+      "part": 34
     },
     "competences": [
       {
         "nom": "Mettre en place des solutions d'amélioration de la performance",
-        "n": 22
+        "n": 20
       },
       {
         "nom": "Analyser les performances de l'équipe et proposer des améliorations",
@@ -3609,34 +3654,34 @@
       },
       {
         "nom": "Elaborer une stratégie de marketing digital",
-        "n": 3
-      },
-      {
-        "nom": "Marketing des réseaux sociaux",
         "n": 2
       },
       {
-        "nom": "Mener une campagne d'e-mailing",
-        "n": 2
-      },
-      {
-        "nom": "Optimiser le référencement naturel (SEO) des sites web",
-        "n": 2
-      },
-      {
-        "nom": "Utiliser les outils numériques",
-        "n": 2
-      },
-      {
-        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
-        "n": 2
-      },
-      {
-        "nom": "Analyse concurrentielle",
+        "nom": "Concevoir des supports de communication et d'image",
         "n": 1
       },
       {
-        "nom": "Planification de campagnes publicitaires",
+        "nom": "Développer l'image et la notoriété de la structure",
+        "n": 1
+      },
+      {
+        "nom": "Mener une campagne d'e-mailing",
+        "n": 1
+      },
+      {
+        "nom": "Gestion des budgets marketing",
+        "n": 1
+      },
+      {
+        "nom": "Marketing des réseaux sociaux",
+        "n": 1
+      },
+      {
+        "nom": "Assurer la gestion administrative d'une activité",
+        "n": 1
+      },
+      {
+        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
         "n": 1
       }
     ],
@@ -3645,18 +3690,18 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 55,
-          "affichent": 10,
-          "mediane": 2433,
+          "total": 54,
+          "affichent": 9,
+          "mediane": 2417,
           "min": 1918,
           "max": 6250,
-          "mediane_annuelle": 29196,
+          "mediane_annuelle": 29004,
           "min_annuel": 23016,
           "max_annuel": 75000
         },
         {
           "nom": "Alternance",
-          "total": 36,
+          "total": 37,
           "affichent": 1,
           "mediane": 1325,
           "min": 1325,
@@ -3667,7 +3712,7 @@
         },
         {
           "nom": "CDD",
-          "total": 13,
+          "total": 12,
           "affichent": 8,
           "mediane": 2146,
           "min": 1186,
@@ -3678,12 +3723,12 @@
         },
         {
           "nom": "Intérim",
-          "total": 6,
-          "affichent": 3,
-          "mediane": 2542,
+          "total": 5,
+          "affichent": 2,
+          "mediane": 2583,
           "min": 1875,
           "max": 3292,
-          "mediane_annuelle": 30504,
+          "mediane_annuelle": 30996,
           "min_annuel": 22500,
           "max_annuel": 39504
         },
@@ -3695,12 +3740,12 @@
       ]
     },
     "outils": {
-      "avec_texte": 114,
+      "avec_texte": 112,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 18,
-          "entreprises": 15
+          "offres": 17,
+          "entreprises": 14
         },
         {
           "nom": "Emailing / newsletter",
@@ -3718,18 +3763,13 @@
           "entreprises": 8
         },
         {
-          "nom": "Pack Office",
-          "offres": 9,
-          "entreprises": 8
-        },
-        {
           "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
           "offres": 9,
           "entreprises": 8
         },
         {
-          "nom": "Excel",
-          "offres": 9,
+          "nom": "Pack Office",
+          "offres": 8,
           "entreprises": 7
         },
         {
@@ -3743,18 +3783,23 @@
           "entreprises": 6
         },
         {
-          "nom": "Canva",
+          "nom": "Excel",
           "offres": 8,
+          "entreprises": 6
+        },
+        {
+          "nom": "Canva",
+          "offres": 9,
           "entreprises": 4
         },
         {
           "nom": "Instagram",
-          "offres": 6,
+          "offres": 7,
           "entreprises": 4
         },
         {
           "nom": "Facebook",
-          "offres": 6,
+          "offres": 7,
           "entreprises": 4
         },
         {
@@ -3824,12 +3869,12 @@
       ]
     },
     "sans_nom_employeur": 31,
-    "part_competences": 21,
+    "part_competences": 20,
     "debutant_accepte": 56,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 35,
+        "offres": 36,
         "entreprises": 14
       },
       {
@@ -3849,7 +3894,7 @@
       }
     ],
     "variantes": {
-      "titres": 114,
+      "titres": 112,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3861,13 +3906,13 @@
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
-          "n": 8
+          "n": 9
         }
       ],
-      "assistant_marketing": 64,
+      "assistant_marketing": 65,
       "avec_digital": 6,
-      "avec_alternance": 35,
-      "sans_marketing": 33,
+      "avec_alternance": 36,
+      "sans_marketing": 30,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",

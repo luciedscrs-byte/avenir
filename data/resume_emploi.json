@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-20T11:23:48+00:00",
+  "genere_le": "2026-12-21T13:49:37+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -368,6 +368,11 @@
     {
       "date": "2026-12-20",
       "total": 44,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-21",
+      "total": 42,
       "alternance": 0
     }
   ],
@@ -2604,12 +2609,40 @@
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-21",
+      "avec_texte": 42,
+      "outils": {
+        "Anglais": 10,
+        "CRM": 7,
+        "Emailing / newsletter": 7,
+        "Pack Office": 5,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 5,
+        "SEO": 4,
+        "Excel": 4,
+        "Canva": 4,
+        "IA (ChatGPT, IA générative…)": 4,
+        "LinkedIn": 3,
+        "Google Analytics / GA4": 2,
+        "WordPress": 2,
+        "Word": 2,
+        "PowerPoint": 1,
+        "Instagram": 1,
+        "Facebook": 1,
+        "Google Ads": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 10,
+        "Automatisation / marketing automation": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-20",
-    "extractions": 73,
+    "au": "2026-12-21",
+    "extractions": 74,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3042,32 +3075,38 @@
         "total": 44,
         "nouvelles": 1,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-21",
+        "total": 42,
+        "nouvelles": 0,
+        "disparues": 2
       }
     ],
     "vues": 220,
     "toute_la_periode": 1,
     "duree_mediane_jours": 7.0,
-    "n_duree": 140
+    "n_duree": 142
   },
   "derniere": {
-    "date": "2026-12-20",
-    "total": 44,
+    "date": "2026-12-21",
+    "total": 42,
     "alternance": 0,
-    "part_salaire_affiche": 41,
+    "part_salaire_affiche": 40,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 32
+        "n": 31
       },
       {
         "nom": "CDD",
-        "n": 12
+        "n": 11
       }
     ],
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 44
+        "n": 42
       }
     ],
     "departements": [
@@ -3130,12 +3169,12 @@
         "n": 4
       },
       {
-        "nom": "Hauts-de-France",
+        "nom": "Occitanie",
         "n": 4
       },
       {
-        "nom": "Occitanie",
-        "n": 4
+        "nom": "Hauts-de-France",
+        "n": 3
       },
       {
         "nom": "Outre-mer",
@@ -3162,7 +3201,7 @@
     },
     "teletravail": {
       "offres": 3,
-      "sur": 44
+      "sur": 42
     },
     "entreprises": [
       {
@@ -3216,26 +3255,10 @@
     "competences": [
       {
         "nom": "Mettre en place des solutions d'amélioration de la performance",
-        "n": 17
+        "n": 15
       },
       {
         "nom": "Elaborer une stratégie de marketing digital",
-        "n": 3
-      },
-      {
-        "nom": "Marketing des réseaux sociaux",
-        "n": 2
-      },
-      {
-        "nom": "Mener une campagne d'e-mailing",
-        "n": 2
-      },
-      {
-        "nom": "Optimiser le référencement naturel (SEO) des sites web",
-        "n": 2
-      },
-      {
-        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
         "n": 2
       },
       {
@@ -3243,15 +3266,31 @@
         "n": 2
       },
       {
-        "nom": "Analyse concurrentielle",
+        "nom": "Concevoir des supports de communication et d'image",
         "n": 1
       },
       {
-        "nom": "Planification de campagnes publicitaires",
+        "nom": "Développer l'image et la notoriété de la structure",
         "n": 1
       },
       {
-        "nom": "Analyser le retour sur investissement des campagnes publicitaires",
+        "nom": "Mener une campagne d'e-mailing",
+        "n": 1
+      },
+      {
+        "nom": "Gestion des budgets marketing",
+        "n": 1
+      },
+      {
+        "nom": "Marketing des réseaux sociaux",
+        "n": 1
+      },
+      {
+        "nom": "Assurer la gestion administrative d'une activité",
+        "n": 1
+      },
+      {
+        "nom": "Elaborer un plan marketing, une stratégie de marque et de communication",
         "n": 1
       }
     ],
@@ -3260,18 +3299,18 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 32,
-          "affichent": 10,
-          "mediane": 2433,
+          "total": 31,
+          "affichent": 9,
+          "mediane": 2417,
           "min": 1918,
           "max": 6250,
-          "mediane_annuelle": 29196,
+          "mediane_annuelle": 29004,
           "min_annuel": 23016,
           "max_annuel": 75000
         },
         {
           "nom": "CDD",
-          "total": 12,
+          "total": 11,
           "affichent": 8,
           "mediane": 2146,
           "min": 1186,
@@ -3283,7 +3322,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 44,
+      "avec_texte": 42,
       "liste": [
         {
           "nom": "Anglais",
@@ -3392,8 +3431,8 @@
       ]
     },
     "sans_nom_employeur": 16,
-    "part_competences": 41,
-    "debutant_accepte": 39,
+    "part_competences": 38,
+    "debutant_accepte": 40,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -3412,7 +3451,7 @@
       }
     ],
     "variantes": {
-      "titres": 44,
+      "titres": 42,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3430,12 +3469,12 @@
       "assistant_marketing": 14,
       "avec_digital": 1,
       "avec_alternance": 0,
-      "sans_marketing": 21,
+      "sans_marketing": 19,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",
         "Animateur de ligne (H/F)",
-        "Adjoint de Direction (H/F)"
+        "Account Manager  (H/F) - CDI"
       ]
     }
   }
