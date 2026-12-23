@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-22T13:11:44+00:00",
+  "genere_le": "2026-12-23T12:53:21+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -378,6 +378,11 @@
     {
       "date": "2026-12-22",
       "total": 41,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-23",
+      "total": 42,
       "alternance": 0
     }
   ],
@@ -2668,12 +2673,41 @@
         "Automatisation / marketing automation": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-23",
+      "avec_texte": 42,
+      "outils": {
+        "Anglais": 9,
+        "SEO": 7,
+        "CRM": 7,
+        "Emailing / newsletter": 7,
+        "IA (ChatGPT, IA générative…)": 7,
+        "Pack Office": 5,
+        "Excel": 6,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 4,
+        "Google Ads": 4,
+        "LinkedIn": 3,
+        "Google Analytics / GA4": 3,
+        "Word": 3,
+        "Canva": 3,
+        "WordPress": 2,
+        "PowerPoint": 1,
+        "SEA": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 13,
+        "Automatisation / marketing automation": 2,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-22",
-    "extractions": 75,
+    "au": "2026-12-23",
+    "extractions": 76,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3118,22 +3152,28 @@
         "total": 41,
         "nouvelles": 4,
         "disparues": 5
+      },
+      {
+        "date": "2026-12-23",
+        "total": 42,
+        "nouvelles": 3,
+        "disparues": 2
       }
     ],
-    "vues": 223,
+    "vues": 226,
     "toute_la_periode": 1,
     "duree_mediane_jours": 7.0,
-    "n_duree": 146
+    "n_duree": 148
   },
   "derniere": {
-    "date": "2026-12-22",
-    "total": 41,
+    "date": "2026-12-23",
+    "total": 42,
     "alternance": 0,
-    "part_salaire_affiche": 37,
+    "part_salaire_affiche": 38,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 29
+        "n": 30
       },
       {
         "nom": "CDD",
@@ -3143,17 +3183,21 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 41
+        "n": 42
       }
     ],
     "departements": [
       {
         "nom": "75",
-        "n": 4
+        "n": 5
       },
       {
         "nom": "13",
         "n": 3
+      },
+      {
+        "nom": "69",
+        "n": 2
       },
       {
         "nom": "59",
@@ -3165,10 +3209,6 @@
       },
       {
         "nom": "92",
-        "n": 2
-      },
-      {
-        "nom": "31",
         "n": 2
       },
       {
@@ -3190,24 +3230,24 @@
     ],
     "regions": [
       {
+        "nom": "Île-de-France",
+        "n": 8
+      },
+      {
         "nom": "Provence-Alpes-Côte d'Azur",
         "n": 7
       },
       {
-        "nom": "Île-de-France",
-        "n": 7
-      },
-      {
         "nom": "Nouvelle-Aquitaine",
-        "n": 4
-      },
-      {
-        "nom": "Occitanie",
-        "n": 4
+        "n": 5
       },
       {
         "nom": "Pays de la Loire",
         "n": 4
+      },
+      {
+        "nom": "Auvergne-Rhône-Alpes",
+        "n": 3
       },
       {
         "nom": "Hauts-de-France",
@@ -3222,7 +3262,7 @@
         "n": 3
       },
       {
-        "nom": "Auvergne-Rhône-Alpes",
+        "nom": "Occitanie",
         "n": 2
       },
       {
@@ -3237,10 +3277,14 @@
       "noms": []
     },
     "teletravail": {
-      "offres": 3,
-      "sur": 41
+      "offres": 2,
+      "sur": 42
     },
     "entreprises": [
+      {
+        "nom": "bureau habtalan",
+        "n": 1
+      },
       {
         "nom": "LOGEO CONFORT",
         "n": 1
@@ -3276,16 +3320,12 @@
       {
         "nom": "MEDIAPLUS FRANCE",
         "n": 1
-      },
-      {
-        "nom": "H&BC",
-        "n": 1
       }
     ],
     "concentration_top2": {
       "noms": [
-        "LOGEO CONFORT",
-        "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H"
+        "bureau habtalan",
+        "LOGEO CONFORT"
       ],
       "part": 5
     },
@@ -3317,14 +3357,6 @@
       {
         "nom": "Optimiser le référencement naturel (SEO) des sites web",
         "n": 1
-      },
-      {
-        "nom": "Techniques de prospection, négociation, vente",
-        "n": 1
-      },
-      {
-        "nom": "Analyser les performances de l'équipe et proposer des améliorations",
-        "n": 1
       }
     ],
     "salaires": {
@@ -3332,34 +3364,39 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 29,
+          "total": 30,
           "affichent": 7,
           "mediane": 2333,
           "min": 1918,
-          "max": 6250,
+          "max": 4167,
           "mediane_annuelle": 27996,
           "min_annuel": 23016,
-          "max_annuel": 75000
+          "max_annuel": 50004
         },
         {
           "nom": "CDD",
           "total": 12,
-          "affichent": 8,
-          "mediane": 2146,
+          "affichent": 9,
+          "mediane": 2195,
           "min": 1186,
           "max": 3083,
-          "mediane_annuelle": 25752,
+          "mediane_annuelle": 26340,
           "min_annuel": 14232,
           "max_annuel": 36996
         }
       ]
     },
     "outils": {
-      "avec_texte": 41,
+      "avec_texte": 42,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 8,
+          "offres": 9,
+          "entreprises": 8
+        },
+        {
+          "nom": "SEO",
+          "offres": 7,
           "entreprises": 7
         },
         {
@@ -3370,7 +3407,12 @@
         {
           "nom": "Emailing / newsletter",
           "offres": 7,
-          "entreprises": 5
+          "entreprises": 6
+        },
+        {
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 7,
+          "entreprises": 6
         },
         {
           "nom": "Pack Office",
@@ -3388,13 +3430,18 @@
           "entreprises": 4
         },
         {
-          "nom": "SEO",
+          "nom": "Google Ads",
           "offres": 4,
           "entreprises": 4
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 4,
+          "nom": "LinkedIn",
+          "offres": 3,
+          "entreprises": 3
+        },
+        {
+          "nom": "Google Analytics / GA4",
+          "offres": 3,
           "entreprises": 3
         },
         {
@@ -3408,27 +3455,27 @@
           "entreprises": 2
         },
         {
-          "nom": "LinkedIn",
-          "offres": 2,
-          "entreprises": 2
-        },
-        {
-          "nom": "Google Analytics / GA4",
-          "offres": 2,
-          "entreprises": 2
-        },
-        {
-          "nom": "Google Ads",
-          "offres": 2,
-          "entreprises": 2
-        },
-        {
           "nom": "WordPress",
           "offres": 2,
           "entreprises": 2
         },
         {
           "nom": "PowerPoint",
+          "offres": 1,
+          "entreprises": 1
+        },
+        {
+          "nom": "SEA",
+          "offres": 1,
+          "entreprises": 1
+        },
+        {
+          "nom": "Meta Ads / Facebook Ads",
+          "offres": 1,
+          "entreprises": 1
+        },
+        {
+          "nom": "Google Tag Manager",
           "offres": 1,
           "entreprises": 1
         }
@@ -3439,8 +3486,6 @@
         "Facebook",
         "TikTok",
         "YouTube",
-        "SEA",
-        "Meta Ads / Facebook Ads",
         "HubSpot",
         "Salesforce",
         "Mailchimp, Brevo, Sendinblue, Klaviyo",
@@ -3450,24 +3495,23 @@
         "Python",
         "Power BI / Looker Studio",
         "Semrush / Ahrefs",
-        "Google Tag Manager",
         "Notion / Trello / Asana",
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 17,
-    "part_competences": 34,
-    "debutant_accepte": 41,
+    "sans_nom_employeur": 16,
+    "part_competences": 33,
+    "debutant_accepte": 48,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 11,
-        "entreprises": 8
+        "offres": 13,
+        "entreprises": 11
       },
       {
         "nom": "Automatisation / marketing automation",
-        "offres": 1,
-        "entreprises": 1
+        "offres": 2,
+        "entreprises": 2
       },
       {
         "nom": "Transition écologique / RSE",
@@ -3476,7 +3520,7 @@
       }
     ],
     "variantes": {
-      "titres": 41,
+      "titres": 42,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3488,18 +3532,18 @@
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
-          "n": 0
+          "n": 1
         }
       ],
-      "assistant_marketing": 15,
-      "avec_digital": 1,
+      "assistant_marketing": 16,
+      "avec_digital": 2,
       "avec_alternance": 0,
-      "sans_marketing": 17,
+      "sans_marketing": 16,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",
         "Animateur de ligne (H/F)",
-        "Account Manager  (H/F) - CDI"
+        "Consultant Paid Media H/F"
       ]
     }
   }

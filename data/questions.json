@@ -1,30 +1,30 @@
 {
-  "genere_le": "2026-12-22T13:12:19+00:00",
+  "genere_le": "2026-12-23T12:53:46+00:00",
   "regle": "vrais CDI et CDD, une offre comptée une fois",
   "poste_de_reference": "responsable-marketing",
   "postes": {
     "assistant-marketing": {
       "libelle": "Assistant marketing",
-      "n": 82,
+      "n": 83,
       "depuis": "2026-10-07",
-      "jours": 75
+      "jours": 76
     },
     "responsable-marketing": {
       "libelle": "Responsable marketing",
-      "n": 124,
+      "n": 126,
       "depuis": "2026-11-14",
-      "jours": 37
+      "jours": 38
     },
     "responsable-ecommerce": {
       "libelle": "Responsable e-commerce",
       "n": 24,
       "depuis": "2026-11-14",
-      "jours": 37
+      "jours": 38
     }
   },
   "outils": {
-    "n_assistant": 82,
-    "n_responsable_marketing": 124,
+    "n_assistant": 83,
+    "n_responsable_marketing": 126,
     "n_responsable_ecommerce": 24,
     "outils": [
       {
@@ -36,15 +36,15 @@
       },
       {
         "nom": "SEO",
-        "assistant": 7,
+        "assistant": 8,
         "responsable_marketing": 24,
         "responsable_ecommerce": 21,
-        "ecart": 17
+        "ecart": 16
       },
       {
         "nom": "IA (ChatGPT, IA générative…)",
-        "assistant": 9,
-        "responsable_marketing": 24,
+        "assistant": 10,
+        "responsable_marketing": 25,
         "responsable_ecommerce": 21,
         "ecart": 15
       },
@@ -57,23 +57,23 @@
       },
       {
         "nom": "LinkedIn",
-        "assistant": 9,
-        "responsable_marketing": 19,
+        "assistant": 8,
+        "responsable_marketing": 18,
         "responsable_ecommerce": 0,
         "ecart": 10
-      },
-      {
-        "nom": "Google Ads",
-        "assistant": 2,
-        "responsable_marketing": 8,
-        "responsable_ecommerce": 4,
-        "ecart": 6
       },
       {
         "nom": "Google Analytics / GA4",
         "assistant": 2,
         "responsable_marketing": 7,
         "responsable_ecommerce": 12,
+        "ecart": 5
+      },
+      {
+        "nom": "Google Ads",
+        "assistant": 4,
+        "responsable_marketing": 9,
+        "responsable_ecommerce": 4,
         "ecart": 5
       },
       {
@@ -91,18 +91,18 @@
         "ecart": 4
       },
       {
-        "nom": "Anglais",
-        "assistant": 27,
-        "responsable_marketing": 31,
-        "responsable_ecommerce": 29,
-        "ecart": 4
-      },
-      {
         "nom": "Meta Ads / Facebook Ads",
         "assistant": 2,
-        "responsable_marketing": 4,
+        "responsable_marketing": 5,
         "responsable_ecommerce": 8,
-        "ecart": 2
+        "ecart": 3
+      },
+      {
+        "nom": "Anglais",
+        "assistant": 27,
+        "responsable_marketing": 30,
+        "responsable_ecommerce": 29,
+        "ecart": 3
       },
       {
         "nom": "Salesforce",
@@ -130,6 +130,13 @@
         "assistant": 2,
         "responsable_marketing": 3,
         "responsable_ecommerce": 0,
+        "ecart": 1
+      },
+      {
+        "nom": "Shopify",
+        "assistant": 1,
+        "responsable_marketing": 2,
+        "responsable_ecommerce": 33,
         "ecart": 1
       },
       {
@@ -162,10 +169,10 @@
       },
       {
         "nom": "WordPress",
-        "assistant": 9,
+        "assistant": 8,
         "responsable_marketing": 1,
         "responsable_ecommerce": 0,
-        "ecart": -8
+        "ecart": -7
       },
       {
         "nom": "Pack Office",
@@ -177,9 +184,9 @@
       {
         "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
         "assistant": 24,
-        "responsable_marketing": 14,
+        "responsable_marketing": 13,
         "responsable_ecommerce": 4,
-        "ecart": -10
+        "ecart": -11
       },
       {
         "nom": "Canva",
@@ -191,33 +198,33 @@
       {
         "nom": "Emailing / newsletter",
         "assistant": 35,
-        "responsable_marketing": 23,
+        "responsable_marketing": 22,
         "responsable_ecommerce": 25,
-        "ecart": -12
+        "ecart": -13
       },
       {
         "nom": "Excel",
-        "assistant": 26,
+        "assistant": 25,
         "responsable_marketing": 11,
         "responsable_ecommerce": 0,
-        "ecart": -15
+        "ecart": -14
       }
     ]
   },
   "paris": {
     "assistant-marketing": {
-      "n": 82,
+      "n": 83,
       "idf_n": 14,
       "idf_part": 17,
       "zones": [
         {
           "zone": "Hors Île-de-France",
-          "n": 68,
+          "n": 69,
           "part": 83,
-          "salaires": 33,
-          "mediane": 2134,
-          "debutant": 42,
-          "n_experience": 43
+          "salaires": 34,
+          "mediane": 2159,
+          "debutant": 43,
+          "n_experience": 44
         },
         {
           "zone": "Paris (75)",
@@ -252,19 +259,19 @@
         "mediane": 2350
       },
       "salaire_reste": {
-        "n": 33,
-        "mediane": 2134
+        "n": 34,
+        "mediane": 2159
       }
     },
     "responsable-marketing": {
-      "n": 124,
-      "idf_n": 54,
+      "n": 126,
+      "idf_n": 56,
       "idf_part": 44,
       "zones": [
         {
           "zone": "Hors Île-de-France",
           "n": 66,
-          "part": 53,
+          "part": 52,
           "salaires": 32,
           "mediane": 3542,
           "debutant": 30,
@@ -272,17 +279,17 @@
         },
         {
           "zone": "Paris (75)",
-          "n": 23,
-          "part": 19,
+          "n": 25,
+          "part": 20,
           "salaires": 14,
           "mediane": 4186,
-          "debutant": 17,
-          "n_experience": 23
+          "debutant": 20,
+          "n_experience": 25
         },
         {
           "zone": "Petite couronne (92, 93, 94)",
           "n": 18,
-          "part": 15,
+          "part": 14,
           "salaires": 5,
           "mediane": 3542,
           "debutant": 33,
@@ -371,74 +378,74 @@
   "missions": {
     "par_poste": {
       "assistant-marketing": {
-        "offres": 82,
-        "avec_missions": 61,
-        "couverture": 74,
+        "offres": 83,
+        "avec_missions": 62,
+        "couverture": 75,
         "themes": [
           {
             "nom": "Contenus et supports (création, rédaction)",
-            "n": 39,
-            "part": 64
+            "n": 40,
+            "part": 65
           },
           {
             "nom": "Appui commercial, ventes, promotion",
-            "n": 39,
-            "part": 64
+            "n": 40,
+            "part": 65
           },
           {
             "nom": "Communication interne et externe, presse",
-            "n": 38,
-            "part": 62
+            "n": 39,
+            "part": 63
           },
           {
             "nom": "Analyse, reporting, études, veille",
-            "n": 33,
-            "part": 54
+            "n": 34,
+            "part": 55
           },
           {
             "nom": "Produit, offre, catalogue, merchandising",
             "n": 31,
-            "part": 51
+            "part": 50
           },
           {
             "nom": "Suivi administratif, planning, coordination",
-            "n": 30,
-            "part": 49
+            "n": 31,
+            "part": 50
           },
           {
             "nom": "Événements, salons, webinaires",
             "n": 28,
-            "part": 46
+            "part": 45
           },
           {
             "nom": "Réseaux sociaux et communication digitale",
-            "n": 23,
-            "part": 38
+            "n": 24,
+            "part": 39
+          },
+          {
+            "nom": "Site web, SEO, acquisition, e-commerce",
+            "n": 21,
+            "part": 34
           },
           {
             "nom": "Emailing, newsletters, CRM, fidélisation",
             "n": 20,
-            "part": 33
-          },
-          {
-            "nom": "Site web, SEO, acquisition, e-commerce",
-            "n": 20,
-            "part": 33
+            "part": 32
           },
           {
             "nom": "Campagnes (conception, pilotage, suivi)",
-            "n": 18,
-            "part": 30
+            "n": 19,
+            "part": 31
           },
           {
             "nom": "Budget, prestataires et agences",
-            "n": 14,
-            "part": 23
+            "n": 15,
+            "part": 24
           },
           {
             "nom": "Stratégie et plan marketing",
-            "n": 10,
-            "part": 16
+            "n": 11,
+            "part": 18
           },
           {
             "nom": "Management et coordination d'équipe",
@@ -449,7 +456,7 @@
         "verbes": [
           {
             "nom": "participer",
-            "part": 49
+            "part": 50
           },
           {
             "nom": "assurer",
@@ -461,11 +468,11 @@
           },
           {
             "nom": "mettre",
-            "part": 41
+            "part": 40
           },
           {
             "nom": "gérer",
-            "part": 36
+            "part": 35
           },
           {
             "nom": "réaliser",
@@ -477,44 +484,44 @@
           },
           {
             "nom": "organiser",
-            "part": 21
+            "part": 23
           }
         ]
       },
       "responsable-marketing": {
-        "offres": 124,
-        "avec_missions": 104,
-        "couverture": 84,
+        "offres": 126,
+        "avec_missions": 105,
+        "couverture": 83,
         "themes": [
           {
             "nom": "Analyse, reporting, études, veille",
-            "n": 85,
+            "n": 86,
             "part": 82
           },
           {
             "nom": "Stratégie et plan marketing",
+            "n": 71,
+            "part": 68
+          },
+          {
+            "nom": "Appui commercial, ventes, promotion",
             "n": 70,
             "part": 67
           },
           {
-            "nom": "Appui commercial, ventes, promotion",
-            "n": 69,
-            "part": 66
-          },
-          {
             "nom": "Management et coordination d'équipe",
             "n": 62,
-            "part": 60
+            "part": 59
           },
           {
             "nom": "Produit, offre, catalogue, merchandising",
-            "n": 59,
+            "n": 60,
             "part": 57
           },
           {
             "nom": "Communication interne et externe, presse",
             "n": 54,
-            "part": 52
+            "part": 51
           },
           {
             "nom": "Contenus et supports (création, rédaction)",
@@ -523,8 +530,8 @@
           },
           {
             "nom": "Budget, prestataires et agences",
-            "n": 44,
-            "part": 42
+            "n": 45,
+            "part": 43
           },
           {
             "nom": "Site web, SEO, acquisition, e-commerce",
@@ -534,7 +541,7 @@
           {
             "nom": "Campagnes (conception, pilotage, suivi)",
             "n": 33,
-            "part": 32
+            "part": 31
           },
           {
             "nom": "Événements, salons, webinaires",
@@ -564,7 +571,7 @@
           },
           {
             "nom": "définir",
-            "part": 46
+            "part": 47
           },
           {
             "nom": "développer",
@@ -572,7 +579,7 @@
           },
           {
             "nom": "analyser",
-            "part": 33
+            "part": 32
           },
           {
             "nom": "votre",
@@ -681,11 +688,11 @@
             "part": 35
           },
           {
-            "nom": "accompagner",
+            "nom": "garantir",
             "part": 30
           },
           {
-            "nom": "garantir",
+            "nom": "accompagner",
             "part": 30
           },
           {
@@ -700,38 +707,38 @@
       }
     },
     "tous": {
-      "offres": 230,
-      "avec_missions": 185,
+      "offres": 233,
+      "avec_missions": 187,
       "couverture": 80,
       "themes": [
         {
           "nom": "Analyse, reporting, études, veille",
-          "n": 132,
-          "part": 71
+          "n": 134,
+          "part": 72
         },
         {
           "nom": "Appui commercial, ventes, promotion",
-          "n": 119,
-          "part": 64
+          "n": 121,
+          "part": 65
         },
         {
           "nom": "Produit, offre, catalogue, merchandising",
-          "n": 102,
+          "n": 103,
           "part": 55
         },
         {
           "nom": "Contenus et supports (création, rédaction)",
-          "n": 100,
+          "n": 101,
           "part": 54
         },
         {
           "nom": "Communication interne et externe, presse",
-          "n": 94,
+          "n": 95,
           "part": 51
         },
         {
           "nom": "Stratégie et plan marketing",
-          "n": 88,
+          "n": 90,
           "part": 48
         },
         {
@@ -741,17 +748,17 @@
         },
         {
           "nom": "Site web, SEO, acquisition, e-commerce",
-          "n": 78,
+          "n": 79,
           "part": 42
         },
         {
           "nom": "Budget, prestataires et agences",
-          "n": 67,
-          "part": 36
+          "n": 69,
+          "part": 37
         },
         {
           "nom": "Suivi administratif, planning, coordination",
-          "n": 62,
+          "n": 63,
           "part": 34
         },
         {
@@ -761,17 +768,17 @@
         },
         {
           "nom": "Campagnes (conception, pilotage, suivi)",
-          "n": 56,
+          "n": 57,
           "part": 30
         },
         {
           "nom": "Emailing, newsletters, CRM, fidélisation",
           "n": 55,
-          "part": 30
+          "part": 29
         },
         {
           "nom": "Réseaux sociaux et communication digitale",
-          "n": 51,
+          "n": 52,
           "part": 28
         }
       ],
@@ -782,11 +789,11 @@
         },
         {
           "nom": "assurer",
-          "part": 38
+          "part": 39
         },
         {
           "nom": "participer",
-          "part": 31
+          "part": 32
         },
         {
           "nom": "définir",
@@ -801,11 +808,11 @@
           "part": 26
         },
         {
-          "nom": "contribuer",
+          "nom": "analyser",
           "part": 26
         },
         {
-          "nom": "analyser",
+          "nom": "contribuer",
           "part": 26
         }
       ]
@@ -892,11 +899,11 @@
           "part": 49
         },
         {
-          "nom": "contribuer",
+          "nom": "mettre",
           "part": 44
         },
         {
-          "nom": "mettre",
+          "nom": "contribuer",
           "part": 44
         },
         {
@@ -924,18 +931,18 @@
   },
   "experience": {
     "assistant-marketing": {
-      "n": 52,
-      "sur": 82,
+      "n": 53,
+      "sur": 83,
       "repartition": [
         {
           "nom": "Débutant accepté",
-          "n": 21,
-          "part": 40
+          "n": 22,
+          "part": 42
         },
         {
           "nom": "1 à 2 ans",
           "n": 16,
-          "part": 31
+          "part": 30
         },
         {
           "nom": "3 à 5 ans",
@@ -951,28 +958,28 @@
       "cadre": 0
     },
     "responsable-marketing": {
-      "n": 124,
-      "sur": 124,
+      "n": 126,
+      "sur": 126,
       "repartition": [
         {
           "nom": "Débutant accepté",
-          "n": 32,
+          "n": 33,
           "part": 26
         },
         {
           "nom": "1 à 2 ans",
           "n": 18,
-          "part": 15
+          "part": 14
         },
         {
           "nom": "3 à 5 ans",
           "n": 47,
-          "part": 38
+          "part": 37
         },
         {
           "nom": "6 ans et plus",
-          "n": 13,
-          "part": 10
+          "n": 14,
+          "part": 11
         },
         {
           "nom": "Expérience exigée, durée non précisée",
@@ -1017,8 +1024,8 @@
   },
   "recruteurs": {
     "assistant-marketing": {
-      "n": 82,
-      "secteur_connu": 38,
+      "n": 83,
+      "secteur_connu": 39,
       "sans_nom": 25,
       "types": [
         {
@@ -1030,12 +1037,12 @@
           "n": 7
         },
         {
-          "nom": "Conseil, informatique, services aux entreprises",
+          "nom": "Autres secteurs",
           "n": 7
         },
         {
-          "nom": "Autres secteurs",
-          "n": 6
+          "nom": "Conseil, informatique, services aux entreprises",
+          "n": 7
         },
         {
           "nom": "Intérim, recrutement, RH",
@@ -1055,7 +1062,7 @@
         }
       ],
       "pour_clients": 12,
-      "pour_eux_memes": 24,
+      "pour_eux_memes": 25,
       "formation_medias": 2,
       "secteurs": [
         {
@@ -1071,19 +1078,19 @@
           "n": 2
         },
         {
-          "nom": "Autres commerces de détail en magasin non spécialisé",
+          "nom": "Activités des sièges sociaux",
           "n": 2
         },
         {
-          "nom": "Fabrication de savons, détergents et produits d'entretien",
+          "nom": "Autres commerces de détail en magasin non spécialisé",
           "n": 2
         }
       ],
-      "taille_connue": 31,
+      "taille_connue": 32,
       "tailles": [
         {
           "nom": "Moins de 10 salariés",
-          "n": 13
+          "n": 14
         },
         {
           "nom": "10 à 49",
@@ -1096,10 +1103,14 @@
       ]
     },
     "responsable-marketing": {
-      "n": 124,
-      "secteur_connu": 86,
+      "n": 126,
+      "secteur_connu": 88,
       "sans_nom": 35,
       "types": [
+        {
+          "nom": "Commerce, distribution",
+          "n": 17
+        },
         {
           "nom": "Intérim, recrutement, RH",
           "n": 16
@@ -1107,10 +1118,6 @@
         {
           "nom": "Conseil, informatique, services aux entreprises",
           "n": 16
-        },
-        {
-          "nom": "Commerce, distribution",
-          "n": 15
         },
         {
           "nom": "Autres secteurs",
@@ -1142,7 +1149,7 @@
         }
       ],
       "pour_clients": 33,
-      "pour_eux_memes": 46,
+      "pour_eux_memes": 48,
       "formation_medias": 7,
       "secteurs": [
         {
@@ -1158,23 +1165,23 @@
           "n": 3
         },
         {
-          "nom": "Activités des agences de placement de main-d'œuvre",
+          "nom": "Commerces de détail d'optique",
           "n": 3
         },
         {
-          "nom": "Transformation et conservation de poisson, de crustacés et de mollusques",
-          "n": 2
+          "nom": "Activités des agences de placement de main-d'œuvre",
+          "n": 3
         }
       ],
-      "taille_connue": 71,
+      "taille_connue": 73,
       "tailles": [
         {
           "nom": "Moins de 10 salariés",
-          "n": 23
+          "n": 24
         },
         {
           "nom": "10 à 49",
-          "n": 18
+          "n": 19
         },
         {
           "nom": "50 à 249",
@@ -1261,19 +1268,19 @@
   "echelle": {
     "assistant-marketing": {
       "libelle": "Assistant marketing",
-      "n": 82,
-      "actives": 15,
+      "n": 83,
+      "actives": 16,
       "depuis": "2026-10-07",
-      "jours": 75,
+      "jours": 76,
       "cadre": 0,
-      "debutant": 40,
-      "n_experience": 52,
+      "debutant": 42,
+      "n_experience": 53,
       "salaire": {
-        "n": 45,
+        "n": 46,
         "mediane": 2292
       },
       "management": 13,
-      "strategie": 16,
+      "strategie": 18,
       "top_missions": [
         "Contenus et supports (création, rédaction)",
         "Appui commercial, ventes, promotion",
@@ -1282,19 +1289,19 @@
     },
     "responsable-marketing": {
       "libelle": "Responsable marketing",
-      "n": 124,
-      "actives": 49,
+      "n": 126,
+      "actives": 48,
       "depuis": "2026-11-14",
-      "jours": 37,
+      "jours": 38,
       "cadre": 31,
       "debutant": 26,
-      "n_experience": 124,
+      "n_experience": 126,
       "salaire": {
         "n": 59,
         "mediane": 3750
       },
-      "management": 60,
-      "strategie": 67,
+      "management": 59,
+      "strategie": 68,
       "top_missions": [
         "Analyse, reporting, études, veille",
         "Stratégie et plan marketing",
@@ -1304,9 +1311,9 @@
     "responsable-ecommerce": {
       "libelle": "Responsable e-commerce",
       "n": 24,
-      "actives": 8,
+      "actives": 7,
       "depuis": "2026-11-14",
-      "jours": 37,
+      "jours": 38,
       "cadre": 17,
       "debutant": 17,
       "n_experience": 24,
@@ -1330,7 +1337,7 @@
     },
     {
       "nom": "Assistant(e) commercial(e) et marketing",
-      "n": 13
+      "n": 14
     },
     {
       "nom": "Assistant(e) marketing et communication",
@@ -1338,7 +1345,7 @@
     },
     {
       "nom": "Assistant(e) web ou digital marketing",
-      "n": 3
+      "n": 4
     }
   ]
 }
