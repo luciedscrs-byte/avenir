@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-23T12:53:16+00:00",
+  "genere_le": "2026-12-24T12:57:50+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -389,6 +389,11 @@
       "date": "2026-12-23",
       "total": 112,
       "alternance": 36
+    },
+    {
+      "date": "2026-12-24",
+      "total": 111,
+      "alternance": 35
     }
   ],
   "serie_outils": [
@@ -3085,12 +3090,47 @@
         "Transition écologique / RSE": 2,
         "Analyse de données (data)": 1
       }
+    },
+    {
+      "date": "2026-12-24",
+      "avec_texte": 111,
+      "outils": {
+        "Anglais": 17,
+        "Emailing / newsletter": 21,
+        "SEO": 15,
+        "CRM": 15,
+        "IA (ChatGPT, IA générative…)": 12,
+        "Excel": 10,
+        "Pack Office": 7,
+        "Google Ads": 9,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 7,
+        "LinkedIn": 6,
+        "Canva": 8,
+        "Instagram": 6,
+        "Facebook": 6,
+        "SEA": 5,
+        "Word": 4,
+        "Semrush / Ahrefs": 4,
+        "TikTok": 3,
+        "Google Analytics / GA4": 3,
+        "PowerPoint": 2,
+        "YouTube": 2,
+        "WordPress": 2,
+        "Meta Ads / Facebook Ads": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 39,
+        "Automatisation / marketing automation": 4,
+        "Transition écologique / RSE": 2,
+        "Analyse de données (data)": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-23",
-    "extractions": 76,
+    "au": "2026-12-24",
+    "extractions": 77,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3541,30 +3581,36 @@
         "total": 112,
         "nouvelles": 3,
         "disparues": 3
+      },
+      {
+        "date": "2026-12-24",
+        "total": 111,
+        "nouvelles": 3,
+        "disparues": 4
       }
     ],
-    "vues": 486,
+    "vues": 488,
     "toute_la_periode": 25,
-    "duree_mediane_jours": 11,
-    "n_duree": 263
+    "duree_mediane_jours": 11.0,
+    "n_duree": 266
   },
   "derniere": {
-    "date": "2026-12-23",
-    "total": 112,
-    "alternance": 36,
-    "part_salaire_affiche": 18,
+    "date": "2026-12-24",
+    "total": 111,
+    "alternance": 35,
+    "part_salaire_affiche": 17,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 53
+        "n": 54
       },
       {
         "nom": "CDD",
-        "n": 49
+        "n": 46
       },
       {
         "nom": "Intérim",
-        "n": 6
+        "n": 7
       },
       {
         "nom": "Profession commerciale",
@@ -3582,7 +3628,7 @@
       },
       {
         "nom": "Cont. professionnalisation",
-        "n": 14
+        "n": 13
       },
       {
         "nom": "Emploi non salarié",
@@ -3596,7 +3642,7 @@
       },
       {
         "nom": "75",
-        "n": 20
+        "n": 19
       },
       {
         "nom": "92",
@@ -3615,6 +3661,10 @@
         "n": 4
       },
       {
+        "nom": "69",
+        "n": 3
+      },
+      {
         "nom": "83",
         "n": 3
       },
@@ -3623,22 +3673,22 @@
         "n": 3
       },
       {
-        "nom": "69",
-        "n": 2
-      },
-      {
-        "nom": "59",
+        "nom": "94",
         "n": 2
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 37
+        "n": 36
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
         "n": 12
+      },
+      {
+        "nom": "Auvergne-Rhône-Alpes",
+        "n": 10
       },
       {
         "nom": "Nouvelle-Aquitaine",
@@ -3649,19 +3699,11 @@
         "n": 9
       },
       {
-        "nom": "Auvergne-Rhône-Alpes",
-        "n": 8
-      },
-      {
-        "nom": "Hauts-de-France",
-        "n": 7
-      },
-      {
         "nom": "Grand Est",
         "n": 6
       },
       {
-        "nom": "Pays de la Loire",
+        "nom": "Hauts-de-France",
         "n": 6
       },
       {
@@ -3669,7 +3711,11 @@
         "n": 5
       },
       {
-        "nom": "Bretagne",
+        "nom": "Pays de la Loire",
+        "n": 5
+      },
+      {
+        "nom": "Centre-Val de Loire",
         "n": 4
       }
     ],
@@ -3683,7 +3729,7 @@
     },
     "teletravail": {
       "offres": 5,
-      "sur": 112
+      "sur": 111
     },
     "entreprises": [
       {
@@ -3719,11 +3765,11 @@
         "n": 1
       },
       {
-        "nom": "CAISSE PRIMAIRE D ASSURANCE MALADIE DU H",
+        "nom": "ASSISTANCE FAMILIALE",
         "n": 1
       },
       {
-        "nom": "ASSISTANCE FAMILIALE",
+        "nom": "McDONALD'S",
         "n": 1
       }
     ],
@@ -3781,18 +3827,18 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 53,
+          "total": 54,
           "affichent": 7,
           "mediane": 2333,
-          "min": 1918,
+          "min": 1900,
           "max": 4167,
           "mediane_annuelle": 27996,
-          "min_annuel": 23016,
+          "min_annuel": 22800,
           "max_annuel": 50004
         },
         {
           "nom": "Alternance",
-          "total": 36,
+          "total": 35,
           "affichent": 1,
           "mediane": 1325,
           "min": 1325,
@@ -3803,18 +3849,18 @@
         },
         {
           "nom": "CDD",
-          "total": 13,
-          "affichent": 9,
-          "mediane": 2195,
+          "total": 11,
+          "affichent": 8,
+          "mediane": 2243,
           "min": 1186,
           "max": 3083,
-          "mediane_annuelle": 26340,
+          "mediane_annuelle": 26916,
           "min_annuel": 14232,
           "max_annuel": 36996
         },
         {
           "nom": "Intérim",
-          "total": 6,
+          "total": 7,
           "affichent": 3,
           "mediane": 3292,
           "min": 1875,
@@ -3831,7 +3877,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 112,
+      "avec_texte": 111,
       "liste": [
         {
           "nom": "Anglais",
@@ -3864,16 +3910,6 @@
           "entreprises": 7
         },
         {
-          "nom": "LinkedIn",
-          "offres": 8,
-          "entreprises": 7
-        },
-        {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 8,
-          "entreprises": 6
-        },
-        {
           "nom": "Pack Office",
           "offres": 7,
           "entreprises": 6
@@ -3881,6 +3917,16 @@
         {
           "nom": "Google Ads",
           "offres": 9,
+          "entreprises": 5
+        },
+        {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 7,
+          "entreprises": 5
+        },
+        {
+          "nom": "LinkedIn",
+          "offres": 6,
           "entreprises": 5
         },
         {
@@ -3924,17 +3970,17 @@
           "entreprises": 3
         },
         {
-          "nom": "WordPress",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
           "nom": "PowerPoint",
           "offres": 2,
           "entreprises": 2
         },
         {
           "nom": "YouTube",
+          "offres": 2,
+          "entreprises": 2
+        },
+        {
+          "nom": "WordPress",
           "offres": 2,
           "entreprises": 2
         },
@@ -3965,12 +4011,12 @@
     },
     "sans_nom_employeur": 31,
     "part_competences": 18,
-    "debutant_accepte": 59,
+    "debutant_accepte": 60,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 40,
-        "entreprises": 19
+        "offres": 39,
+        "entreprises": 18
       },
       {
         "nom": "Automatisation / marketing automation",
@@ -3989,7 +4035,7 @@
       }
     ],
     "variantes": {
-      "titres": 112,
+      "titres": 111,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -4006,8 +4052,8 @@
       ],
       "assistant_marketing": 66,
       "avec_digital": 7,
-      "avec_alternance": 35,
-      "sans_marketing": 28,
+      "avec_alternance": 34,
+      "sans_marketing": 27,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",

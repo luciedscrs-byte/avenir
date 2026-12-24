@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-23T12:53:46+00:00",
+  "genere_le": "2026-12-24T12:58:31+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -163,19 +163,23 @@
         {
           "date": "2026-12-23",
           "total": 48
+        },
+        {
+          "date": "2026-12-24",
+          "total": 46
         }
       ],
       "derniere": {
-        "date": "2026-12-23",
-        "total": 48,
+        "date": "2026-12-24",
+        "total": 46,
         "contrats": {
-          "CDI": 44,
+          "CDI": 42,
           "CDD": 4
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 19
+            "n": 18
           },
           {
             "nom": "Grand Est",
@@ -195,10 +199,10 @@
           }
         ],
         "debutant_accepte": 17,
-        "cadre": 27,
+        "cadre": 26,
         "salaire_affiche": {
-          "offres": 24,
-          "mediane_mensuelle": 3942
+          "offres": 21,
+          "mediane_mensuelle": 3925
         },
         "sans_nom_employeur": 13,
         "entreprises": [
@@ -383,14 +387,18 @@
         {
           "date": "2026-12-23",
           "total": 7
+        },
+        {
+          "date": "2026-12-24",
+          "total": 6
         }
       ],
       "derniere": {
-        "date": "2026-12-23",
-        "total": 7,
+        "date": "2026-12-24",
+        "total": 6,
         "contrats": {
           "CDD": 2,
-          "CDI": 5
+          "CDI": 4
         },
         "regions": [
           {
@@ -402,16 +410,16 @@
             "n": 2
           },
           {
-            "nom": "Île-de-France",
-            "n": 2
+            "nom": "Normandie",
+            "n": 1
           },
           {
-            "nom": "Normandie",
+            "nom": "Île-de-France",
             "n": 1
           }
         ],
         "debutant_accepte": 0,
-        "cadre": 29,
+        "cadre": 33,
         "salaire_affiche": {
           "offres": 3,
           "mediane_mensuelle": 3333
@@ -431,11 +439,11 @@
             "n": 1
           },
           {
-            "nom": "Licorne Society",
+            "nom": "COMPETENCES + INTERIM",
             "n": 1
           },
           {
-            "nom": "COMPETENCES + INTERIM",
+            "nom": "MAYOLY",
             "n": 1
           }
         ]
