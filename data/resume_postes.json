@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-24T12:58:31+00:00",
+  "genere_le": "2026-12-25T12:50:37+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -167,13 +167,17 @@
         {
           "date": "2026-12-24",
           "total": 46
+        },
+        {
+          "date": "2026-12-25",
+          "total": 45
         }
       ],
       "derniere": {
-        "date": "2026-12-24",
-        "total": 46,
+        "date": "2026-12-25",
+        "total": 45,
         "contrats": {
-          "CDI": 42,
+          "CDI": 41,
           "CDD": 4
         },
         "regions": [
@@ -186,11 +190,11 @@
             "n": 5
           },
           {
-            "nom": "Auvergne-Rhône-Alpes",
-            "n": 5
+            "nom": "Pays de la Loire",
+            "n": 4
           },
           {
-            "nom": "Pays de la Loire",
+            "nom": "Auvergne-Rhône-Alpes",
             "n": 4
           },
           {
@@ -198,11 +202,11 @@
             "n": 4
           }
         ],
-        "debutant_accepte": 17,
-        "cadre": 26,
+        "debutant_accepte": 18,
+        "cadre": 27,
         "salaire_affiche": {
-          "offres": 21,
-          "mediane_mensuelle": 3925
+          "offres": 20,
+          "mediane_mensuelle": 3880
         },
         "sans_nom_employeur": 13,
         "entreprises": [
@@ -391,10 +395,14 @@
         {
           "date": "2026-12-24",
           "total": 6
+        },
+        {
+          "date": "2026-12-25",
+          "total": 6
         }
       ],
       "derniere": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "total": 6,
         "contrats": {
           "CDD": 2,

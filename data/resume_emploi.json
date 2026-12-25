@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-24T12:57:55+00:00",
+  "genere_le": "2026-12-25T12:50:12+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -387,6 +387,11 @@
     },
     {
       "date": "2026-12-24",
+      "total": 41,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-25",
       "total": 41,
       "alternance": 0
     }
@@ -2736,12 +2741,40 @@
         "Automatisation / marketing automation": 2,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-25",
+      "avec_texte": 41,
+      "outils": {
+        "Anglais": 9,
+        "CRM": 8,
+        "Emailing / newsletter": 7,
+        "IA (ChatGPT, IA générative…)": 7,
+        "SEO": 6,
+        "Pack Office": 5,
+        "Excel": 6,
+        "Google Ads": 4,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 3,
+        "Google Analytics / GA4": 3,
+        "Word": 3,
+        "Canva": 3,
+        "LinkedIn": 2,
+        "PowerPoint": 1,
+        "SEA": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 11,
+        "Automatisation / marketing automation": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-24",
-    "extractions": 77,
+    "au": "2026-12-25",
+    "extractions": 78,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3198,18 +3231,24 @@
         "total": 41,
         "nouvelles": 2,
         "disparues": 3
+      },
+      {
+        "date": "2026-12-25",
+        "total": 41,
+        "nouvelles": 1,
+        "disparues": 1
       }
     ],
-    "vues": 227,
+    "vues": 228,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 7.0,
-    "n_duree": 150
+    "duree_mediane_jours": 7,
+    "n_duree": 151
   },
   "derniere": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "total": 41,
     "alternance": 0,
-    "part_salaire_affiche": 37,
+    "part_salaire_affiche": 39,
     "contrats": [
       {
         "nom": "CDI",
@@ -3248,6 +3287,10 @@
         "n": 2
       },
       {
+        "nom": "94",
+        "n": 2
+      },
+      {
         "nom": "33",
         "n": 2
       },
@@ -3262,28 +3305,24 @@
       {
         "nom": "23",
         "n": 1
-      },
-      {
-        "nom": "16",
-        "n": 1
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 8
+        "n": 9
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
         "n": 7
       },
       {
-        "nom": "Nouvelle-Aquitaine",
+        "nom": "Auvergne-Rhône-Alpes",
         "n": 5
       },
       {
-        "nom": "Auvergne-Rhône-Alpes",
-        "n": 5
+        "nom": "Nouvelle-Aquitaine",
+        "n": 4
       },
       {
         "nom": "Outre-mer",
@@ -3405,13 +3444,13 @@
         {
           "nom": "CDI",
           "total": 31,
-          "affichent": 7,
-          "mediane": 2333,
+          "affichent": 8,
+          "mediane": 2367,
           "min": 1900,
-          "max": 4167,
-          "mediane_annuelle": 27996,
+          "max": 4583,
+          "mediane_annuelle": 28404,
           "min_annuel": 22800,
-          "max_annuel": 50004
+          "max_annuel": 54996
         },
         {
           "nom": "CDD",
@@ -3435,14 +3474,9 @@
           "entreprises": 8
         },
         {
-          "nom": "SEO",
-          "offres": 7,
-          "entreprises": 7
-        },
-        {
           "nom": "CRM",
-          "offres": 7,
-          "entreprises": 7
+          "offres": 8,
+          "entreprises": 8
         },
         {
           "nom": "Emailing / newsletter",
@@ -3452,6 +3486,11 @@
         {
           "nom": "IA (ChatGPT, IA générative…)",
           "offres": 7,
+          "entreprises": 6
+        },
+        {
+          "nom": "SEO",
+          "offres": 6,
           "entreprises": 6
         },
         {
@@ -3539,24 +3578,19 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 16,
+    "sans_nom_employeur": 15,
     "part_competences": 34,
-    "debutant_accepte": 51,
+    "debutant_accepte": 49,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 12,
+        "offres": 11,
         "entreprises": 10
       },
       {
         "nom": "Automatisation / marketing automation",
         "offres": 2,
         "entreprises": 2
-      },
-      {
-        "nom": "Transition écologique / RSE",
-        "offres": 1,
-        "entreprises": 1
       }
     ],
     "variantes": {
@@ -3568,7 +3602,7 @@
         },
         {
           "nom": "Assistant(e) marketing et communication",
-          "n": 3
+          "n": 2
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
@@ -3578,7 +3612,7 @@
       "assistant_marketing": 16,
       "avec_digital": 2,
       "avec_alternance": 0,
-      "sans_marketing": 15,
+      "sans_marketing": 16,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",
