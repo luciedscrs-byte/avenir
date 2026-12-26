@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-25T12:50:37+00:00",
+  "genere_le": "2026-12-26T12:07:49+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -171,19 +171,23 @@
         {
           "date": "2026-12-25",
           "total": 45
+        },
+        {
+          "date": "2026-12-26",
+          "total": 43
         }
       ],
       "derniere": {
-        "date": "2026-12-25",
-        "total": 45,
+        "date": "2026-12-26",
+        "total": 43,
         "contrats": {
-          "CDI": 41,
+          "CDI": 39,
           "CDD": 4
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 18
+            "n": 17
           },
           {
             "nom": "Grand Est",
@@ -198,22 +202,18 @@
             "n": 4
           },
           {
-            "nom": "Provence-Alpes-Côte d'Azur",
-            "n": 4
+            "nom": "Bretagne",
+            "n": 3
           }
         ],
-        "debutant_accepte": 18,
-        "cadre": 27,
+        "debutant_accepte": 19,
+        "cadre": 26,
         "salaire_affiche": {
-          "offres": 20,
-          "mediane_mensuelle": 3880
+          "offres": 18,
+          "mediane_mensuelle": 3792
         },
-        "sans_nom_employeur": 13,
+        "sans_nom_employeur": 14,
         "entreprises": [
-          {
-            "nom": "Talents Commerciaux",
-            "n": 2
-          },
           {
             "nom": "ECOUTER VOIR",
             "n": 1
@@ -228,6 +228,10 @@
           },
           {
             "nom": "NUMALLIANCE",
+            "n": 1
+          },
+          {
+            "nom": "OVOTEAM",
             "n": 1
           }
         ]
@@ -399,10 +403,14 @@
         {
           "date": "2026-12-25",
           "total": 6
+        },
+        {
+          "date": "2026-12-26",
+          "total": 6
         }
       ],
       "derniere": {
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "total": 6,
         "contrats": {
           "CDD": 2,

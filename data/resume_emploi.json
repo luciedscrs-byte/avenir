@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-25T12:50:12+00:00",
+  "genere_le": "2026-12-26T12:07:21+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -393,6 +393,11 @@
     {
       "date": "2026-12-25",
       "total": 41,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-26",
+      "total": 40,
       "alternance": 0
     }
   ],
@@ -2769,12 +2774,40 @@
         "Réseaux sociaux": 11,
         "Automatisation / marketing automation": 2
       }
+    },
+    {
+      "date": "2026-12-26",
+      "avec_texte": 40,
+      "outils": {
+        "Anglais": 9,
+        "CRM": 7,
+        "IA (ChatGPT, IA générative…)": 7,
+        "Emailing / newsletter": 6,
+        "Pack Office": 5,
+        "SEO": 5,
+        "Excel": 6,
+        "Google Ads": 4,
+        "Word": 3,
+        "Canva": 3,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 2,
+        "LinkedIn": 2,
+        "Google Analytics / GA4": 2,
+        "PowerPoint": 1,
+        "SEA": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 10,
+        "Automatisation / marketing automation": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-25",
-    "extractions": 78,
+    "au": "2026-12-26",
+    "extractions": 79,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3237,22 +3270,28 @@
         "total": 41,
         "nouvelles": 1,
         "disparues": 1
+      },
+      {
+        "date": "2026-12-26",
+        "total": 40,
+        "nouvelles": 0,
+        "disparues": 1
       }
     ],
     "vues": 228,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 7,
-    "n_duree": 151
+    "duree_mediane_jours": 7.0,
+    "n_duree": 152
   },
   "derniere": {
-    "date": "2026-12-25",
-    "total": 41,
+    "date": "2026-12-26",
+    "total": 40,
     "alternance": 0,
-    "part_salaire_affiche": 39,
+    "part_salaire_affiche": 40,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 31
+        "n": 30
       },
       {
         "nom": "CDD",
@@ -3262,7 +3301,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 41
+        "n": 40
       }
     ],
     "departements": [
@@ -3329,15 +3368,15 @@
         "n": 3
       },
       {
-        "nom": "Grand Est",
-        "n": 3
-      },
-      {
         "nom": "Pays de la Loire",
         "n": 3
       },
       {
         "nom": "Occitanie",
+        "n": 2
+      },
+      {
+        "nom": "Grand Est",
         "n": 2
       },
       {
@@ -3357,7 +3396,7 @@
     },
     "teletravail": {
       "offres": 2,
-      "sur": 41
+      "sur": 40
     },
     "entreprises": [
       {
@@ -3443,7 +3482,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 31,
+          "total": 30,
           "affichent": 8,
           "mediane": 2367,
           "min": 1900,
@@ -3466,7 +3505,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 41,
+      "avec_texte": 40,
       "liste": [
         {
           "nom": "Anglais",
@@ -3475,13 +3514,8 @@
         },
         {
           "nom": "CRM",
-          "offres": 8,
-          "entreprises": 8
-        },
-        {
-          "nom": "Emailing / newsletter",
           "offres": 7,
-          "entreprises": 6
+          "entreprises": 7
         },
         {
           "nom": "IA (ChatGPT, IA générative…)",
@@ -3489,12 +3523,17 @@
           "entreprises": 6
         },
         {
-          "nom": "SEO",
+          "nom": "Emailing / newsletter",
           "offres": 6,
-          "entreprises": 6
+          "entreprises": 5
         },
         {
           "nom": "Pack Office",
+          "offres": 5,
+          "entreprises": 5
+        },
+        {
+          "nom": "SEO",
           "offres": 5,
           "entreprises": 5
         },
@@ -3509,16 +3548,6 @@
           "entreprises": 4
         },
         {
-          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
-          "nom": "Google Analytics / GA4",
-          "offres": 3,
-          "entreprises": 3
-        },
-        {
           "nom": "Word",
           "offres": 3,
           "entreprises": 2
@@ -3529,7 +3558,17 @@
           "entreprises": 2
         },
         {
+          "nom": "Adobe (Photoshop, Illustrator, InDesign…)",
+          "offres": 2,
+          "entreprises": 2
+        },
+        {
           "nom": "LinkedIn",
+          "offres": 2,
+          "entreprises": 2
+        },
+        {
+          "nom": "Google Analytics / GA4",
           "offres": 2,
           "entreprises": 2
         },
@@ -3579,13 +3618,13 @@
       ]
     },
     "sans_nom_employeur": 15,
-    "part_competences": 34,
-    "debutant_accepte": 49,
+    "part_competences": 35,
+    "debutant_accepte": 50,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 11,
-        "entreprises": 10
+        "offres": 10,
+        "entreprises": 9
       },
       {
         "nom": "Automatisation / marketing automation",
@@ -3594,7 +3633,7 @@
       }
     ],
     "variantes": {
-      "titres": 41,
+      "titres": 40,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",

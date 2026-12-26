@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-12-25 · **41 offres**
-- **Extractions disponibles** : 78, du 2026-10-07 au 2026-12-25
+- **Date d'extraction** : 2026-12-26 · **40 offres**
+- **Extractions disponibles** : 79, du 2026-10-07 au 2026-12-26
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -15,9 +15,9 @@
 | Auvergne-Rhône-Alpes | 5 |
 | Nouvelle-Aquitaine | 4 |
 | Outre-mer | 3 |
-| Grand Est | 3 |
 | Pays de la Loire | 3 |
 | Occitanie | 2 |
+| Grand Est | 2 |
 | Hauts-de-France | 2 |
 | Bourgogne-Franche-Comté | 1 |
 
@@ -34,43 +34,43 @@
 | 06 | 2 |
 | 23 | 1 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 41 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 40 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
-| CDI | 31 |
+| CDI | 30 |
 | CDD | 10 |
 
 ## Salaires affichés (brut)
 
-Seules 39 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 40 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
-| CDI | 31 | 8 | 2367 € | 1900 – 4583 € | 28404 € |
+| CDI | 30 | 8 | 2367 € | 1900 – 4583 € | 28404 € |
 | CDD | 10 | 8 | 2243 € | 1186 – 3083 € | 26916 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 41 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 40 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
 | Anglais | 8 | 9 |
-| CRM | 8 | 8 |
-| Emailing / newsletter | 6 | 7 |
+| CRM | 7 | 7 |
 | IA (ChatGPT, IA générative…) | 6 | 7 |
-| SEO | 6 | 6 |
+| Emailing / newsletter | 5 | 6 |
 | Pack Office | 5 | 5 |
+| SEO | 5 | 5 |
 | Excel | 4 | 6 |
 | Google Ads | 4 | 4 |
-| Adobe (Photoshop, Illustrator, InDesign…) | 3 | 3 |
-| Google Analytics / GA4 | 3 | 3 |
 | Word | 2 | 3 |
 | Canva | 2 | 3 |
+| Adobe (Photoshop, Illustrator, InDesign…) | 2 | 2 |
 | LinkedIn | 2 | 2 |
+| Google Analytics / GA4 | 2 | 2 |
 | PowerPoint | 1 | 1 |
 | SEA | 1 | 1 |
 | Meta Ads / Facebook Ads | 1 | 1 |
@@ -81,7 +81,7 @@ Suivis mais cités dans aucune annonce : Figma, Instagram, Facebook, TikTok, You
 
 ## Compétences renseignées par France Travail
 
-Seules 34 % des offres ont ce champ rempli.
+Seules 35 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -112,8 +112,8 @@ Seules 34 % des offres ont ce champ rempli.
 
 ## Ce qui étonne dans ces chiffres
 
-- 15 offres sur 41 (37 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, bureau habtalan, publie 1 offres sur 41.
+- 15 offres sur 40 (38 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, bureau habtalan, publie 1 offres sur 40.
 - Le salaire médian affiché en CDI (2367 € brut par mois, 8 offres seulement) est 3 % en dessous du repère d'insertion (2433 €).
-- Seules 34 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 16 intitulés sur 41 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 35 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 16 intitulés sur 40 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
