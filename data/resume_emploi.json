@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-26T12:07:21+00:00",
+  "genere_le": "2026-12-29T14:13:40+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -398,6 +398,11 @@
     {
       "date": "2026-12-26",
       "total": 40,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-29",
+      "total": 41,
       "alternance": 0
     }
   ],
@@ -2802,12 +2807,40 @@
         "Réseaux sociaux": 10,
         "Automatisation / marketing automation": 2
       }
+    },
+    {
+      "date": "2026-12-29",
+      "avec_texte": 41,
+      "outils": {
+        "Anglais": 9,
+        "CRM": 7,
+        "IA (ChatGPT, IA générative…)": 7,
+        "Emailing / newsletter": 6,
+        "Pack Office": 5,
+        "SEO": 5,
+        "Excel": 6,
+        "Google Ads": 4,
+        "Word": 3,
+        "Canva": 3,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 2,
+        "LinkedIn": 2,
+        "Google Analytics / GA4": 2,
+        "PowerPoint": 1,
+        "SEA": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 10,
+        "Automatisation / marketing automation": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-26",
-    "extractions": 79,
+    "au": "2026-12-29",
+    "extractions": 80,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3276,22 +3309,28 @@
         "total": 40,
         "nouvelles": 0,
         "disparues": 1
+      },
+      {
+        "date": "2026-12-29",
+        "total": 41,
+        "nouvelles": 3,
+        "disparues": 2
       }
     ],
-    "vues": 228,
+    "vues": 231,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 7.0,
-    "n_duree": 152
+    "duree_mediane_jours": 7.5,
+    "n_duree": 154
   },
   "derniere": {
-    "date": "2026-12-26",
-    "total": 40,
+    "date": "2026-12-29",
+    "total": 41,
     "alternance": 0,
-    "part_salaire_affiche": 40,
+    "part_salaire_affiche": 39,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 30
+        "n": 31
       },
       {
         "nom": "CDD",
@@ -3301,13 +3340,13 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 40
+        "n": 41
       }
     ],
     "departements": [
       {
         "nom": "75",
-        "n": 5
+        "n": 6
       },
       {
         "nom": "69",
@@ -3349,7 +3388,7 @@
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 9
+        "n": 10
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
@@ -3396,7 +3435,7 @@
     },
     "teletravail": {
       "offres": 2,
-      "sur": 40
+      "sur": 41
     },
     "entreprises": [
       {
@@ -3482,7 +3521,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 30,
+          "total": 31,
           "affichent": 8,
           "mediane": 2367,
           "min": 1900,
@@ -3505,7 +3544,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 40,
+      "avec_texte": 41,
       "liste": [
         {
           "nom": "Anglais",
@@ -3617,9 +3656,9 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 15,
-    "part_competences": 35,
-    "debutant_accepte": 50,
+    "sans_nom_employeur": 16,
+    "part_competences": 34,
+    "debutant_accepte": 51,
     "mots": [
       {
         "nom": "Réseaux sociaux",
@@ -3633,7 +3672,7 @@
       }
     ],
     "variantes": {
-      "titres": 40,
+      "titres": 41,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -3651,7 +3690,7 @@
       "assistant_marketing": 16,
       "avec_digital": 2,
       "avec_alternance": 0,
-      "sans_marketing": 16,
+      "sans_marketing": 17,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",

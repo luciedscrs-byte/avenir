@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-26T12:07:16+00:00",
+  "genere_le": "2026-12-29T14:13:34+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -404,6 +404,11 @@
       "date": "2026-12-26",
       "total": 109,
       "alternance": 34
+    },
+    {
+      "date": "2026-12-29",
+      "total": 111,
+      "alternance": 35
     }
   ],
   "serie_outils": [
@@ -3205,12 +3210,48 @@
         "Analyse de données (data)": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-29",
+      "avec_texte": 111,
+      "outils": {
+        "Anglais": 17,
+        "CRM": 15,
+        "SEO": 14,
+        "IA (ChatGPT, IA générative…)": 13,
+        "Emailing / newsletter": 19,
+        "Excel": 9,
+        "Pack Office": 7,
+        "Google Ads": 9,
+        "LinkedIn": 6,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Canva": 8,
+        "Instagram": 6,
+        "Facebook": 6,
+        "SEA": 5,
+        "Semrush / Ahrefs": 4,
+        "TikTok": 3,
+        "Word": 3,
+        "YouTube": 2,
+        "Google Analytics / GA4": 2,
+        "WordPress": 2,
+        "PowerPoint": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 35,
+        "Automatisation / marketing automation": 4,
+        "GEO (optimisation pour les moteurs d'IA)": 1,
+        "Analyse de données (data)": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-26",
-    "extractions": 79,
+    "au": "2026-12-29",
+    "extractions": 80,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3679,30 +3720,36 @@
         "total": 109,
         "nouvelles": 0,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-29",
+        "total": 111,
+        "nouvelles": 5,
+        "disparues": 3
       }
     ],
-    "vues": 489,
+    "vues": 494,
     "toute_la_periode": 25,
-    "duree_mediane_jours": 11,
-    "n_duree": 269
+    "duree_mediane_jours": 11.0,
+    "n_duree": 272
   },
   "derniere": {
-    "date": "2026-12-26",
-    "total": 109,
-    "alternance": 34,
+    "date": "2026-12-29",
+    "total": 111,
+    "alternance": 35,
     "part_salaire_affiche": 18,
     "contrats": [
       {
         "nom": "CDI",
-        "n": 53
+        "n": 54
       },
       {
         "nom": "CDD",
-        "n": 45
+        "n": 47
       },
       {
         "nom": "Intérim",
-        "n": 7
+        "n": 6
       },
       {
         "nom": "Profession commerciale",
@@ -3712,7 +3759,7 @@
     "natures": [
       {
         "nom": "Contrat travail",
-        "n": 71
+        "n": 72
       },
       {
         "nom": "Contrat apprentissage",
@@ -3720,7 +3767,7 @@
       },
       {
         "nom": "Cont. professionnalisation",
-        "n": 13
+        "n": 14
       },
       {
         "nom": "Emploi non salarié",
@@ -3734,7 +3781,7 @@
       },
       {
         "nom": "75",
-        "n": 19
+        "n": 20
       },
       {
         "nom": "92",
@@ -3745,16 +3792,16 @@
         "n": 5
       },
       {
+        "nom": "69",
+        "n": 4
+      },
+      {
         "nom": "31",
         "n": 4
       },
       {
         "nom": "974",
         "n": 4
-      },
-      {
-        "nom": "69",
-        "n": 3
       },
       {
         "nom": "83",
@@ -3765,14 +3812,14 @@
         "n": 3
       },
       {
-        "nom": "37",
+        "nom": "33",
         "n": 2
       }
     ],
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 37
+        "n": 38
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
@@ -3780,7 +3827,7 @@
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
-        "n": 10
+        "n": 11
       },
       {
         "nom": "Occitanie",
@@ -3821,7 +3868,7 @@
     },
     "teletravail": {
       "offres": 5,
-      "sur": 109
+      "sur": 111
     },
     "entreprises": [
       {
@@ -3870,7 +3917,7 @@
         "EFC",
         "ISCOD"
       ],
-      "part": 34
+      "part": 33
     },
     "competences": [
       {
@@ -3919,7 +3966,7 @@
       "groupes": [
         {
           "nom": "CDI",
-          "total": 53,
+          "total": 54,
           "affichent": 8,
           "mediane": 2367,
           "min": 1900,
@@ -3930,7 +3977,7 @@
         },
         {
           "nom": "Alternance",
-          "total": 34,
+          "total": 35,
           "affichent": 1,
           "mediane": 1325,
           "min": 1325,
@@ -3941,23 +3988,23 @@
         },
         {
           "nom": "CDD",
-          "total": 11,
-          "affichent": 8,
-          "mediane": 2243,
+          "total": 12,
+          "affichent": 9,
+          "mediane": 2195,
           "min": 1186,
           "max": 3083,
-          "mediane_annuelle": 26916,
+          "mediane_annuelle": 26340,
           "min_annuel": 14232,
           "max_annuel": 36996
         },
         {
           "nom": "Intérim",
-          "total": 7,
-          "affichent": 3,
-          "mediane": 3292,
+          "total": 6,
+          "affichent": 2,
+          "mediane": 2646,
           "min": 1875,
           "max": 3417,
-          "mediane_annuelle": 39504,
+          "mediane_annuelle": 31752,
           "min_annuel": 22500,
           "max_annuel": 41004
         },
@@ -3969,7 +4016,7 @@
       ]
     },
     "outils": {
-      "avec_texte": 109,
+      "avec_texte": 111,
       "liste": [
         {
           "nom": "Anglais",
@@ -3982,24 +4029,24 @@
           "entreprises": 11
         },
         {
-          "nom": "Emailing / newsletter",
-          "offres": 20,
-          "entreprises": 10
+          "nom": "SEO",
+          "offres": 14,
+          "entreprises": 11
         },
         {
-          "nom": "SEO",
+          "nom": "IA (ChatGPT, IA générative…)",
           "offres": 13,
           "entreprises": 10
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 12,
+          "nom": "Emailing / newsletter",
+          "offres": 19,
           "entreprises": 9
         },
         {
           "nom": "Excel",
-          "offres": 10,
-          "entreprises": 7
+          "offres": 9,
+          "entreprises": 6
         },
         {
           "nom": "Pack Office",
@@ -4042,11 +4089,6 @@
           "entreprises": 3
         },
         {
-          "nom": "Word",
-          "offres": 4,
-          "entreprises": 3
-        },
-        {
           "nom": "Semrush / Ahrefs",
           "offres": 4,
           "entreprises": 3
@@ -4057,8 +4099,8 @@
           "entreprises": 3
         },
         {
-          "nom": "PowerPoint",
-          "offres": 2,
+          "nom": "Word",
+          "offres": 3,
           "entreprises": 2
         },
         {
@@ -4075,6 +4117,11 @@
           "nom": "WordPress",
           "offres": 2,
           "entreprises": 2
+        },
+        {
+          "nom": "PowerPoint",
+          "offres": 1,
+          "entreprises": 1
         },
         {
           "nom": "Meta Ads / Facebook Ads",
@@ -4101,19 +4148,24 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 30,
+    "sans_nom_employeur": 31,
     "part_competences": 18,
     "debutant_accepte": 61,
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 36,
-        "entreprises": 17
+        "offres": 35,
+        "entreprises": 16
       },
       {
         "nom": "Automatisation / marketing automation",
         "offres": 4,
         "entreprises": 4
+      },
+      {
+        "nom": "GEO (optimisation pour les moteurs d'IA)",
+        "offres": 1,
+        "entreprises": 1
       },
       {
         "nom": "Analyse de données (data)",
@@ -4127,25 +4179,25 @@
       }
     ],
     "variantes": {
-      "titres": 109,
+      "titres": 111,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
-          "n": 58
+          "n": 57
         },
         {
           "nom": "Assistant(e) marketing et communication",
-          "n": 12
+          "n": 13
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
           "n": 8
         }
       ],
-      "assistant_marketing": 65,
+      "assistant_marketing": 64,
       "avec_digital": 7,
       "avec_alternance": 33,
-      "sans_marketing": 28,
+      "sans_marketing": 30,
       "exemples_sans_marketing": [
         "Assistant/e ADV H/F",
         "Assistant/e ADV (H/F)",

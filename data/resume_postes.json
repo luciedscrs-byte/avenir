@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-26T12:07:49+00:00",
+  "genere_le": "2026-12-29T14:14:06+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -175,19 +175,23 @@
         {
           "date": "2026-12-26",
           "total": 43
+        },
+        {
+          "date": "2026-12-29",
+          "total": 39
         }
       ],
       "derniere": {
-        "date": "2026-12-26",
-        "total": 43,
+        "date": "2026-12-29",
+        "total": 39,
         "contrats": {
-          "CDI": 39,
-          "CDD": 4
+          "CDI": 36,
+          "CDD": 3
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 17
+            "n": 13
           },
           {
             "nom": "Grand Est",
@@ -195,29 +199,25 @@
           },
           {
             "nom": "Pays de la Loire",
-            "n": 4
-          },
-          {
-            "nom": "Auvergne-Rhône-Alpes",
-            "n": 4
+            "n": 5
           },
           {
             "nom": "Bretagne",
             "n": 3
+          },
+          {
+            "nom": "Hauts-de-France",
+            "n": 3
           }
         ],
-        "debutant_accepte": 19,
-        "cadre": 26,
+        "debutant_accepte": 23,
+        "cadre": 28,
         "salaire_affiche": {
-          "offres": 18,
-          "mediane_mensuelle": 3792
+          "offres": 17,
+          "mediane_mensuelle": 3750
         },
-        "sans_nom_employeur": 14,
+        "sans_nom_employeur": 13,
         "entreprises": [
-          {
-            "nom": "ECOUTER VOIR",
-            "n": 1
-          },
           {
             "nom": "EXODATA",
             "n": 1
@@ -232,6 +232,10 @@
           },
           {
             "nom": "OVOTEAM",
+            "n": 1
+          },
+          {
+            "nom": "LES FRUITS ROUGES DE L'AISNE",
             "n": 1
           }
         ]
@@ -407,41 +411,49 @@
         {
           "date": "2026-12-26",
           "total": 6
+        },
+        {
+          "date": "2026-12-29",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-26",
-        "total": 6,
+        "date": "2026-12-29",
+        "total": 8,
         "contrats": {
-          "CDD": 2,
-          "CDI": 4
+          "CDI": 6,
+          "CDD": 2
         },
         "regions": [
+          {
+            "nom": "Auvergne-Rhône-Alpes",
+            "n": 3
+          },
           {
             "nom": "Outre-mer",
             "n": 2
           },
           {
-            "nom": "Auvergne-Rhône-Alpes",
+            "nom": "Île-de-France",
             "n": 2
           },
           {
             "nom": "Normandie",
             "n": 1
-          },
-          {
-            "nom": "Île-de-France",
-            "n": 1
           }
         ],
         "debutant_accepte": 0,
-        "cadre": 33,
+        "cadre": 25,
         "salaire_affiche": {
-          "offres": 3,
-          "mediane_mensuelle": 3333
+          "offres": 4,
+          "mediane_mensuelle": 2941
         },
         "sans_nom_employeur": 0,
         "entreprises": [
+          {
+            "nom": "OR THAI MASSAGE TRADITIONNEL & SPA",
+            "n": 1
+          },
           {
             "nom": "GH HOLDING",
             "n": 1
@@ -455,11 +467,7 @@
             "n": 1
           },
           {
-            "nom": "COMPETENCES + INTERIM",
-            "n": 1
-          },
-          {
-            "nom": "MAYOLY",
+            "nom": "Licorne Society",
             "n": 1
           }
         ]
