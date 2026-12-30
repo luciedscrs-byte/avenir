@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-29T14:14:06+00:00",
+  "genere_le": "2026-12-30T13:25:24+00:00",
   "regle": "vrais CDI et CDD, une offre comptée une fois",
   "poste_de_reference": "responsable-marketing",
   "postes": {
@@ -7,32 +7,32 @@
       "libelle": "Assistant marketing",
       "n": 83,
       "depuis": "2026-10-07",
-      "jours": 80
+      "jours": 81
     },
     "responsable-marketing": {
       "libelle": "Responsable marketing",
-      "n": 130,
+      "n": 131,
       "depuis": "2026-11-14",
-      "jours": 42
+      "jours": 43
     },
     "responsable-ecommerce": {
       "libelle": "Responsable e-commerce",
       "n": 26,
       "depuis": "2026-11-14",
-      "jours": 42
+      "jours": 43
     }
   },
   "outils": {
     "n_assistant": 83,
-    "n_responsable_marketing": 130,
+    "n_responsable_marketing": 131,
     "n_responsable_ecommerce": 26,
     "outils": [
       {
         "nom": "CRM",
         "assistant": 7,
-        "responsable_marketing": 32,
+        "responsable_marketing": 31,
         "responsable_ecommerce": 23,
-        "ecart": 25
+        "ecart": 24
       },
       {
         "nom": "SEO",
@@ -44,9 +44,9 @@
       {
         "nom": "IA (ChatGPT, IA générative…)",
         "assistant": 10,
-        "responsable_marketing": 25,
+        "responsable_marketing": 24,
         "responsable_ecommerce": 19,
-        "ecart": 15
+        "ecart": 14
       },
       {
         "nom": "SEA",
@@ -154,18 +154,18 @@
         "ecart": -4
       },
       {
-        "nom": "PowerPoint",
-        "assistant": 18,
-        "responsable_marketing": 12,
-        "responsable_ecommerce": 0,
-        "ecart": -6
-      },
-      {
         "nom": "WordPress",
         "assistant": 8,
         "responsable_marketing": 2,
         "responsable_ecommerce": 4,
         "ecart": -6
+      },
+      {
+        "nom": "PowerPoint",
+        "assistant": 18,
+        "responsable_marketing": 11,
+        "responsable_ecommerce": 0,
+        "ecart": -7
       },
       {
         "nom": "Word",
@@ -264,18 +264,18 @@
       }
     },
     "responsable-marketing": {
-      "n": 130,
+      "n": 131,
       "idf_n": 57,
       "idf_part": 44,
       "zones": [
         {
           "zone": "Hors Île-de-France",
-          "n": 69,
+          "n": 70,
           "part": 53,
           "salaires": 34,
           "mediane": 3500,
           "debutant": 30,
-          "n_experience": 69
+          "n_experience": 70
         },
         {
           "zone": "Paris (75)",
@@ -489,34 +489,34 @@
         ]
       },
       "responsable-marketing": {
-        "offres": 130,
-        "avec_missions": 109,
+        "offres": 131,
+        "avec_missions": 110,
         "couverture": 84,
         "themes": [
           {
             "nom": "Analyse, reporting, études, veille",
             "n": 90,
-            "part": 83
+            "part": 82
           },
           {
             "nom": "Stratégie et plan marketing",
             "n": 73,
-            "part": 67
+            "part": 66
           },
           {
             "nom": "Appui commercial, ventes, promotion",
             "n": 72,
-            "part": 66
+            "part": 65
           },
           {
             "nom": "Management et coordination d'équipe",
             "n": 63,
-            "part": 58
+            "part": 57
           },
           {
             "nom": "Produit, offre, catalogue, merchandising",
             "n": 61,
-            "part": 56
+            "part": 55
           },
           {
             "nom": "Communication interne et externe, presse",
@@ -571,23 +571,23 @@
           },
           {
             "nom": "définir",
-            "part": 47
+            "part": 46
           },
           {
             "nom": "développer",
-            "part": 39
+            "part": 38
           },
           {
             "nom": "analyser",
             "part": 33
           },
           {
-            "nom": "assurer",
+            "nom": "votre",
             "part": 32
           },
           {
-            "nom": "votre",
-            "part": 31
+            "nom": "assurer",
+            "part": 32
           },
           {
             "nom": "concevoir",
@@ -692,11 +692,11 @@
             "part": 32
           },
           {
-            "nom": "accompagner",
+            "nom": "garantir",
             "part": 27
           },
           {
-            "nom": "garantir",
+            "nom": "accompagner",
             "part": 27
           },
           {
@@ -707,8 +707,8 @@
       }
     },
     "tous": {
-      "offres": 239,
-      "avec_missions": 193,
+      "offres": 240,
+      "avec_missions": 194,
       "couverture": 81,
       "themes": [
         {
@@ -764,7 +764,7 @@
         {
           "nom": "Événements, salons, webinaires",
           "n": 61,
-          "part": 32
+          "part": 31
         },
         {
           "nom": "Campagnes (conception, pilotage, suivi)",
@@ -774,7 +774,7 @@
         {
           "nom": "Emailing, newsletters, CRM, fidélisation",
           "n": 57,
-          "part": 30
+          "part": 29
         },
         {
           "nom": "Réseaux sociaux et communication digitale",
@@ -797,7 +797,7 @@
         },
         {
           "nom": "définir",
-          "part": 30
+          "part": 29
         },
         {
           "nom": "développer",
@@ -899,11 +899,11 @@
           "part": 49
         },
         {
-          "nom": "contribuer",
+          "nom": "mettre",
           "part": 44
         },
         {
-          "nom": "mettre",
+          "nom": "contribuer",
           "part": 44
         },
         {
@@ -958,8 +958,8 @@
       "cadre": 0
     },
     "responsable-marketing": {
-      "n": 130,
-      "sur": 130,
+      "n": 131,
+      "sur": 131,
       "repartition": [
         {
           "nom": "Débutant accepté",
@@ -978,7 +978,7 @@
         },
         {
           "nom": "6 ans et plus",
-          "n": 15,
+          "n": 16,
           "part": 12
         },
         {
@@ -1103,9 +1103,9 @@
       ]
     },
     "responsable-marketing": {
-      "n": 130,
-      "secteur_connu": 90,
-      "sans_nom": 37,
+      "n": 131,
+      "secteur_connu": 91,
+      "sans_nom": 38,
       "types": [
         {
           "nom": "Commerce, distribution",
@@ -1133,7 +1133,7 @@
         },
         {
           "nom": "Banque, assurance, immobilier",
-          "n": 5
+          "n": 6
         },
         {
           "nom": "Formation, enseignement",
@@ -1149,7 +1149,7 @@
         }
       ],
       "pour_clients": 33,
-      "pour_eux_memes": 50,
+      "pour_eux_memes": 51,
       "formation_medias": 7,
       "secteurs": [
         {
@@ -1173,7 +1173,7 @@
           "n": 3
         }
       ],
-      "taille_connue": 75,
+      "taille_connue": 76,
       "tailles": [
         {
           "nom": "Moins de 10 salariés",
@@ -1181,7 +1181,7 @@
         },
         {
           "nom": "10 à 49",
-          "n": 20
+          "n": 21
         },
         {
           "nom": "50 à 249",
@@ -1269,9 +1269,9 @@
     "assistant-marketing": {
       "libelle": "Assistant marketing",
       "n": 83,
-      "actives": 16,
+      "actives": 15,
       "depuis": "2026-10-07",
-      "jours": 80,
+      "jours": 81,
       "cadre": 0,
       "debutant": 42,
       "n_experience": 53,
@@ -1289,19 +1289,19 @@
     },
     "responsable-marketing": {
       "libelle": "Responsable marketing",
-      "n": 130,
-      "actives": 39,
+      "n": 131,
+      "actives": 38,
       "depuis": "2026-11-14",
-      "jours": 42,
+      "jours": 43,
       "cadre": 32,
       "debutant": 27,
-      "n_experience": 130,
+      "n_experience": 131,
       "salaire": {
         "n": 61,
         "mediane": 3542
       },
-      "management": 58,
-      "strategie": 67,
+      "management": 57,
+      "strategie": 66,
       "top_missions": [
         "Analyse, reporting, études, veille",
         "Stratégie et plan marketing",
@@ -1313,7 +1313,7 @@
       "n": 26,
       "actives": 8,
       "depuis": "2026-11-14",
-      "jours": 42,
+      "jours": 43,
       "cadre": 15,
       "debutant": 15,
       "n_experience": 26,

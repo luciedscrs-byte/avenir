@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-12-29 · **41 offres**
-- **Extractions disponibles** : 80, du 2026-10-07 au 2026-12-29
+- **Date d'extraction** : 2026-12-30 · **39 offres**
+- **Extractions disponibles** : 81, du 2026-10-07 au 2026-12-30
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -14,8 +14,8 @@
 | Provence-Alpes-Côte d'Azur | 7 |
 | Auvergne-Rhône-Alpes | 5 |
 | Nouvelle-Aquitaine | 4 |
-| Outre-mer | 3 |
 | Pays de la Loire | 3 |
+| Outre-mer | 2 |
 | Occitanie | 2 |
 | Grand Est | 2 |
 | Hauts-de-France | 2 |
@@ -30,31 +30,31 @@
 | 92 | 2 |
 | 94 | 2 |
 | 33 | 2 |
-| 974 | 2 |
 | 06 | 2 |
 | 23 | 1 |
+| 16 | 1 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 41 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 39 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
-| CDI | 31 |
-| CDD | 10 |
+| CDI | 30 |
+| CDD | 9 |
 
 ## Salaires affichés (brut)
 
-Seules 39 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
+Seules 38 % des offres affichent un salaire (les autres n'en disent rien). Annuel ÷ 12 et horaire × 35 h × 52 ÷ 12 donnent le mensuel ; le mensuel × 12 donne l'annuel. Repère du cours : 2433 € brut par mois (médiane d'insertion à un an, deck de rentrée de l'IAE). Un salaire affiché n'est pas un salaire versé.
 
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
-| CDI | 31 | 8 | 2367 € | 1900 – 4583 € | 28404 € |
-| CDD | 10 | 8 | 2243 € | 1186 – 3083 € | 26916 € |
+| CDI | 30 | 8 | 2367 € | 1900 – 4583 € | 28404 € |
+| CDD | 9 | 7 | 2195 € | 1186 – 3083 € | 26340 € |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 41 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 39 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
@@ -81,7 +81,7 @@ Suivis mais cités dans aucune annonce : Figma, Instagram, Facebook, TikTok, You
 
 ## Compétences renseignées par France Travail
 
-Seules 34 % des offres ont ce champ rempli.
+Seules 36 % des offres ont ce champ rempli.
 
 | Compétence | Offres |
 |---|---|
@@ -108,12 +108,12 @@ Seules 34 % des offres ont ce champ rempli.
 | Softing ITN France | 1 |
 | MEDIAPLUS FRANCE | 1 |
 
-16 offres n'ont aucun nom d'employeur et ne sont pas classées.
+15 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 16 offres sur 41 (39 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Aucun employeur ne domine : le plus présent, bureau habtalan, publie 1 offres sur 41.
+- 15 offres sur 39 (38 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Aucun employeur ne domine : le plus présent, bureau habtalan, publie 1 offres sur 39.
 - Le salaire médian affiché en CDI (2367 € brut par mois, 8 offres seulement) est 3 % en dessous du repère d'insertion (2433 €).
-- Seules 34 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 17 intitulés sur 41 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- Seules 36 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
+- 16 intitulés sur 39 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
