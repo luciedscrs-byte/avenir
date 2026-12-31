@@ -1,6 +1,6 @@
 {
   "vue": "emploi",
-  "genere_le": "2026-12-30T13:24:52+00:00",
+  "genere_le": "2026-12-31T13:40:16+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026",
@@ -407,6 +407,11 @@
     },
     {
       "date": "2026-12-30",
+      "total": 39,
+      "alternance": 0
+    },
+    {
+      "date": "2026-12-31",
       "total": 39,
       "alternance": 0
     }
@@ -2868,12 +2873,40 @@
         "Réseaux sociaux": 10,
         "Automatisation / marketing automation": 2
       }
+    },
+    {
+      "date": "2026-12-31",
+      "avec_texte": 39,
+      "outils": {
+        "Anglais": 8,
+        "CRM": 7,
+        "Emailing / newsletter": 6,
+        "IA (ChatGPT, IA générative…)": 6,
+        "SEO": 5,
+        "Excel": 6,
+        "Pack Office": 5,
+        "Google Ads": 4,
+        "Word": 3,
+        "Canva": 3,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 2,
+        "LinkedIn": 2,
+        "Google Analytics / GA4": 2,
+        "PowerPoint": 1,
+        "SEA": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "WordPress": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 10,
+        "Automatisation / marketing automation": 2
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-30",
-    "extractions": 81,
+    "au": "2026-12-31",
+    "extractions": 82,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3354,15 +3387,21 @@
         "total": 39,
         "nouvelles": 0,
         "disparues": 2
+      },
+      {
+        "date": "2026-12-31",
+        "total": 39,
+        "nouvelles": 1,
+        "disparues": 1
       }
     ],
-    "vues": 231,
+    "vues": 232,
     "toute_la_periode": 1,
-    "duree_mediane_jours": 8.0,
-    "n_duree": 156
+    "duree_mediane_jours": 8,
+    "n_duree": 157
   },
   "derniere": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "total": 39,
     "alternance": 0,
     "part_salaire_affiche": 38,
@@ -3412,15 +3451,15 @@
         "n": 2
       },
       {
-        "nom": "06",
-        "n": 2
-      },
-      {
         "nom": "23",
         "n": 1
       },
       {
         "nom": "16",
+        "n": 1
+      },
+      {
+        "nom": "971",
         "n": 1
       }
     ],
@@ -3431,7 +3470,7 @@
       },
       {
         "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 7
+        "n": 6
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
@@ -3587,8 +3626,8 @@
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 9,
-          "entreprises": 8
+          "offres": 8,
+          "entreprises": 7
         },
         {
           "nom": "CRM",
@@ -3596,18 +3635,13 @@
           "entreprises": 7
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 7,
-          "entreprises": 6
-        },
-        {
           "nom": "Emailing / newsletter",
           "offres": 6,
           "entreprises": 5
         },
         {
-          "nom": "Pack Office",
-          "offres": 5,
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 6,
           "entreprises": 5
         },
         {
@@ -3618,6 +3652,11 @@
         {
           "nom": "Excel",
           "offres": 6,
+          "entreprises": 4
+        },
+        {
+          "nom": "Pack Office",
+          "offres": 5,
           "entreprises": 4
         },
         {
@@ -3695,7 +3734,7 @@
         "Zapier"
       ]
     },
-    "sans_nom_employeur": 15,
+    "sans_nom_employeur": 16,
     "part_competences": 36,
     "debutant_accepte": 51,
     "mots": [
@@ -3729,7 +3768,7 @@
       "assistant_marketing": 15,
       "avec_digital": 2,
       "avec_alternance": 0,
-      "sans_marketing": 16,
+      "sans_marketing": 17,
       "exemples_sans_marketing": [
         "Assistant/e ADV (H/F)",
         "Animateur de ligne (H/F)",

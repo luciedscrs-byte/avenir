@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-30T13:25:23+00:00",
+  "genere_le": "2026-12-31T13:40:40+00:00",
   "regle": "CDI ou CDD seulement ; sans alternance, stage, intérim ni annonce de formation",
   "postes": {
     "responsable-marketing": {
@@ -183,19 +183,23 @@
         {
           "date": "2026-12-30",
           "total": 38
+        },
+        {
+          "date": "2026-12-31",
+          "total": 37
         }
       ],
       "derniere": {
-        "date": "2026-12-30",
-        "total": 38,
+        "date": "2026-12-31",
+        "total": 37,
         "contrats": {
           "CDI": 35,
-          "CDD": 3
+          "CDD": 2
         },
         "regions": [
           {
             "nom": "Île-de-France",
-            "n": 12
+            "n": 10
           },
           {
             "nom": "Grand Est",
@@ -203,7 +207,7 @@
           },
           {
             "nom": "Pays de la Loire",
-            "n": 5
+            "n": 4
           },
           {
             "nom": "Hauts-de-France",
@@ -214,13 +218,13 @@
             "n": 3
           }
         ],
-        "debutant_accepte": 24,
-        "cadre": 32,
+        "debutant_accepte": 22,
+        "cadre": 35,
         "salaire_affiche": {
           "offres": 16,
           "mediane_mensuelle": 3792
         },
-        "sans_nom_employeur": 13,
+        "sans_nom_employeur": 12,
         "entreprises": [
           {
             "nom": "EXODATA",
@@ -423,10 +427,14 @@
         {
           "date": "2026-12-30",
           "total": 8
+        },
+        {
+          "date": "2026-12-31",
+          "total": 8
         }
       ],
       "derniere": {
-        "date": "2026-12-30",
+        "date": "2026-12-31",
         "total": 8,
         "contrats": {
           "CDI": 6,

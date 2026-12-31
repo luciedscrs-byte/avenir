@@ -1,6 +1,6 @@
 {
   "vue": "tout",
-  "genere_le": "2026-12-30T13:24:45+00:00",
+  "genere_le": "2026-12-31T13:40:09+00:00",
   "metier": "Assistant / Assistante marketing",
   "code_rome": "M1620",
   "requete": "API France Travail — Offres d'emploi v2, codeROME=M1620, France entière",
@@ -414,6 +414,11 @@
       "date": "2026-12-30",
       "total": 108,
       "alternance": 35
+    },
+    {
+      "date": "2026-12-31",
+      "total": 107,
+      "alternance": 34
     }
   ],
   "serie_outils": [
@@ -3287,12 +3292,48 @@
         "Analyse de données (data)": 1,
         "Transition écologique / RSE": 1
       }
+    },
+    {
+      "date": "2026-12-31",
+      "avec_texte": 107,
+      "outils": {
+        "Anglais": 15,
+        "CRM": 15,
+        "SEO": 14,
+        "Emailing / newsletter": 18,
+        "IA (ChatGPT, IA générative…)": 12,
+        "Excel": 9,
+        "Google Ads": 9,
+        "Pack Office": 7,
+        "LinkedIn": 6,
+        "Adobe (Photoshop, Illustrator, InDesign…)": 6,
+        "Canva": 8,
+        "Instagram": 6,
+        "Facebook": 6,
+        "SEA": 5,
+        "Semrush / Ahrefs": 4,
+        "TikTok": 3,
+        "Word": 3,
+        "YouTube": 2,
+        "Google Analytics / GA4": 2,
+        "WordPress": 2,
+        "PowerPoint": 1,
+        "Meta Ads / Facebook Ads": 1,
+        "Google Tag Manager": 1
+      },
+      "mots": {
+        "Réseaux sociaux": 33,
+        "Automatisation / marketing automation": 4,
+        "GEO (optimisation pour les moteurs d'IA)": 1,
+        "Analyse de données (data)": 1,
+        "Transition écologique / RSE": 1
+      }
     }
   ],
   "mouvement": {
     "du": "2026-10-07",
-    "au": "2026-12-30",
-    "extractions": 81,
+    "au": "2026-12-31",
+    "extractions": 82,
     "flux": [
       {
         "date": "2026-10-08",
@@ -3773,17 +3814,23 @@
         "total": 108,
         "nouvelles": 0,
         "disparues": 3
+      },
+      {
+        "date": "2026-12-31",
+        "total": 107,
+        "nouvelles": 1,
+        "disparues": 2
       }
     ],
-    "vues": 494,
+    "vues": 495,
     "toute_la_periode": 25,
     "duree_mediane_jours": 11,
-    "n_duree": 275
+    "n_duree": 277
   },
   "derniere": {
-    "date": "2026-12-30",
-    "total": 108,
-    "alternance": 35,
+    "date": "2026-12-31",
+    "total": 107,
+    "alternance": 34,
     "part_salaire_affiche": 17,
     "contrats": [
       {
@@ -3792,7 +3839,7 @@
       },
       {
         "nom": "CDD",
-        "n": 46
+        "n": 45
       },
       {
         "nom": "Intérim",
@@ -3814,7 +3861,7 @@
       },
       {
         "nom": "Cont. professionnalisation",
-        "n": 14
+        "n": 13
       },
       {
         "nom": "Emploi non salarié",
@@ -3828,7 +3875,7 @@
       },
       {
         "nom": "75",
-        "n": 20
+        "n": 19
       },
       {
         "nom": "92",
@@ -3866,14 +3913,14 @@
     "regions": [
       {
         "nom": "Île-de-France",
-        "n": 38
-      },
-      {
-        "nom": "Provence-Alpes-Côte d'Azur",
-        "n": 12
+        "n": 37
       },
       {
         "nom": "Auvergne-Rhône-Alpes",
+        "n": 11
+      },
+      {
+        "nom": "Provence-Alpes-Côte d'Azur",
         "n": 11
       },
       {
@@ -3889,6 +3936,10 @@
         "n": 5
       },
       {
+        "nom": "Centre-Val de Loire",
+        "n": 5
+      },
+      {
         "nom": "Hauts-de-France",
         "n": 5
       },
@@ -3898,10 +3949,6 @@
       },
       {
         "nom": "Outre-mer",
-        "n": 4
-      },
-      {
-        "nom": "Centre-Val de Loire",
         "n": 4
       }
     ],
@@ -3915,7 +3962,7 @@
     },
     "teletravail": {
       "offres": 5,
-      "sur": 108
+      "sur": 107
     },
     "entreprises": [
       {
@@ -3964,7 +4011,7 @@
         "EFC",
         "ISCOD"
       ],
-      "part": 34
+      "part": 35
     },
     "competences": [
       {
@@ -4024,7 +4071,7 @@
         },
         {
           "nom": "Alternance",
-          "total": 35,
+          "total": 34,
           "affichent": 1,
           "mediane": 1325,
           "min": 1325,
@@ -4063,12 +4110,12 @@
       ]
     },
     "outils": {
-      "avec_texte": 108,
+      "avec_texte": 107,
       "liste": [
         {
           "nom": "Anglais",
-          "offres": 17,
-          "entreprises": 14
+          "offres": 15,
+          "entreprises": 13
         },
         {
           "nom": "CRM",
@@ -4081,13 +4128,13 @@
           "entreprises": 11
         },
         {
-          "nom": "IA (ChatGPT, IA générative…)",
-          "offres": 13,
-          "entreprises": 10
+          "nom": "Emailing / newsletter",
+          "offres": 18,
+          "entreprises": 9
         },
         {
-          "nom": "Emailing / newsletter",
-          "offres": 19,
+          "nom": "IA (ChatGPT, IA générative…)",
+          "offres": 12,
           "entreprises": 9
         },
         {
@@ -4096,13 +4143,13 @@
           "entreprises": 6
         },
         {
-          "nom": "Pack Office",
-          "offres": 7,
-          "entreprises": 6
-        },
-        {
           "nom": "Google Ads",
           "offres": 9,
+          "entreprises": 5
+        },
+        {
+          "nom": "Pack Office",
+          "offres": 7,
           "entreprises": 5
         },
         {
@@ -4201,7 +4248,7 @@
     "mots": [
       {
         "nom": "Réseaux sociaux",
-        "offres": 34,
+        "offres": 33,
         "entreprises": 15
       },
       {
@@ -4226,7 +4273,7 @@
       }
     ],
     "variantes": {
-      "titres": 108,
+      "titres": 107,
       "liste": [
         {
           "nom": "Assistant / Assistante marketing",
@@ -4238,13 +4285,13 @@
         },
         {
           "nom": "Assistant(e) commercial(e) et marketing",
-          "n": 8
+          "n": 7
         }
       ],
       "assistant_marketing": 62,
       "avec_digital": 7,
-      "avec_alternance": 33,
-      "sans_marketing": 29,
+      "avec_alternance": 32,
+      "sans_marketing": 30,
       "exemples_sans_marketing": [
         "Assistant/e ADV (H/F)",
         "Assistant Packaging F/H",

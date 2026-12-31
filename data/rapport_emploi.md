@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620) — CDI / CDD seulement
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière ; seulement les vrais CDI et CDD (sans alternance, stage, intérim ni annonce de formation), à partir du 07/10/2026
-- **Date d'extraction** : 2026-12-30 · **39 offres**
-- **Extractions disponibles** : 81, du 2026-10-07 au 2026-12-30
+- **Date d'extraction** : 2026-12-31 · **39 offres**
+- **Extractions disponibles** : 82, du 2026-10-07 au 2026-12-31
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -11,7 +11,7 @@
 | Région | Offres |
 |---|---|
 | Île-de-France | 10 |
-| Provence-Alpes-Côte d'Azur | 7 |
+| Provence-Alpes-Côte d'Azur | 6 |
 | Auvergne-Rhône-Alpes | 5 |
 | Nouvelle-Aquitaine | 4 |
 | Pays de la Loire | 3 |
@@ -30,9 +30,9 @@
 | 92 | 2 |
 | 94 | 2 |
 | 33 | 2 |
-| 06 | 2 |
 | 23 | 1 |
 | 16 | 1 |
+| 971 | 1 |
 
 Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **2** sur 39 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
@@ -58,13 +58,13 @@ Texte lu pour 39 annonces. Classés par nombre d'**entreprises** distinctes qui 
 
 | Outil | Entreprises | Offres |
 |---|---|---|
-| Anglais | 8 | 9 |
+| Anglais | 7 | 8 |
 | CRM | 7 | 7 |
-| IA (ChatGPT, IA générative…) | 6 | 7 |
 | Emailing / newsletter | 5 | 6 |
-| Pack Office | 5 | 5 |
+| IA (ChatGPT, IA générative…) | 5 | 6 |
 | SEO | 5 | 5 |
 | Excel | 4 | 6 |
+| Pack Office | 4 | 5 |
 | Google Ads | 4 | 4 |
 | Word | 2 | 3 |
 | Canva | 2 | 3 |
@@ -108,12 +108,12 @@ Seules 36 % des offres ont ce champ rempli.
 | Softing ITN France | 1 |
 | MEDIAPLUS FRANCE | 1 |
 
-15 offres n'ont aucun nom d'employeur et ne sont pas classées.
+16 offres n'ont aucun nom d'employeur et ne sont pas classées.
 
 ## Ce qui étonne dans ces chiffres
 
-- 15 offres sur 39 (38 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- 16 offres sur 39 (41 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
 - Aucun employeur ne domine : le plus présent, bureau habtalan, publie 1 offres sur 39.
 - Le salaire médian affiché en CDI (2367 € brut par mois, 8 offres seulement) est 3 % en dessous du repère d'insertion (2433 €).
 - Seules 36 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 16 intitulés sur 39 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- 17 intitulés sur 39 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.

@@ -1,8 +1,8 @@
 # Le marché de « Assistant / Assistante marketing » (ROME M1620)
 
 - **Requête** : API France Travail — Offres d'emploi v2, codeROME=M1620, France entière
-- **Date d'extraction** : 2026-12-30 · **108 offres** · dont 35 en alternance
-- **Extractions disponibles** : 82, du 2026-09-22 au 2026-12-30
+- **Date d'extraction** : 2026-12-31 · **107 offres** · dont 34 en alternance
+- **Extractions disponibles** : 83, du 2026-09-22 au 2026-12-31
 
 **Comment ce rapport est fabriqué.** Un script lit le fichier CSV daté du jour (`data/offres_M1620_<date>.csv`) et le texte des annonces, et compte : les offres par région, département et contrat ; les salaires affichés ; les outils cités ; les employeurs. Chaque chiffre vient de ces fichiers, rien n'est saisi à la main, et le rapport se régénère à chaque extraction.
 
@@ -10,21 +10,21 @@
 
 | Région | Offres |
 |---|---|
-| Île-de-France | 38 |
-| Provence-Alpes-Côte d'Azur | 12 |
+| Île-de-France | 37 |
 | Auvergne-Rhône-Alpes | 11 |
+| Provence-Alpes-Côte d'Azur | 11 |
 | Nouvelle-Aquitaine | 8 |
 | Occitanie | 8 |
 | Grand Est | 5 |
+| Centre-Val de Loire | 5 |
 | Hauts-de-France | 5 |
 | Pays de la Loire | 5 |
 | Outre-mer | 4 |
-| Centre-Val de Loire | 4 |
 
 | Département | Offres |
 |---|---|
 | Région seule | 23 |
-| 75 | 20 |
+| 75 | 19 |
 | 92 | 9 |
 | 13 | 5 |
 | 69 | 4 |
@@ -34,14 +34,14 @@
 | 974 | 3 |
 | 33 | 2 |
 
-Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **5** sur 108 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
+Puy-de-Dôme (63) : **0** offre(s). Mentionnent le télétravail dans le texte : **5** sur 107 annonces lues (une mention peut l'exclure : c'est un repère, pas un décompte d'offres qui l'autorisent).
 
 ## Contrats
 
 | Contrat | Offres |
 |---|---|
 | CDI | 53 |
-| CDD | 46 |
+| CDD | 45 |
 | Intérim | 5 |
 | Profession commerciale | 4 |
 
@@ -52,25 +52,25 @@ Seules 17 % des offres affichent un salaire (les autres n'en disent rien). Annue
 | Groupe | Offres | Avec salaire affiché | Médiane par mois | Min – max par mois | Médiane par an |
 |---|---|---|---|---|---|
 | CDI | 53 | 8 | 2367 € | 1900 – 4583 € | 28404 € |
-| Alternance | 35 | 1 | 1325 € | 1325 – 1325 € | 15900 € |
+| Alternance | 34 | 1 | 1325 € | 1325 – 1325 € | 15900 € |
 | CDD | 11 | 8 | 2108 € | 1186 – 3083 € | 25296 € |
 | Intérim | 5 | 1 | 3417 € | 3417 – 3417 € | 41004 € |
 | Profession commerciale | 4 | 0 | – | – | – |
 
 ## Outils cités dans les annonces
 
-Texte lu pour 108 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
+Texte lu pour 107 annonces. Classés par nombre d'**entreprises** distinctes qui les citent (pour ne pas laisser un employeur qui publie le même gabarit vingt fois peser sur le classement).
 
 | Outil | Entreprises | Offres |
 |---|---|---|
-| Anglais | 14 | 17 |
+| Anglais | 13 | 15 |
 | CRM | 11 | 15 |
 | SEO | 11 | 14 |
-| IA (ChatGPT, IA générative…) | 10 | 13 |
-| Emailing / newsletter | 9 | 19 |
+| Emailing / newsletter | 9 | 18 |
+| IA (ChatGPT, IA générative…) | 9 | 12 |
 | Excel | 6 | 9 |
-| Pack Office | 6 | 7 |
 | Google Ads | 5 | 9 |
+| Pack Office | 5 | 7 |
 | LinkedIn | 5 | 6 |
 | Adobe (Photoshop, Illustrator, InDesign…) | 4 | 6 |
 | Canva | 3 | 8 |
@@ -125,10 +125,10 @@ Seules 19 % des offres ont ce champ rempli.
 
 ## Ce qui étonne dans ces chiffres
 
-- 23 annonces sur 108 (21 %) font la promotion d'une formation à distance, pas d'un emploi (publiées par EFC) ; France Travail les classe pourtant comme des offres.
-- 30 offres sur 108 (28 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
-- Deux employeurs (EFC et ISCOD) publient 34 % des offres : leur poids fausse le « volume » du marché.
-- 35 offres sur 108 (32 %) sont de l'alternance.
+- 23 annonces sur 107 (21 %) font la promotion d'une formation à distance, pas d'un emploi (publiées par EFC) ; France Travail les classe pourtant comme des offres.
+- 30 offres sur 107 (28 %) n'ont aucun nom d'employeur : on ne sait pas qui recrute.
+- Deux employeurs (EFC et ISCOD) publient 35 % des offres : leur poids fausse le « volume » du marché.
+- 34 offres sur 107 (32 %) sont de l'alternance.
 - Le salaire médian affiché en CDI (2367 € brut par mois, 8 offres seulement) est 3 % en dessous du repère d'insertion (2433 €).
 - Seules 19 % des offres renseignent des compétences dans le champ France Travail, et la plus citée (« Mettre en place des solutions d'amélioration de la performance ») est générique : les outils se lisent surtout dans le texte des annonces.
-- 29 intitulés sur 108 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
+- 30 intitulés sur 107 ne contiennent pas le mot « marketing » : le code M1620 regroupe des postes proches mais pas identiques.
